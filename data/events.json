@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T19:55:00.715Z",
+ "updated": "2026-11-28T18:43:14.590Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -3374,10 +3374,10 @@
      "w": "Mi-lourds",
      "r": 8,
      "a": {
-      "n": "Artjom Kasparian"
+      "n": "Suray Mahmutovic"
      },
      "b": {
-      "n": "Suray Mahmutovic"
+      "n": "Delali Miledzi"
      }
     },
     {
@@ -3389,6 +3389,28 @@
      },
      "b": {
       "n": "Sherif Musah"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 6,
+     "a": {
+      "n": "Alex MacMillan"
+     },
+     "b": {
+      "n": "Mohamed Amine Abdallah"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 6,
+     "a": {
+      "n": "Raheem Animashaun"
+     },
+     "b": {
+      "n": "Cristian Ledesma"
      }
     }
    ],

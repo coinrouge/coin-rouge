@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:29:11.163Z",
+ "updated": "2026-11-30T08:15:10.176Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -420,299 +420,6 @@
     }
    ],
    "tv": "Canal+ Sport 360"
-  },
-  {
-   "tvx": [
-    "TNT Sports (Royaume-Uni)",
-    "VOOsport World (Belgique)",
-    "Paramount+ (États-Unis)"
-   ],
-   "id": "fn-moicano-nolan",
-   "org": "UFC",
-   "name": "UFC Fight Night",
-   "a": "Moicano",
-   "b": "Nolan",
-   "venue": "Meta Apex",
-   "city": "Las Vegas",
-   "ctry": "USA",
-   "tz": "America/Los_Angeles",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-10-31T21:00:00Z"
-    },
-    {
-     "k": "main",
-     "t": "2026-11-01T00:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "LW",
-     "r": 5,
-     "a": {
-      "n": "Renato Moicano",
-      "rec": "21-7-1",
-      "nat": "BRA",
-      "wk": "Renato Moicano"
-     },
-     "b": {
-      "n": "Tom Nolan",
-      "rec": "11-1-0",
-      "nat": "AUS",
-      "wk": "Tom Nolan (fighter)"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (punches and elbows)",
-      "round": 3,
-      "time": "1:28"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Randy Brown",
-      "rec": "20-8-0",
-      "nat": "JAM",
-      "wk": "Randy Brown (fighter)"
-     },
-     "b": {
-      "n": "Jacobe Smith",
-      "rec": "13-0-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "FLW",
-     "r": 3,
-     "a": {
-      "n": "Ode' Osbourne",
-      "rec": "13-9-0",
-      "nat": "JAM",
-      "wk": "Ode' Osbourne"
-     },
-     "b": {
-      "n": "Cody Durden",
-      "rec": "18-11-1",
-      "nat": "USA",
-      "wk": "Cody Durden"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WBW",
-     "r": 3,
-     "a": {
-      "n": "Yana Santos",
-      "rec": "17-8-0",
-      "nat": "RUS",
-      "wk": "Yana Santos"
-     },
-     "b": {
-      "n": "Luana Santos",
-      "rec": "11-2-0",
-      "nat": "BRA",
-      "wk": "Luana Santos"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Jean-Paul Lebosnoyani",
-      "rec": "11-2-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Farman Hasanov",
-      "rec": "5-0-0",
-      "nat": "AZE",
-      "wk": "Farman Hasanov"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (arrêt médical)",
-      "round": 3,
-      "time": "2:11"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Catchweight (148 lb)",
-     "r": 3,
-     "a": {
-      "n": "Francis Marshall",
-      "rec": "10-3-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Dakota Hope",
-      "rec": "11-2-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision partagée",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Rodrigo Sezinando",
-      "rec": "8-2-0",
-      "nat": "BRA"
-     },
-     "b": {
-      "n": "Theodor Berggren",
-      "rec": "8-4-0",
-      "nat": "SWE"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (arrêt médical)",
-      "round": 2,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Julian Erosa",
-      "rec": "31-13-0",
-      "nat": "USA",
-      "wk": "Julian Erosa"
-     },
-     "b": {
-      "n": "Lee Jeong-yeong"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO (coups de poing)",
-      "round": 1,
-      "time": "1:31"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Zachary Reese",
-      "rec": "10-4-0",
-      "nat": "USA",
-      "wk": "Zachary Reese"
-     },
-     "b": {
-      "n": "Mickey Gall",
-      "rec": "7-7-0",
-      "nat": "USA",
-      "wk": "Mickey Gall"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Nick Klein",
-      "rec": "6-3-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Joseph Kropschot",
-      "rec": "9-3-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "b",
-      "method": "Soumission (reverse triangle armbar)",
-      "round": 2,
-      "time": "1:25"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WSW",
-     "r": 3,
-     "a": {
-      "n": "Talita Alencar",
-      "rec": "8-1-1",
-      "nat": "BRA",
-      "wk": "Talita Alencar"
-     },
-     "b": {
-      "n": "Piera Rodríguez",
-      "rec": "12-2-0",
-      "nat": "VEN",
-      "wk": "Piera Rodríguez"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WFLW",
-     "r": 3,
-     "a": {
-      "n": "Lucia Szabová",
-      "rec": "10-0-0",
-      "nat": "SVK",
-      "wk": "Lucia Szabová"
-     },
-     "b": {
-      "n": "Tainara Lisboa",
-      "rec": "7-4-0",
-      "nat": "BRA"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (coups de poing)",
-      "round": 3,
-      "time": "3:20"
-     }
-    }
-   ],
-   "wiki": "UFC Fight Night: Moicano vs. Nolan"
   },
   {
    "id": "bx-billamsmith-clarke",
@@ -3493,23 +3200,6 @@
       "rec": "12-1-0",
       "nat": "GER",
       "wk": "Islam Dulatov"
-     }
-    },
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 3,
-     "a": {
-      "n": "Serghei Spivac",
-      "rec": "18-7-0",
-      "nat": "MDA",
-      "wk": "Serghei Spivac"
-     },
-     "b": {
-      "n": "Mário Pinto",
-      "rec": "13-0-0",
-      "nat": "POR",
-      "wk": "Mario Pinto"
      }
     },
     {
@@ -11240,13 +10930,13 @@
   [
    "Riku Masuda",
    "",
-   "11-1-0",
+   "12-1-0",
    "boxe"
   ],
   [
    "David Jiménez",
    "",
-   "18-1-0",
+   "19-1-0",
    "boxe"
   ],
   [
@@ -11264,7 +10954,7 @@
   [
    "Kenshiro Teraji",
    "",
-   "26-2-0",
+   "27-2-0",
    "boxe"
   ],
   [

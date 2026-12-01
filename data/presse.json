@@ -2,432 +2,6 @@
  "_lisezmoi": "Boxe et MMA français, tenus à jour par la veille presse quotidienne (tâche programmée). Format : voir scripts/check-presse.mjs. Heures en UTC (suffixe Z). f.t = heure annoncée par la presse pour un combat (entrée sur le ring).",
  "events": [
   {
-   "id": "bx-canelo-mbilli",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Riyadh Season",
-   "a": "Canelo",
-   "b": "M'billi",
-   "venue": "The Venue",
-   "city": "Riyad",
-   "tz": "Asia/Riyadh",
-   "tv": "DAZN (PPV)",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-10-31T14:15:00Z",
-     "free": "YouTube"
-    },
-    {
-     "k": "main",
-     "t": "2026-10-31T17:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Super-moyens",
-     "r": 12,
-     "title": "Titre WBC super middleweight",
-     "t": "2026-10-31T21:55:00Z",
-     "a": {
-      "n": "Canelo Álvarez",
-      "nat": "MEX",
-      "rec": "63-3-2",
-      "star": 1,
-      "tp": "156751-canelo-lvarez"
-     },
-     "b": {
-      "n": "Christian M'billi",
-      "nat": "FRA",
-      "champ": 1,
-      "tp": "212890-christian-mbilli-solide"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-moyens",
-     "r": 12,
-     "title": "Titre WBA super middleweight",
-     "a": {
-      "n": "Jaime Munguía",
-      "nat": "MEX",
-      "rec": "46-2-0",
-      "tp": "208923-jaime-munguia"
-     },
-     "b": {
-      "n": "Nikita Zon",
-      "nat": "RUS",
-      "rec": "12-0-1",
-      "tp": "315209-nikita-zon"
-     },
-     "t": "2026-10-31T20:50:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Plumes",
-     "r": 12,
-     "title": "Titre WBO featherweight",
-     "a": {
-      "n": "Rafael Espinoza",
-      "nat": "MEX",
-      "rec": "28-0-0",
-      "champ": 1,
-      "tp": "263664-rafael-espinoza-el-divino"
-     },
-     "b": {
-      "n": "Ricardo Blandón"
-     },
-     "t": "2026-10-31T19:10:00Z",
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-plumes",
-     "r": 10,
-     "a": {
-      "n": "Reito Tsutsumi",
-      "nat": "JPN",
-      "rec": "5-0-0",
-      "tp": "493346-reito-tsutsumi"
-     },
-     "b": {
-      "n": "Raymundo Rojas García",
-      "nat": "MEX",
-      "rec": "16-2-0",
-      "tp": "320203-raymundo-rojas-garcia"
-     },
-     "ru": 1,
-     "t": "2026-10-31T18:26:00Z",
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 2
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-coqs",
-     "r": 10,
-     "a": {
-      "n": "Carl Jammes Martin",
-      "nat": "PHI"
-     },
-     "b": {
-      "n": "David Picasso",
-      "nat": "MEX"
-     },
-     "ru": 1,
-     "sub": "Titre WBC Silver",
-     "res": {
-      "w": "a",
-      "method": "Décision partagée",
-      "round": 10
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-moyens",
-     "r": 10,
-     "a": {
-      "n": "Bek Nurmaganbet",
-      "nat": "KAZ"
-     },
-     "b": {
-      "n": "Marcos Vázquez Rodríguez",
-      "nat": "MEX"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 1
-     },
-     "ru": 1
-    },
-    {
-     "s": "prelims",
-     "w": "Moyens",
-     "r": 8,
-     "a": {
-      "n": "Carlos Emiliano Rojo Vázquez",
-      "nat": "MEX"
-     },
-     "b": {
-      "n": "Flavius Biea",
-      "nat": "ROU"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 4
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-moyens",
-     "r": 8,
-     "a": {
-      "n": "Brayan León Salgado",
-      "nat": "CUB"
-     },
-     "b": {
-      "n": "Héctor Octavio Aguirre",
-      "nat": "MEX"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 8
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-plumes",
-     "r": 6,
-     "a": {
-      "n": "Sultan Almohammed",
-      "nat": "KSA"
-     },
-     "b": {
-      "n": "Erick Jahir Villegas",
-      "nat": "MEX"
-     },
-     "t": "2026-10-31T16:05:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 6
-     }
-    }
-   ],
-   "sources": [
-    "https://www.dazn.com/en-US/news/boxing/canelo-alvarez-vs-christian-mbilli-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/19uijwuynxykz1wt8mworc2iqq",
-    "https://www.arabnews.com/sport/four-world-titles-on-the-line-as-riyadh-unveils-mexico-vs-the-world-lineup-3005411",
-    "https://lasueur.com/canelo-alvarez-vs-christian-mbilli-quelle-heure-quelle-chaine-28-10-2026",
-    "https://britishboxingnews.co.uk/blogs/canelo-vs-mbilli-full-card-start-time-ring-walks-and-how-to-watch/",
-    "https://clarosports.com/boxeo/canelo-alvarez-vs-christian-mbilli-en-vivo-resultado-de-la-pelea-de-box-por-el-campeonato-mundial-supermediano",
-    "https://www.maxboxing.com/news/main-lead/canelo-vs-mbilli-tonight-the-full-card-ring-walk-times-and-results-so-far"
-   ],
-   "tvx": [
-    "DAZN (monde entier)"
-   ]
-  },
-  {
-   "id": "ares-44",
-   "sport": "mma",
-   "org": "ARES",
-   "name": "ARES 44",
-   "a": "Younousov",
-   "b": "Nam",
-   "venue": "Zénith de Strasbourg",
-   "city": "Strasbourg",
-   "ctry": "FRA",
-   "tz": "Europe/Paris",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-10-31T18:30:00Z"
-    },
-    {
-     "k": "main",
-     "t": "2026-10-31T20:30:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "BW",
-     "r": 5,
-     "a": {
-      "n": "Aboubakar Younousov",
-      "nat": "FRA",
-      "rec": "8-0-0",
-      "tp": "328023-aboubakar-younousov",
-      "champ": 1
-     },
-     "b": {
-      "n": "Tyson Nam",
-      "nat": "USA",
-      "rec": "23-16-1",
-      "tp": "tyson-nam"
-     },
-     "title": "Titre bantamweight ARES",
-     "res": {
-      "w": "a",
-      "method": "TKO (arrêt médical)",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Poids négocié (72,5 kg)",
-     "r": 3,
-     "a": {
-      "n": "Youssef Boughanem",
-      "nat": "BEL",
-      "rec": "5-0-0",
-      "tp": "166327-youssef-boughanem"
-     },
-     "b": {
-      "n": "Mohamed Soumah",
-      "rec": "4-3-0",
-      "tp": "247875-mohamed-soumah",
-      "nat": "FRA"
-     },
-     "res": {
-      "w": "a",
-      "method": "Soumission (étranglement arrière)",
-      "round": 1
-     }
-    },
-    {
-     "s": "main",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Mario Gagliardi",
-      "rec": "4-0-0",
-      "nat": "ITA"
-     },
-     "b": {
-      "n": "Sofiane El Fatni",
-      "rec": "4-1-0",
-      "nat": "MAR"
-     },
-     "t": "2026-10-31T21:04:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision partagée",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Poids négocié (79,8 kg)",
-     "r": 3,
-     "a": {
-      "n": "B. Bakhouche-Chareuf",
-      "rec": "3-0-0",
-      "nat": "FRA"
-     },
-     "b": {
-      "n": "Daniel Rodrigues",
-      "rec": "2-1-0",
-      "nat": "POR"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 1
-     }
-    },
-    {
-     "s": "main",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Benoit Prigent",
-      "rec": "3-0-0",
-      "nat": "FRA"
-     },
-     "b": {
-      "n": "Jafar Yousifi",
-      "rec": "2-0-0",
-      "nat": "SWE"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision majoritaire",
-      "round": 3
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WSW",
-     "r": 3,
-     "a": {
-      "n": "Melissa Hurtado",
-      "rec": "3-0-0",
-      "nat": "CUB"
-     },
-     "b": {
-      "n": "Weronika Cisło",
-      "rec": "1-1-0",
-      "nat": "POL"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 1
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Marc-Philippe Ngatchou",
-      "rec": "2-1-1",
-      "nat": "GER"
-     },
-     "b": {
-      "n": "Maher Belkhadir",
-      "rec": "3-2-0",
-      "nat": "FRA"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "BW",
-     "r": 3,
-     "a": {
-      "n": "Lasha Gogishvili",
-      "rec": "3-1-0",
-      "nat": "BEL"
-     },
-     "b": {
-      "n": "Alexandre Carole",
-      "rec": "4-3-0",
-      "tp": "338228-alexandre-carole",
-      "nat": "FRA"
-     },
-     "t": "2026-10-31T18:55:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3
-     }
-    }
-   ],
-   "sources": [
-    "https://sport-minute.com/en/mma/ares-44-younousov-nam",
-    "https://gidstats.com/events/ares_fc_44-2026-10-31/",
-    "https://next-fight.com/fr/event/ares-strasbourg",
-    "https://mma-official.com/ares-44-a-strasbourg-carte-complete-horaire-et-diffusion-du-31-octobre",
-    "https://lasueur.com/ares-44-avec-youssef-boughanem-et-abou-younousov-quelle-heure-quelle-chaine-31-10-2026"
-   ],
-   "tv": "Canal+ Sport 360"
-  },
-  {
    "id": "bx-buatsi-hutchinson",
    "sport": "boxe",
    "org": "Boxe",
@@ -1118,7 +692,7 @@
    "name": "Bad Blood",
    "a": "Kabayel",
    "b": "Hysa",
-   "venue": "ESPRIT arena",
+   "venue": "Merkur Spiel-Arena",
    "city": "Düsseldorf",
    "tz": "Europe/Berlin",
    "tv": "DAZN",
@@ -1148,7 +722,13 @@
       "rec": "25-0-0",
       "nick": "The Albanian Eagle"
      },
-     "t": "2026-11-28T22:00:00Z"
+     "t": "2026-11-28T22:00:00Z",
+     "res": {
+      "w": "a",
+      "method": "Arrêt (abandon sur blessure, TKO)",
+      "round": 2,
+      "time": "2:42"
+     }
     },
     {
      "s": "main",
@@ -1200,20 +780,19 @@
      "s": "main",
      "w": "Super-moyens",
      "r": 8,
-     "ru": 1,
      "a": {
       "n": "Simon Zachenhuber",
       "nat": "GER",
       "tp": "246912-simon-zachenhuber"
      },
      "b": {
-      "n": "Kamer Maloku"
+      "n": "Alexander Rigas"
      }
     }
    ],
    "sources": [
-    "https://www.dazn.com/en-US/news/boxing/agit-kabayel-vs-nelson-hysa-undercard-fighters-date-start-time-ringwalks/ks3igapa84lj122kh7zlc0k6q",
-    "https://sports.yahoo.com/articles/kabayel-vs-hysa-start-time-114737905.html"
+    "https://www.skysports.com/boxing/news/13617843/agit-kabayel-stops-nelson-hysa-in-two-rounds-to-retain-wbc-world-heavyweight-title-in-first-defence-in-dusseldorf",
+    "https://www.fightmag.com/boxing-agit-kabayel-vs-nelson-hysa-live-results/"
    ],
    "partial": 1,
    "tvx": [
@@ -1230,12 +809,11 @@
    "venue": "Desert Diamond Arena",
    "city": "Glendale",
    "tz": "America/Phoenix",
-   "tbc": 1,
    "partial": 1,
    "segs": [
     {
      "k": "main",
-     "t": "2026-12-06T02:00:00Z"
+     "t": "2026-12-06T01:00:00Z"
     }
    ],
    "fights": [
@@ -1274,10 +852,10 @@
       "tp": "204537-vergil-ortiz-jr"
      },
      "b": {
-      "n": "Keith Thurman",
+      "n": "Brian Mendoza",
       "nat": "USA",
-      "rec": "31-2-0",
-      "tp": "208944-keith-thurman-one-time"
+      "rec": "23-5-0",
+      "tp": "222776-brian-mendoza-la-bala"
      }
     },
     {
@@ -1293,7 +871,8 @@
      "b": {
       "n": "Omar Juarez",
       "nat": "USA",
-      "tp": "212737-omar-juarez-el-relampago"
+      "tp": "212737-omar-juarez-el-relampago",
+      "rec": "21-2-0"
      }
     },
     {
@@ -1307,12 +886,15 @@
       "tp": "325117-nikita-tszyu"
      },
      "b": {
-      "n": "Roberto Valenzuela Jr."
-     }
+      "n": "Roberto Valenzuela Jr.",
+      "tp": "219221-roberto-valenzuela-jr-viejo",
+      "rec": "32-6-0"
+     },
+     "ru": 1
     }
    ],
    "sources": [
-    "https://www.dazn.com/en-GB/news/boxing/benavidez-vs-cieslak-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/11bhjvkn8s2b21tczsa484php9",
+    "https://britishboxingnews.co.uk/blogs/benavidez-vs-cieslak-full-card-uk-start-time-ring-walks-and-how-to-watch/",
     "https://split-decision.co.uk/boxing-news/benavidez-vs-cieslak/"
    ],
    "tvx": [
@@ -1352,7 +934,8 @@
      },
      "b": {
       "n": "Callum Smith",
-      "nat": "GBR"
+      "nat": "GBR",
+      "tp": "241412-callum-smith-mundo"
      }
     }
    ],
@@ -1709,6 +1292,10 @@
       "nat": "FRA",
       "rec": "22-10-2",
       "tp": "50962-davy-gallon"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime"
      }
     },
     {
@@ -1775,8 +1362,8 @@
     }
    ],
    "sources": [
-    "https://boxemag.ouest-france.fr/mma/hexagone-mma-49-ulrich-vs-gallon-decouvrez-la-carte-complete-des-combats-pour-vendredi-a-rennes/",
-    "https://www.rmcsport.tv/sports-de-combat/hexagone-mma.html"
+    "https://www.actumma.com/hexagone-mma-49-theo-ulrich-vs-davy-gallon-tournoi-100k-tous-les-resultats/195374/",
+    "https://boxemag.ouest-france.fr/interview/mma-interview/resultats-des-combats-de-lhexagone-mma-49-gallon-vs-ulrich/"
    ]
   },
   {
@@ -2058,6 +1645,30 @@
  "agenda": [
   {
    "sport": "mma",
+   "date": "2026-12-11",
+   "name": "ARES 46",
+   "org": "ARES · Adidas Arena, Paris",
+   "note": "Alexis Nicolas vs Bilal Bakhouche-Chareuf en tête d'affiche, Jade Jorand au programme · carte à confirmer",
+   "fr": 1
+  },
+  {
+   "sport": "boxe",
+   "date": "2026-12-19",
+   "name": "Palatina Boxing 10",
+   "org": "Boxe · Espace Mayenne, Laval",
+   "note": "Jordy Weiss (demi-finale IBO), Dylan Paré-Lemonnier (EBU Silver) · carte à venir",
+   "fr": 1
+  },
+  {
+   "sport": "boxe",
+   "date": "2026-12-24",
+   "name": "Jake Paul vs Cédric Doumbè",
+   "org": "Boxe · Dubaï",
+   "note": "Combat de boxe annoncé · carte et diffusion à venir",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
    "date": "2027-01-08",
    "name": "Hexagone MMA Paris",
    "org": "Hexagone MMA · Zénith Paris La Villette",
@@ -2070,22 +1681,6 @@
    "name": "Hexagone MMA Montpellier",
    "org": "Hexagone MMA · Zénith Sud, Montpellier",
    "note": "Affiche à annoncer",
-   "fr": 1
-  },
-  {
-   "sport": "mma",
-   "date": "2026-12-11",
-   "name": "ARES 46",
-   "org": "ARES · Adidas Arena, Paris",
-   "note": "Jade Jorand pour la ceinture · carte à venir",
-   "fr": 1
-  },
-  {
-   "sport": "boxe",
-   "date": "2026-12-24",
-   "name": "Jake Paul vs Cédric Doumbè",
-   "org": "Boxe · Dubaï",
-   "note": "Combat de boxe annoncé · carte et diffusion à venir",
    "fr": 1
   }
  ]

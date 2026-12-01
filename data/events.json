@@ -1,426 +1,8 @@
 {
- "updated": "2026-11-30T08:15:10.176Z",
+ "updated": "2026-12-01T01:57:51.269Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
-  {
-   "id": "bx-canelo-mbilli",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Riyadh Season",
-   "a": "Canelo",
-   "b": "M'billi",
-   "venue": "The Venue",
-   "city": "Riyad",
-   "tz": "Asia/Riyadh",
-   "tv": "DAZN (PPV)",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-10-31T14:15:00Z",
-     "free": "YouTube"
-    },
-    {
-     "k": "main",
-     "t": "2026-10-31T17:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Super-moyens",
-     "r": 12,
-     "title": "Titre WBC super middleweight",
-     "t": "2026-10-31T21:55:00Z",
-     "a": {
-      "n": "Canelo Álvarez",
-      "nat": "MEX",
-      "rec": "63-3-2",
-      "star": 1,
-      "tp": "156751-canelo-lvarez"
-     },
-     "b": {
-      "n": "Christian M'billi",
-      "nat": "FRA",
-      "champ": 1,
-      "tp": "212890-christian-mbilli-solide",
-      "fr": 1
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-moyens",
-     "r": 12,
-     "title": "Titre WBA super middleweight",
-     "a": {
-      "n": "Jaime Munguía",
-      "nat": "MEX",
-      "rec": "46-2-0",
-      "tp": "208923-jaime-munguia"
-     },
-     "b": {
-      "n": "Nikita Zon",
-      "nat": "RUS",
-      "rec": "12-0-1",
-      "tp": "315209-nikita-zon"
-     },
-     "t": "2026-10-31T20:50:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Plumes",
-     "r": 12,
-     "title": "Titre WBO featherweight",
-     "a": {
-      "n": "Rafael Espinoza",
-      "nat": "MEX",
-      "rec": "28-0-0",
-      "champ": 1,
-      "tp": "263664-rafael-espinoza-el-divino"
-     },
-     "b": {
-      "n": "Ricardo Blandón"
-     },
-     "t": "2026-10-31T19:10:00Z",
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-plumes",
-     "r": 10,
-     "a": {
-      "n": "Raymundo Rojas García",
-      "nat": "MEX",
-      "rec": "16-2-0",
-      "tp": "320203-raymundo-rojas-garcia"
-     },
-     "b": {
-      "n": "Reito Tsutsumi",
-      "nat": "JPN",
-      "rec": "5-0-0",
-      "tp": "493346-reito-tsutsumi"
-     },
-     "ru": 1,
-     "t": "2026-10-31T18:26:00Z",
-     "res": {
-      "w": "b",
-      "method": "TKO",
-      "round": 2
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-coqs",
-     "r": 10,
-     "a": {
-      "n": "David Picasso",
-      "nat": "MEX"
-     },
-     "b": {
-      "n": "Carl Jammes Martin",
-      "nat": "PHI"
-     },
-     "ru": 1,
-     "sub": "Titre WBC Silver",
-     "res": {
-      "w": "b",
-      "method": "Décision partagée",
-      "round": 10
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-moyens",
-     "r": 10,
-     "a": {
-      "n": "Bek Nurmaganbet",
-      "nat": "KAZ"
-     },
-     "b": {
-      "n": "Marcos Vázquez Rodríguez",
-      "nat": "MEX"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 1
-     },
-     "ru": 1
-    },
-    {
-     "s": "prelims",
-     "w": "Moyens",
-     "r": 8,
-     "a": {
-      "n": "Carlos Emiliano Rojo Vázquez",
-      "nat": "MEX"
-     },
-     "b": {
-      "n": "Flavius Biea",
-      "nat": "ROU"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 4
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-moyens",
-     "r": 8,
-     "a": {
-      "n": "Brayan León Salgado",
-      "nat": "CUB"
-     },
-     "b": {
-      "n": "Héctor Octavio Aguirre",
-      "nat": "MEX"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 8
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-plumes",
-     "r": 6,
-     "a": {
-      "n": "Sultan Almohammed",
-      "nat": "KSA"
-     },
-     "b": {
-      "n": "Erick Jahir Villegas",
-      "nat": "MEX"
-     },
-     "t": "2026-10-31T16:05:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 6
-     }
-    }
-   ],
-   "tvx": [
-    "DAZN (monde entier)"
-   ]
-  },
-  {
-   "id": "ares-44",
-   "sport": "mma",
-   "org": "ARES",
-   "name": "ARES 44",
-   "a": "Younousov",
-   "b": "Nam",
-   "venue": "Zénith de Strasbourg",
-   "city": "Strasbourg",
-   "ctry": "FRA",
-   "tz": "Europe/Paris",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-10-31T18:30:00Z"
-    },
-    {
-     "k": "main",
-     "t": "2026-10-31T20:30:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "BW",
-     "r": 5,
-     "a": {
-      "n": "Aboubakar Younousov",
-      "nat": "FRA",
-      "rec": "8-0-0",
-      "tp": "328023-aboubakar-younousov",
-      "champ": 1,
-      "fr": 1
-     },
-     "b": {
-      "n": "Tyson Nam",
-      "nat": "USA",
-      "rec": "23-16-1",
-      "tp": "tyson-nam"
-     },
-     "title": "Titre bantamweight ARES",
-     "res": {
-      "w": "a",
-      "method": "TKO (arrêt médical)",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Poids négocié (72,5 kg)",
-     "r": 3,
-     "a": {
-      "n": "Youssef Boughanem",
-      "nat": "BEL",
-      "rec": "5-0-0",
-      "tp": "166327-youssef-boughanem"
-     },
-     "b": {
-      "n": "Mohamed Soumah",
-      "rec": "4-3-0",
-      "tp": "247875-mohamed-soumah",
-      "nat": "FRA",
-      "fr": 1
-     },
-     "res": {
-      "w": "a",
-      "method": "Soumission (étranglement arrière)",
-      "round": 1
-     }
-    },
-    {
-     "s": "main",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Sofiane El Fatni",
-      "rec": "4-1-0",
-      "nat": "MAR"
-     },
-     "b": {
-      "n": "Mario Gagliardi",
-      "rec": "4-0-0",
-      "nat": "ITA"
-     },
-     "t": "2026-10-31T21:04:00Z",
-     "res": {
-      "w": "b",
-      "method": "Décision partagée",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Poids négocié (79,8 kg)",
-     "r": 3,
-     "a": {
-      "n": "B. Bakhouche-Chareuf",
-      "rec": "3-0-0",
-      "nat": "FRA",
-      "fr": 1
-     },
-     "b": {
-      "n": "Daniel Rodrigues",
-      "rec": "2-1-0",
-      "nat": "POR"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 1
-     }
-    },
-    {
-     "s": "main",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Benoit Prigent",
-      "rec": "3-0-0",
-      "nat": "FRA",
-      "fr": 1
-     },
-     "b": {
-      "n": "Jafar Yousifi",
-      "rec": "2-0-0",
-      "nat": "SWE"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision majoritaire",
-      "round": 3
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WSW",
-     "r": 3,
-     "a": {
-      "n": "Melissa Hurtado",
-      "rec": "3-0-0",
-      "nat": "CUB"
-     },
-     "b": {
-      "n": "Weronika Cisło",
-      "rec": "1-1-0",
-      "nat": "POL"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 1
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Maher Belkhadir",
-      "rec": "3-2-0",
-      "nat": "FRA",
-      "fr": 1
-     },
-     "b": {
-      "n": "Marc-Philippe Ngatchou",
-      "rec": "2-1-1",
-      "nat": "GER"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "BW",
-     "r": 3,
-     "a": {
-      "n": "Lasha Gogishvili",
-      "rec": "3-1-0",
-      "nat": "BEL"
-     },
-     "b": {
-      "n": "Alexandre Carole",
-      "rec": "4-3-0",
-      "tp": "338228-alexandre-carole",
-      "nat": "FRA",
-      "fr": 1
-     },
-     "t": "2026-10-31T18:55:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3
-     }
-    }
-   ],
-   "tv": "Canal+ Sport 360"
-  },
   {
    "id": "bx-billamsmith-clarke",
    "sport": "boxe",
@@ -3005,6 +2587,10 @@
    ],
    "segs": [
     {
+     "k": "prelims",
+     "t": "2026-12-04T15:00:00Z"
+    },
+    {
      "k": "main",
      "t": "2026-12-04T17:00:00Z"
     }
@@ -3065,6 +2651,17 @@
     },
     {
      "s": "main",
+     "w": "Welters",
+     "r": 6,
+     "a": {
+      "n": "Raheem Animashaun"
+     },
+     "b": {
+      "n": "Jake Jon Cleary"
+     }
+    },
+    {
+     "s": "prelims",
      "w": "Lourds",
      "r": 10,
      "a": {
@@ -3077,47 +2674,36 @@
      }
     },
     {
-     "s": "main",
-     "w": "Mi-lourds",
-     "r": 8,
+     "s": "prelims",
+     "w": "Welters",
+     "r": 4,
      "a": {
-      "n": "Suray Mahmutovic"
+      "n": "Rayan Awaji"
      },
      "b": {
-      "n": "Delali Miledzi"
+      "n": "Aaron Ssewalu"
      }
     },
     {
-     "s": "main",
+     "s": "prelims",
      "w": "Lourds-légers",
      "r": 8,
      "a": {
       "n": "Jamar Talley"
      },
      "b": {
-      "n": "Sherif Musah"
+      "n": "John Franck Mendy"
      }
     },
     {
-     "s": "main",
+     "s": "prelims",
      "w": "Welters",
-     "r": 6,
+     "r": 4,
      "a": {
-      "n": "Alex MacMillan"
+      "n": "Nayif Almowalad"
      },
      "b": {
-      "n": "Mohamed Amine Abdallah"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Welters",
-     "r": 6,
-     "a": {
-      "n": "Raheem Animashaun"
-     },
-     "b": {
-      "n": "Cristian Ledesma"
+      "n": "Bharany Velmurugan"
      }
     }
    ],
@@ -3188,6 +2774,21 @@
     },
     {
      "s": "main",
+     "w": "FW",
+     "r": 3,
+     "a": {
+      "n": "Luke Riley",
+      "rec": "14-0-0",
+      "nat": "GBR"
+     },
+     "b": {
+      "n": "Gabriel Santos",
+      "rec": "12-2-0",
+      "nat": "BRA"
+     }
+    },
+    {
+     "s": "main",
      "w": "WW",
      "r": 3,
      "a": {
@@ -3236,37 +2837,6 @@
     },
     {
      "s": "prelims",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Luke Riley",
-      "rec": "14-0-0",
-      "nat": "GBR"
-     },
-     "b": {
-      "n": "Gabriel Santos",
-      "rec": "12-2-0",
-      "nat": "BRA"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "FLW",
-     "r": 3,
-     "a": {
-      "n": "Bruno Gustavo da Silva",
-      "rec": "15-9-2",
-      "nat": "BRA",
-      "wk": "Bruno Gustavo da Silva"
-     },
-     "b": {
-      "n": "Jafel Filho",
-      "rec": "17-5-0",
-      "nat": "BRA"
-     }
-    },
-    {
-     "s": "prelims",
      "w": "LHW",
      "r": 3,
      "a": {
@@ -3276,51 +2846,6 @@
      },
      "b": {
       "n": "Ivan Gnizditskiy"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Marco Tulio",
-      "rec": "14-3-0",
-      "nat": "BRA"
-     },
-     "b": {
-      "n": "Park Jun-yong",
-      "rec": "18-8-0",
-      "nat": "KOR",
-      "wk": "Jun Yong Park"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "BW",
-     "r": 3,
-     "a": {
-      "n": "Pavel Andrusca",
-      "rec": "9-0-0",
-      "nat": "MDA"
-     },
-     "b": {
-      "n": "Mehemmedeli Osmanli",
-      "rec": "11-2-0",
-      "nat": "AZE"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Modestino Rodrigues"
-     },
-     "b": {
-      "n": "Matthieu Letho Duclos",
-      "rec": "11-3-0",
-      "nat": "FRA",
-      "fr": 1
      }
     },
     {
@@ -3353,6 +2878,81 @@
       "n": "Elves Brener",
       "rec": "17-6-0",
       "nat": "BRA"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Modestino Rodrigues"
+     },
+     "b": {
+      "n": "Matthieu Letho Duclos",
+      "rec": "11-3-0",
+      "nat": "FRA",
+      "fr": 1
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "FLW",
+     "r": 3,
+     "a": {
+      "n": "Bruno Gustavo da Silva",
+      "rec": "15-9-2",
+      "nat": "BRA",
+      "wk": "Bruno Gustavo da Silva"
+     },
+     "b": {
+      "n": "Jafel Filho",
+      "rec": "17-5-0",
+      "nat": "BRA"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "BW",
+     "r": 3,
+     "a": {
+      "n": "Pavel Andrusca",
+      "rec": "9-0-0",
+      "nat": "MDA"
+     },
+     "b": {
+      "n": "Mehemmedeli Osmanli",
+      "rec": "11-2-0",
+      "nat": "AZE"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Marco Tulio",
+      "rec": "14-3-0",
+      "nat": "BRA"
+     },
+     "b": {
+      "n": "Park Jun-yong",
+      "rec": "18-8-0",
+      "nat": "KOR",
+      "wk": "Jun Yong Park"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Anvarbek Daniyalbekov"
+     },
+     "b": {
+      "n": "Robert Bryczek",
+      "rec": "18-7-0",
+      "nat": "POL",
+      "wk": "Robert Bryczek"
      }
     }
    ],

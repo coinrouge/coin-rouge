@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:57:51.269Z",
+ "updated": "2026-12-01T03:51:24.122Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2395,6 +2395,10 @@
       "rec": "22-10-2",
       "tp": "50962-davy-gallon",
       "fr": 1
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime"
      }
     },
     {
@@ -2471,7 +2475,7 @@
    "name": "Bad Blood",
    "a": "Kabayel",
    "b": "Hysa",
-   "venue": "ESPRIT arena",
+   "venue": "Merkur Spiel-Arena",
    "city": "Düsseldorf",
    "tz": "Europe/Berlin",
    "tv": "DAZN",
@@ -2501,7 +2505,13 @@
       "rec": "25-0-0",
       "nick": "The Albanian Eagle"
      },
-     "t": "2026-11-28T22:00:00Z"
+     "t": "2026-11-28T22:00:00Z",
+     "res": {
+      "w": "a",
+      "method": "Arrêt (abandon sur blessure, TKO)",
+      "round": 2,
+      "time": "2:42"
+     }
     },
     {
      "s": "main",
@@ -2553,14 +2563,13 @@
      "s": "main",
      "w": "Super-moyens",
      "r": 8,
-     "ru": 1,
      "a": {
       "n": "Simon Zachenhuber",
       "nat": "GER",
       "tp": "246912-simon-zachenhuber"
      },
      "b": {
-      "n": "Kamer Maloku"
+      "n": "Alexander Rigas"
      }
     }
    ],
@@ -2968,12 +2977,11 @@
    "venue": "Desert Diamond Arena",
    "city": "Glendale",
    "tz": "America/Phoenix",
-   "tbc": 1,
    "partial": 1,
    "segs": [
     {
      "k": "main",
-     "t": "2026-12-06T02:00:00Z"
+     "t": "2026-12-06T01:00:00Z"
     }
    ],
    "fights": [
@@ -3012,10 +3020,10 @@
       "tp": "204537-vergil-ortiz-jr"
      },
      "b": {
-      "n": "Keith Thurman",
+      "n": "Brian Mendoza",
       "nat": "USA",
-      "rec": "31-2-0",
-      "tp": "208944-keith-thurman-one-time"
+      "rec": "23-5-0",
+      "tp": "222776-brian-mendoza-la-bala"
      }
     },
     {
@@ -3031,7 +3039,8 @@
      "b": {
       "n": "Omar Juarez",
       "nat": "USA",
-      "tp": "212737-omar-juarez-el-relampago"
+      "tp": "212737-omar-juarez-el-relampago",
+      "rec": "21-2-0"
      }
     },
     {
@@ -3045,8 +3054,11 @@
       "tp": "325117-nikita-tszyu"
      },
      "b": {
-      "n": "Roberto Valenzuela Jr."
-     }
+      "n": "Roberto Valenzuela Jr.",
+      "tp": "219221-roberto-valenzuela-jr-viejo",
+      "rec": "32-6-0"
+     },
+     "ru": 1
     }
    ],
    "tvx": [
@@ -3188,6 +3200,7 @@
      "b": {
       "n": "Callum Smith",
       "nat": "GBR",
+      "tp": "241412-callum-smith-mundo",
       "nick": "Mundo"
      }
     }
@@ -4399,6 +4412,30 @@
   },
   {
    "sport": "mma",
+   "date": "2026-12-11",
+   "name": "ARES 46",
+   "org": "ARES · Adidas Arena, Paris",
+   "note": "Alexis Nicolas vs Bilal Bakhouche-Chareuf en tête d'affiche, Jade Jorand au programme · carte à confirmer",
+   "fr": 1
+  },
+  {
+   "sport": "boxe",
+   "date": "2026-12-19",
+   "name": "Palatina Boxing 10",
+   "org": "Boxe · Espace Mayenne, Laval",
+   "note": "Jordy Weiss (demi-finale IBO), Dylan Paré-Lemonnier (EBU Silver) · carte à venir",
+   "fr": 1
+  },
+  {
+   "sport": "boxe",
+   "date": "2026-12-24",
+   "name": "Jake Paul vs Cédric Doumbè",
+   "org": "Boxe · Dubaï",
+   "note": "Combat de boxe annoncé · carte et diffusion à venir",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
    "date": "2027-01-08",
    "name": "Hexagone MMA Paris",
    "org": "Hexagone MMA · Zénith Paris La Villette",
@@ -4411,22 +4448,6 @@
    "name": "Hexagone MMA Montpellier",
    "org": "Hexagone MMA · Zénith Sud, Montpellier",
    "note": "Affiche à annoncer",
-   "fr": 1
-  },
-  {
-   "sport": "mma",
-   "date": "2026-12-11",
-   "name": "ARES 46",
-   "org": "ARES · Adidas Arena, Paris",
-   "note": "Jade Jorand pour la ceinture · carte à venir",
-   "fr": 1
-  },
-  {
-   "sport": "boxe",
-   "date": "2026-12-24",
-   "name": "Jake Paul vs Cédric Doumbè",
-   "org": "Boxe · Dubaï",
-   "note": "Combat de boxe annoncé · carte et diffusion à venir",
    "fr": 1
   }
  ],
@@ -12986,6 +13007,17 @@
   "Damian Pinas": "389237-damian-pinas",
   "Baisangur Susurkaev": "281344-baysangur-susurkaev",
   "Uran Satybaldiev": "253924-uran-satybaldiev",
-  "Mehemmedeli Osmanli": "382346-mehemmedeli-osmanali"
+  "Mehemmedeli Osmanli": "382346-mehemmedeli-osmanali",
+  "Daniel Rodriguez": "61421-daniel-rodriguez",
+  "Ignacio Bahamondes": "105800-ignacio-carabantes",
+  "Jacqueline Cavalcanti": "196666-jaqueline-cavalcanti",
+  "Jan Ciepłowski": "225070-jan-cieplowski",
+  "Jonathan Micallef": "238862-jonathan-micallef",
+  "Julien Leblanc": "24714-julien-leblanc",
+  "Kyler Phillips": "93501-kyler-phillips",
+  "Marc-André Barriault": "26658-marc-andre-barriault",
+  "Marwan Rahiki": "388487-marwan-rahiki",
+  "Michelle Montague": "237486-michell-montague",
+  "Yair Rodríguez": "70995-yair-rodriguez"
  }
 }

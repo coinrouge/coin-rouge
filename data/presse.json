@@ -686,6 +686,187 @@
    "tv": "Canal+ Sport 360"
   },
   {
+   "id": "ares-46",
+   "sport": "mma",
+   "org": "ARES",
+   "name": "ARES 46",
+   "a": "Nicolas",
+   "b": "Bakhouche-Chareuf",
+   "venue": "Adidas Arena",
+   "city": "Paris",
+   "ctry": "FRA",
+   "tz": "Europe/Paris",
+   "tbc": 1,
+   "segs": [
+    {
+     "k": "prelims",
+     "t": "2026-12-11T18:30:00Z"
+    },
+    {
+     "k": "main",
+     "t": "2026-12-11T19:30:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 5,
+     "ru": 1,
+     "a": {
+      "n": "Alexis Nicolas",
+      "nat": "FRA",
+      "tp": "390558-nicolas-alexis",
+      "nick": "Barboza"
+     },
+     "b": {
+      "n": "Bilal Bakhouche-Chareuf",
+      "nat": "FRA",
+      "tp": "336985-bilal-bakhouche-chareuf"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WSW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Jade Jorand",
+      "nat": "FRA",
+      "tp": "238470-jade-jorand"
+     },
+     "b": {
+      "n": "Kinga Jendrasik",
+      "nat": "POL",
+      "tp": "28955-kinga-jendrasik"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Jean Magny",
+      "nat": "FRA",
+      "tp": "337524-jean-magny"
+     },
+     "b": {
+      "n": "Kevin Cadoni",
+      "nat": "ITA",
+      "tp": "469514-kevin-cadoni"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Bogdan Ozdoev",
+      "nat": "FRA",
+      "tp": "373534-bogdan-ozdoev"
+     },
+     "b": {
+      "n": "Axel Djarallah",
+      "nat": "DZA",
+      "tp": "544191-axel-djarallah"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Andrii Misiuk",
+      "nat": "UKR",
+      "tp": "342716-andriy-misiuk"
+     },
+     "b": {
+      "n": "Giresse Tsague",
+      "nat": "SEN",
+      "tp": "469255-gireesse-tsague"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WSW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Assita Ouattara",
+      "nat": "FRA",
+      "tp": "501325-assita-ouattara-ouattara"
+     },
+     "b": {
+      "n": "Ghita Chafik",
+      "nat": "MAR"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "LW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Djihad Hireche-Baghdad",
+      "nat": "DZA"
+     },
+     "b": {
+      "n": "Viktor Janković",
+      "nat": "SRB"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "WSW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Maria Guedez",
+      "nat": "VEN"
+     },
+     "b": {
+      "n": "Natasha Pazarioti",
+      "nat": "GRC"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "MW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Daniel Donatello",
+      "nat": "BRA"
+     },
+     "b": {
+      "n": "Khamzat Akhmadov",
+      "nat": "DEU"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "FW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Akram Nasri",
+      "nat": "DZA"
+     },
+     "b": {
+      "n": "Ludovic Agoue",
+      "nat": "CMR"
+     }
+    }
+   ],
+   "sources": [
+    "https://lasueur.com/evenements/ares-46",
+    "https://www.ufc-fr.com/event-769.html"
+   ]
+  },
+  {
    "id": "bx-kabayel-hysa",
    "sport": "boxe",
    "org": "Boxe",
@@ -837,12 +1018,13 @@
       "rec": "28-2-0",
       "champ": 1,
       "tp": "222503-michal-cieslak"
-     }
+     },
+     "t": "2026-12-06T03:45:00Z"
     },
     {
      "s": "main",
      "w": "Moyens",
-     "r": 10,
+     "r": 12,
      "ru": 1,
      "a": {
       "n": "Vergil Ortiz Jr.",
@@ -891,14 +1073,32 @@
       "rec": "32-6-0"
      },
      "ru": 1
+    },
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Marco Romero",
+      "nat": "USA",
+      "rec": "16-0-0"
+     },
+     "b": {
+      "n": "Cruse Stewart",
+      "nat": "USA",
+      "rec": "10-4-0",
+      "tp": "224617-cruse-stewart"
+     }
     }
    ],
    "sources": [
-    "https://britishboxingnews.co.uk/blogs/benavidez-vs-cieslak-full-card-uk-start-time-ring-walks-and-how-to-watch/",
-    "https://split-decision.co.uk/boxing-news/benavidez-vs-cieslak/"
+    "https://www.dazn.com/en-US/news/boxing/david-benavidez-vs-michal-cieslak-undercard-fighters-date-start-time-ringwalks/1gkq39bk4mhkx1lfe75u1mefwx",
+    "https://sports.yahoo.com/boxing/article/david-benavidez-vs-michal-cieslak-full-fight-card-start-time-ring-walks-odds-how-to-watch-saturdays-title-fight-003220785.html"
    ],
    "tvx": [
-    "DAZN PPV (Royaume-Uni, États-Unis)"
+    "DAZN PPV (Royaume-Uni)",
+    "DAZN PPV / Prime Video PPV (États-Unis)"
    ]
   },
   {
@@ -958,8 +1158,13 @@
    "tbc": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2026-12-11T17:00:00Z",
+     "free": "The Ring / TikTok (Netflix)"
+    },
+    {
      "k": "main",
-     "t": "2026-12-11T17:00:00Z"
+     "t": "2026-12-11T22:00:00Z"
     }
    ],
    "fights": [
@@ -972,20 +1177,21 @@
       "n": "Tyson Fury",
       "nat": "GBR",
       "star": 1,
-      "tp": "202714-tyson-fury"
+      "tp": "202714-tyson-fury",
+      "nick": "The Gypsy King"
      },
      "b": {
       "n": "Anthony Joshua",
       "nat": "GBR",
       "star": 1,
-      "tp": "212010-anthony-joshua-aj"
-     },
-     "title": "Titre WBA heavyweight (vacant)"
+      "tp": "212010-anthony-joshua-aj",
+      "nick": "AJ"
+     }
     },
     {
      "s": "main",
      "w": "Lourds",
-     "r": 12,
+     "r": 10,
      "ru": 1,
      "a": {
       "n": "Deontay Wilder",
@@ -995,10 +1201,10 @@
       "tp": "202716-deontay-wilder-the-bronze-bomber"
      },
      "b": {
-      "n": "Jai Opetaia",
-      "nat": "AUS",
-      "rec": "31-0-0",
-      "tp": "222379-jai-opetaia"
+      "n": "Martin Bakole",
+      "nat": "COD",
+      "rec": "21-2-1",
+      "tp": "215997-martin-bakole-ilunga"
      }
     },
     {
@@ -1007,16 +1213,13 @@
      "r": 10,
      "ru": 1,
      "a": {
-      "n": "Martin Bakole",
-      "nat": "COD",
-      "rec": "21-2-1",
-      "tp": "215997-martin-bakole-ilunga"
+      "n": "Moses Jolly",
+      "rec": "12-0-1",
+      "tp": "338266-moses-jolly"
      },
      "b": {
-      "n": "Solomon Adebayo",
-      "nat": "NGA",
-      "rec": "15-0-0",
-      "tp": "329713-solomon-adebayo"
+      "n": "Igor Adiel Macedo",
+      "rec": "15-1-0"
      }
     },
     {
@@ -1036,13 +1239,149 @@
       "rec": "11-2-0",
       "tp": "290772-michael-essomba"
      }
+    },
+    {
+     "s": "prelims",
+     "w": "Légers",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Joe Cordina",
+      "nat": "GBR",
+      "rec": "19-1-0",
+      "tp": "216056-joe-cordina"
+     },
+     "b": {
+      "n": "Mauricio Lara",
+      "nat": "MEX",
+      "rec": "31-3-2",
+      "wk": "Mauricio Lara"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Plumes",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Hayato Tsutsumi",
+      "nat": "JPN",
+      "rec": "9-0-0",
+      "tp": "343338-hayato-tsutsumi"
+     },
+     "b": {
+      "n": "Victor Pasillas",
+      "nat": "USA",
+      "rec": "19-1-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-plumes",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Reito Tsutsumi",
+      "nat": "JPN",
+      "rec": "6-0-0",
+      "tp": "493346-reito-tsutsumi"
+     },
+     "b": {
+      "n": "Muheeb Fazeldin",
+      "rec": "14-1-1"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Mi-lourds",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Constantino Nanga",
+      "rec": "15-0-0",
+      "tp": "316590-constantino-nanga-costas"
+     },
+     "b": {
+      "n": "Lerrone Richards",
+      "nat": "GBR",
+      "rec": "19-2-0",
+      "tp": "219828-lerrone-richards-sniper-the-boss"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-mouches",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Mikie Tallon",
+      "nat": "GBR",
+      "rec": "15-0-1",
+      "tp": "408422-mikie-tallon"
+     },
+     "b": {
+      "n": "Sean Bruce",
+      "rec": "8-3-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-plumes",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Mohammed Alakel",
+      "nat": "SAU",
+      "rec": "9-0-0",
+      "tp": "455928-mohammed-alakel"
+     },
+     "b": {
+      "n": "Rogger Rivera",
+      "nat": "PER",
+      "rec": "3-7-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-welters",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Odel Kamara",
+      "nat": "GBR",
+      "rec": "1-0-0",
+      "tp": "490452-odel-kamara"
+     },
+     "b": {
+      "n": "Patrik Matejcek",
+      "nat": "CZE",
+      "rec": "6-1-0",
+      "tp": "468583-patrik-matejcek"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Lourds",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Roman Fury",
+      "nat": "GBR",
+      "rec": "6-0-0",
+      "tp": "354957-roman-fury"
+     },
+     "b": {
+      "n": "Adam Kolařík",
+      "nat": "CZE",
+      "rec": "10-12-0",
+      "tp": "264270-adam-kolarik"
+     }
     }
    ],
    "sources": [
-    "https://www.thestar.com.my/sport/boxing/2026/10/09/boxing-cardiff-stadium-application-seeks-1-am-slot-for-fury-v-joshua-ring-walks",
-    "https://www.fightmag.com/two-fights-added-to-fury-vs-joshua-undercard/"
+    "https://www.boxinginsider.com/headlines/fury-vs-joshua-prelims-set-with-eight-fights-added-cordina-faces-lara-in-cardiff/",
+    "https://www.fightmag.com/joe-cordina-vs-mauricio-lara-leads-fury-joshua-prelims/"
    ],
-   "partial": 1,
    "tvx": [
     "Netflix (monde entier)"
    ]
@@ -1582,7 +1921,7 @@
    "id": "bx-yoka-miller",
    "sport": "boxe",
    "org": "Boxe",
-   "name": "Matchroom Boxing",
+   "name": "The Showdown II",
    "a": "Yoka",
    "b": "Miller",
    "venue": "The Grand Arena",
@@ -1609,7 +1948,8 @@
       "nat": "FRA",
       "rec": "16-3-0",
       "star": 1,
-      "tp": "228969-tony-yoka-la-conquete"
+      "tp": "228969-tony-yoka-la-conquete",
+      "nick": "The Artist"
      },
      "b": {
       "n": "Jarrell Miller",
@@ -1621,7 +1961,7 @@
     },
     {
      "s": "main",
-     "w": "Super-moyens",
+     "w": "Mi-lourds",
      "r": 10,
      "ru": 1,
      "a": {
@@ -1637,20 +1977,12 @@
     }
    ],
    "sources": [
-    "https://www.dazn.com/fr-FR/news/boxe/tony-yoka-de-retour-face-a-jarrell-miller/sslj38ls2rjz1kcb4j9gb5m15",
+    "https://www.matchroomboxing.com/news/big-baby-miller-faces-tony-yoka-in-accra-on-december-20/",
     "https://boxemag.ouest-france.fr/evenement/tony-yoka-vs-jarrell-miller/"
    ]
   }
  ],
  "agenda": [
-  {
-   "sport": "mma",
-   "date": "2026-12-11",
-   "name": "ARES 46",
-   "org": "ARES · Adidas Arena, Paris",
-   "note": "Alexis Nicolas vs Bilal Bakhouche-Chareuf en tête d'affiche, Jade Jorand au programme · carte à confirmer",
-   "fr": 1
-  },
   {
    "sport": "boxe",
    "date": "2026-12-19",

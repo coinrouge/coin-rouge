@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:12:14.686Z",
+ "updated": "2026-12-04T03:53:16.975Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2724,11 +2724,11 @@
     "VOOsport World (Belgique)",
     "Paramount+ (États-Unis)"
    ],
-   "id": "fn-garry-amosov",
+   "id": "fn-adesanya-kopylov",
    "org": "UFC",
    "name": "UFC Fight Night",
-   "a": "Garry",
-   "b": "Amosov",
+   "a": "Adesanya",
+   "b": "Kopylov",
    "venue": "anb Arena",
    "city": "Riyadh",
    "ctry": "KSA",
@@ -2747,21 +2747,37 @@
    "fights": [
     {
      "s": "main",
-     "w": "WW",
+     "w": "MW",
      "r": 5,
+     "a": {
+      "n": "Israel Adesanya",
+      "rec": "24-6-0",
+      "nat": "NGR",
+      "wk": "Israel Adesanya",
+      "nick": "The Last Stylebender"
+     },
+     "b": {
+      "n": "Roman Kopylov",
+      "rec": "16-5-0",
+      "nat": "RUS",
+      "wk": "Roman Kopylov"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 3,
      "a": {
       "n": "Ian Machado Garry",
       "rec": "17-2-0",
       "nat": "IRL",
-      "wk": "Ian Machado Garry",
-      "nick": "The Future"
+      "wk": "Ian Machado Garry"
      },
      "b": {
       "n": "Yaroslav Amosov",
       "rec": "30-1-0",
       "nat": "UKR",
-      "wk": "Yaroslav Amosov",
-      "nick": "Dynamo"
+      "wk": "Yaroslav Amosov"
      }
     },
     {
@@ -2837,7 +2853,9 @@
       "nat": "KGZ"
      },
      "b": {
-      "n": "Ivan Gnizditskiy"
+      "n": "Ivan Gnizditskiy",
+      "rec": "7-0-0",
+      "nat": "RUS"
      }
     },
     {
@@ -2877,7 +2895,9 @@
      "w": "MW",
      "r": 3,
      "a": {
-      "n": "Modestino Rodrigues"
+      "n": "Modestino Rodrigues",
+      "rec": "8-1-0",
+      "nat": "BRA"
      },
      "b": {
       "n": "Matthieu Letho Duclos",
@@ -2938,7 +2958,9 @@
      "w": "MW",
      "r": 3,
      "a": {
-      "n": "Anvarbek Daniyalbekov"
+      "n": "Anvarbek Daniyalbekov",
+      "rec": "14-1-0",
+      "nat": "RUS"
      },
      "b": {
       "n": "Robert Bryczek",
@@ -2948,7 +2970,7 @@
      }
     }
    ],
-   "wiki": "UFC Fight Night 295"
+   "wiki": "UFC Fight Night: Adesanya vs. Kopylov"
   },
   {
    "id": "bx-benavidez-cieslak",
@@ -2988,12 +3010,13 @@
       "rec": "28-2-0",
       "champ": 1,
       "tp": "222503-michal-cieslak"
-     }
+     },
+     "t": "2026-12-06T03:45:00Z"
     },
     {
      "s": "main",
      "w": "Moyens",
-     "r": 10,
+     "r": 12,
      "ru": 1,
      "a": {
       "n": "Vergil Ortiz Jr.",
@@ -3042,10 +3065,28 @@
       "rec": "32-6-0"
      },
      "ru": 1
+    },
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Marco Romero",
+      "nat": "USA",
+      "rec": "16-0-0"
+     },
+     "b": {
+      "n": "Cruse Stewart",
+      "nat": "USA",
+      "rec": "10-4-0",
+      "tp": "224617-cruse-stewart"
+     }
     }
    ],
    "tvx": [
-    "DAZN PPV (Royaume-Uni, États-Unis)"
+    "DAZN PPV (Royaume-Uni)",
+    "DAZN PPV / Prime Video PPV (États-Unis)"
    ]
   },
   {
@@ -3062,8 +3103,13 @@
    "tbc": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2026-12-11T17:00:00Z",
+     "free": "The Ring / TikTok (Netflix)"
+    },
+    {
      "k": "main",
-     "t": "2026-12-11T17:00:00Z"
+     "t": "2026-12-11T22:00:00Z"
     }
    ],
    "fights": [
@@ -3085,13 +3131,12 @@
       "star": 1,
       "tp": "212010-anthony-joshua-aj",
       "nick": "AJ"
-     },
-     "title": "Titre WBA heavyweight (vacant)"
+     }
     },
     {
      "s": "main",
      "w": "Lourds",
-     "r": 12,
+     "r": 10,
      "ru": 1,
      "a": {
       "n": "Deontay Wilder",
@@ -3101,10 +3146,10 @@
       "tp": "202716-deontay-wilder-the-bronze-bomber"
      },
      "b": {
-      "n": "Jai Opetaia",
-      "nat": "AUS",
-      "rec": "31-0-0",
-      "tp": "222379-jai-opetaia"
+      "n": "Martin Bakole",
+      "nat": "COD",
+      "rec": "21-2-1",
+      "tp": "215997-martin-bakole-ilunga"
      }
     },
     {
@@ -3113,16 +3158,13 @@
      "r": 10,
      "ru": 1,
      "a": {
-      "n": "Martin Bakole",
-      "nat": "COD",
-      "rec": "21-2-1",
-      "tp": "215997-martin-bakole-ilunga"
+      "n": "Moses Jolly",
+      "rec": "12-0-1",
+      "tp": "338266-moses-jolly"
      },
      "b": {
-      "n": "Solomon Adebayo",
-      "nat": "NGA",
-      "rec": "15-0-0",
-      "tp": "329713-solomon-adebayo"
+      "n": "Igor Adiel Macedo",
+      "rec": "15-1-0"
      }
     },
     {
@@ -3142,11 +3184,330 @@
       "rec": "11-2-0",
       "tp": "290772-michael-essomba"
      }
+    },
+    {
+     "s": "prelims",
+     "w": "Légers",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Joe Cordina",
+      "nat": "GBR",
+      "rec": "19-1-0",
+      "tp": "216056-joe-cordina"
+     },
+     "b": {
+      "n": "Mauricio Lara",
+      "nat": "MEX",
+      "rec": "31-3-2",
+      "wk": "Mauricio Lara"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Plumes",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Hayato Tsutsumi",
+      "nat": "JPN",
+      "rec": "9-0-0",
+      "tp": "343338-hayato-tsutsumi"
+     },
+     "b": {
+      "n": "Victor Pasillas",
+      "nat": "USA",
+      "rec": "19-1-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-plumes",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Reito Tsutsumi",
+      "nat": "JPN",
+      "rec": "6-0-0",
+      "tp": "493346-reito-tsutsumi"
+     },
+     "b": {
+      "n": "Muheeb Fazeldin",
+      "rec": "14-1-1"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Mi-lourds",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Constantino Nanga",
+      "rec": "15-0-0",
+      "tp": "316590-constantino-nanga-costas"
+     },
+     "b": {
+      "n": "Lerrone Richards",
+      "nat": "GBR",
+      "rec": "19-2-0",
+      "tp": "219828-lerrone-richards-sniper-the-boss"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-mouches",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Mikie Tallon",
+      "nat": "GBR",
+      "rec": "15-0-1",
+      "tp": "408422-mikie-tallon"
+     },
+     "b": {
+      "n": "Sean Bruce",
+      "rec": "8-3-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-plumes",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Mohammed Alakel",
+      "nat": "SAU",
+      "rec": "9-0-0",
+      "tp": "455928-mohammed-alakel"
+     },
+     "b": {
+      "n": "Rogger Rivera",
+      "nat": "PER",
+      "rec": "3-7-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-welters",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Odel Kamara",
+      "nat": "GBR",
+      "rec": "1-0-0",
+      "tp": "490452-odel-kamara"
+     },
+     "b": {
+      "n": "Patrik Matejcek",
+      "nat": "CZE",
+      "rec": "6-1-0",
+      "tp": "468583-patrik-matejcek"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Lourds",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Roman Fury",
+      "nat": "GBR",
+      "rec": "6-0-0",
+      "tp": "354957-roman-fury"
+     },
+     "b": {
+      "n": "Adam Kolařík",
+      "nat": "CZE",
+      "rec": "10-12-0",
+      "tp": "264270-adam-kolarik"
+     }
     }
    ],
-   "partial": 1,
    "tvx": [
     "Netflix (monde entier)"
+   ]
+  },
+  {
+   "id": "ares-46",
+   "sport": "mma",
+   "org": "ARES",
+   "name": "ARES 46",
+   "a": "Nicolas",
+   "b": "Bakhouche-Chareuf",
+   "venue": "Adidas Arena",
+   "city": "Paris",
+   "ctry": "FRA",
+   "tz": "Europe/Paris",
+   "tbc": 1,
+   "segs": [
+    {
+     "k": "prelims",
+     "t": "2026-12-11T18:30:00Z"
+    },
+    {
+     "k": "main",
+     "t": "2026-12-11T19:30:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 5,
+     "ru": 1,
+     "a": {
+      "n": "Alexis Nicolas",
+      "nat": "FRA",
+      "tp": "390558-nicolas-alexis",
+      "nick": "Barboza",
+      "fr": 1
+     },
+     "b": {
+      "n": "Bilal Bakhouche-Chareuf",
+      "nat": "FRA",
+      "tp": "336985-bilal-bakhouche-chareuf",
+      "fr": 1
+     }
+    },
+    {
+     "s": "main",
+     "w": "WSW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Jade Jorand",
+      "nat": "FRA",
+      "tp": "238470-jade-jorand",
+      "fr": 1
+     },
+     "b": {
+      "n": "Kinga Jendrasik",
+      "nat": "POL",
+      "tp": "28955-kinga-jendrasik"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Jean Magny",
+      "nat": "FRA",
+      "tp": "337524-jean-magny",
+      "fr": 1
+     },
+     "b": {
+      "n": "Kevin Cadoni",
+      "nat": "ITA",
+      "tp": "469514-kevin-cadoni"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Bogdan Ozdoev",
+      "nat": "FRA",
+      "tp": "373534-bogdan-ozdoev",
+      "fr": 1
+     },
+     "b": {
+      "n": "Axel Djarallah",
+      "nat": "DZA",
+      "tp": "544191-axel-djarallah"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Andrii Misiuk",
+      "nat": "UKR",
+      "tp": "342716-andriy-misiuk"
+     },
+     "b": {
+      "n": "Giresse Tsague",
+      "nat": "SEN",
+      "tp": "469255-gireesse-tsague"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WSW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Assita Ouattara",
+      "nat": "FRA",
+      "tp": "501325-assita-ouattara-ouattara",
+      "fr": 1
+     },
+     "b": {
+      "n": "Ghita Chafik",
+      "nat": "MAR"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "LW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Djihad Hireche-Baghdad",
+      "nat": "DZA"
+     },
+     "b": {
+      "n": "Viktor Janković",
+      "nat": "SRB"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "WSW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Maria Guedez",
+      "nat": "VEN"
+     },
+     "b": {
+      "n": "Natasha Pazarioti",
+      "nat": "GRC"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "MW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Daniel Donatello",
+      "nat": "BRA"
+     },
+     "b": {
+      "n": "Khamzat Akhmadov",
+      "nat": "DEU"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "FW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Akram Nasri",
+      "nat": "DZA"
+     },
+     "b": {
+      "n": "Ludovic Agoue",
+      "nat": "CMR"
+     }
+    }
    ]
   },
   {
@@ -3599,7 +3960,7 @@
    "id": "bx-yoka-miller",
    "sport": "boxe",
    "org": "Boxe",
-   "name": "Matchroom Boxing",
+   "name": "The Showdown II",
    "a": "Yoka",
    "b": "Miller",
    "venue": "The Grand Arena",
@@ -3627,6 +3988,7 @@
       "rec": "16-3-0",
       "star": 1,
       "tp": "228969-tony-yoka-la-conquete",
+      "nick": "The Artist",
       "fr": 1
      },
      "b": {
@@ -3639,7 +4001,7 @@
     },
     {
      "s": "main",
-     "w": "Super-moyens",
+     "w": "Mi-lourds",
      "r": 10,
      "ru": 1,
      "a": {
@@ -4436,14 +4798,6 @@
    "org": "UFC Fight Night"
   },
   {
-   "sport": "mma",
-   "date": "2026-12-11",
-   "name": "ARES 46",
-   "org": "ARES · Adidas Arena, Paris",
-   "note": "Alexis Nicolas vs Bilal Bakhouche-Chareuf en tête d'affiche, Jade Jorand au programme · carte à confirmer",
-   "fr": 1
-  },
-  {
    "sport": "boxe",
    "date": "2026-12-19",
    "name": "Palatina Boxing 10",
@@ -5162,6 +5516,12 @@
    "mma"
   ],
   [
+   "Ivan Gnizditskiy",
+   "RUS",
+   "7-0-0",
+   "mma"
+  ],
+  [
    "Brad Tavares",
    "USA",
    "21-12-0",
@@ -5609,6 +5969,18 @@
    "Joseph Kropschot",
    "USA",
    "10-3-0",
+   "mma"
+  ],
+  [
+   "Anvarbek Daniyalbekov",
+   "RUS",
+   "14-1-0",
+   "mma"
+  ],
+  [
+   "Modestino Rodrigues",
+   "BRA",
+   "8-1-0",
    "mma"
   ],
   [
@@ -6428,6 +6800,12 @@
    "mma"
   ],
   [
+   "Mairon Santos",
+   "BRA",
+   "17-1-0",
+   "mma"
+  ],
+  [
    "Quillan Salkilld",
    "AUS",
    "13-1-0",
@@ -6581,6 +6959,12 @@
    "John Mitchell",
    "IRL",
    "12-3-0",
+   "mma"
+  ],
+  [
+   "Akbar Abdullaev",
+   "KGZ",
+   "14-0-0",
    "mma"
   ],
   [
@@ -6860,12 +7244,6 @@
    "mma"
   ],
   [
-   "Mairon Santos",
-   "BRA",
-   "17-1-0",
-   "mma"
-  ],
-  [
    "Kaan Ofli",
    "AUS",
    "14-4-1",
@@ -7073,12 +7451,6 @@
    "Ryan Kuse",
    "USA",
    "9-3-0",
-   "mma"
-  ],
-  [
-   "Pavel Andrusca",
-   "MDA",
-   "9-0-0",
    "mma"
   ],
   [
@@ -7535,6 +7907,12 @@
    "Francesco Nuzzi",
    "ITA",
    "12-2-0",
+   "mma"
+  ],
+  [
+   "Pavel Andrusca",
+   "MDA",
+   "9-0-0",
    "mma"
   ],
   [
@@ -12704,6 +13082,12 @@
    "mma"
   ],
   [
+   "Alexis Nicolas",
+   "FRA",
+   "",
+   "mma"
+  ],
+  [
    "Allan Landouzy",
    "FRA",
    "",
@@ -12713,6 +13097,12 @@
    "Anthony Morel",
    "FRA",
    "6-2-0",
+   "mma"
+  ],
+  [
+   "Assita Ouattara",
+   "FRA",
+   "",
    "mma"
   ],
   [
@@ -12737,6 +13127,18 @@
    "Benoit Prigent",
    "FRA",
    "3-0-0",
+   "mma"
+  ],
+  [
+   "Bilal Bakhouche-Chareuf",
+   "FRA",
+   "",
+   "mma"
+  ],
+  [
+   "Bogdan Ozdoev",
+   "FRA",
+   "",
    "mma"
   ],
   [
@@ -12765,6 +13167,18 @@
   ],
   [
    "Ilian Bouafia",
+   "FRA",
+   "",
+   "mma"
+  ],
+  [
+   "Jade Jorand",
+   "FRA",
+   "",
+   "mma"
+  ],
+  [
+   "Jean Magny",
    "FRA",
    "",
    "mma"
@@ -13043,6 +13457,8 @@
   "Marc-André Barriault": "26658-marc-andre-barriault",
   "Marwan Rahiki": "388487-marwan-rahiki",
   "Michelle Montague": "237486-michell-montague",
-  "Yair Rodríguez": "70995-yair-rodriguez"
+  "Yair Rodríguez": "70995-yair-rodriguez",
+  "Ivan Gnizditskiy": "192710-ivan-gnizditskiy",
+  "Pavel Andrusca": "288273-pavel-andrusca"
  }
 }

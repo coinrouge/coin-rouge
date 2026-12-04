@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:53:16.975Z",
+ "updated": "2026-12-04T20:47:17.548Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2347,7 +2347,7 @@
      },
      "res": {
       "w": "b",
-      "method": "TKO (genou et coups)",
+      "method": "KO (genou et coups)",
       "round": 1,
       "time": "3:50"
      }
@@ -2618,6 +2618,12 @@
       "n": "Jevgenijs Aleksejevs",
       "wk": "Jevgenijs Aleksejevs",
       "nick": "The Hurricane"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 12,
+      "time": ""
      }
     },
     {
@@ -2631,6 +2637,12 @@
      "b": {
       "n": "Andrew Tabiti",
       "wk": "Andrew Tabiti"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime",
+      "round": 10,
+      "time": ""
      }
     },
     {
@@ -2644,6 +2656,12 @@
      "b": {
       "n": "Jesse Hart",
       "wk": "Jesse Hart"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision partagée",
+      "round": 10,
+      "time": ""
      }
     },
     {
@@ -2656,6 +2674,12 @@
      },
      "b": {
       "n": "Gaetan Ntambwe"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime",
+      "round": 10,
+      "time": ""
      }
     },
     {
@@ -2667,6 +2691,12 @@
      },
      "b": {
       "n": "Jake Jon Cleary"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 6,
+      "time": ""
      }
     },
     {
@@ -2680,6 +2710,12 @@
      "b": {
       "n": "Charles Martin",
       "wk": "Charles Martin (boxer)"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10,
+      "time": ""
      }
     },
     {
@@ -2691,6 +2727,12 @@
      },
      "b": {
       "n": "Aaron Ssewalu"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 3,
+      "time": "1:07"
      }
     },
     {
@@ -2702,6 +2744,12 @@
      },
      "b": {
       "n": "John Franck Mendy"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 8,
+      "time": "2:59"
      }
     },
     {
@@ -2713,6 +2761,12 @@
      },
      "b": {
       "n": "Bharany Velmurugan"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 1,
+      "time": "1:36"
      }
     }
    ],

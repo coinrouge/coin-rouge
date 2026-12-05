@@ -10,7 +10,8 @@ on:
     - cron: "41 1,4 * * 0,6"        # nuits vers samedi et dimanche (UTC)
 permissions:
   contents: write
-concurrency: { group: live, cancel-in-progress: true }
+  actions: write   # pour se relancer lui-même (les lancements programmés de GitHub sont souvent sautés)
+concurrency: { group: live, cancel-in-progress: false }
 jobs:
   live:
     runs-on: ubuntu-latest
@@ -25,6 +26,13 @@ jobs:
           git config user.name "coin-rouge-bot"
           git config user.email "actions@users.noreply.github.com"
           mkdir -p out
+          # Prochaine soirée : secondes avant sa fenêtre (90 min avant le début), 0 si on y est, -1 si rien dans les 12 h
+          attente() { node -e '
+            const d=require("./data/events.json"),t=Date.now();let best=-1;
+            for(const e of d.events){const s=e.segs.map(x=>Date.parse(x.t)).filter(Boolean);if(!s.length)continue;
+              const a=Math.min(...s)-90*60e3,b=Math.max(...s)+5*3600e3;if(e.fights.length&&e.fights.every(f=>f.res))continue;
+              if(t>=a&&t<=b){best=0;break;} if(a>t&&a-t<12*3600e3){const w=Math.round((a-t)/1e3);if(best<0||w<best)best=w;}}
+            console.log(best);'; }
           # Soirée en cours ou qui commence dans moins de 90 min ?
           enCours() { node -e '
             const d=require("./data/events.json"),t=Date.now();
@@ -34,7 +42,12 @@ jobs:
           debut=$(date +%s)
           while [ $(( $(date +%s) - debut )) -lt 20700 ]; do
             git pull -q --rebase || true
-            if ! enCours; then echo "Pas de soirée en cours : arrêt."; break; fi
+            if ! enCours; then
+              w=$(attente)
+              # soirée dans moins de 5 h : on attend sur place ; sinon on s'arrête (relance prévue plus bas)
+              if [ "$w" -gt 0 ] && [ $(( $(date +%s) - debut + w )) -lt 20000 ]; then echo "Soirée dans $((w/60)) min : attente."; sleep $(( w < 1800 ? w : 1800 )); continue; fi
+              echo "Pas de soirée en cours : arrêt."; break
+            fi
             node scripts/update.mjs > out/update.log 2>&1 || true
             # On ne publie que si quelque chose a vraiment changé (pas seulement l'heure de mise à jour)
             if node -e '
@@ -51,3 +64,16 @@ jobs:
             fi
             sleep 300
           done
+      # Relance automatique : si une soirée est en cours ou commence dans les 12 h, on repart pour un tour
+      - name: Relance si besoin
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git pull -q --rebase || true
+          w=$(node -e '
+            const d=require("./data/events.json"),t=Date.now();let ok=false;
+            for(const e of d.events){const s=e.segs.map(x=>Date.parse(x.t)).filter(Boolean);if(!s.length)continue;
+              const a=Math.min(...s)-90*60e3,b=Math.max(...s)+5*3600e3;if(e.fights.length&&e.fights.every(f=>f.res))continue;
+              if(t<=b&&a-t<12*3600e3)ok=true;}
+            console.log(ok?1:0);')
+          if [ "$w" = "1" ]; then gh workflow run live.yml --ref main && echo "Relancé."; else echo "Rien à suivre : pas de relance."; fi

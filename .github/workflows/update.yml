@@ -9,6 +9,7 @@ on:
     paths: ["scripts/update.mjs", "data/overrides.json", "data/presse.json", "data/tapology.json", ".github/workflows/update.yml"]
 permissions:
   contents: write
+  actions: write
 concurrency: { group: update, cancel-in-progress: false }
 jobs:
   update:
@@ -28,3 +29,16 @@ jobs:
       # Pronos : garde la base Supabase éveillée et relance la copie des combats (clé publique, sans risque)
       - run: |
           curl -s -m 20 -X POST "https://ggzlvczbbtwaqftuilck.supabase.co/rest/v1/rpc/fr_ping" -H "apikey: sb_publishable_QnpT5Iept57BszKZLvgTcA_bf6bvwLo" -H "Content-Type: application/json" -d '{}' || true
+      # Filet de sécurité : si une soirée approche et que le suivi en direct ne tourne pas, on le lance
+      - name: Lancer le suivi en direct si besoin
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          w=$(node -e '
+            const d=require("./data/events.json"),t=Date.now();let ok=false;
+            for(const e of d.events){const s=e.segs.map(x=>Date.parse(x.t)).filter(Boolean);if(!s.length)continue;
+              const a=Math.min(...s)-90*60e3,b=Math.max(...s)+5*3600e3;if(e.fights.length&&e.fights.every(f=>f.res))continue;
+              if(t<=b&&a-t<5*3600e3)ok=true;}
+            console.log(ok?1:0);')
+          n=$(gh run list --workflow live.yml --status in_progress --json databaseId --jq length || echo 0)
+          q=$(gh run list --workflow live.yml --status queued --json databaseId --jq length || echo 0)
+          if [ "$w" = "1" ] && [ "$n" = "0" ] && [ "$q" = "0" ]; then gh workflow run live.yml --ref main && echo "Suivi lancé."; else echo "Rien à faire."; fi

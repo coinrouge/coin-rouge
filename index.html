@@ -1626,12 +1626,16 @@ const RADAR=[
 /* Durées estimées par combat, entrées des combattants et pauses comprises (en minutes) */
 /* Durée moyenne d'un combat MMA, entrées comprises : beaucoup de finish, donc nettement moins que la durée maximale (3 rounds : 17 min de combat + repos, 5 rounds : 29) */
 /* Recalé le 15 nov. 2026 sur l'UFC 334 (on était souvent en avance) : entrées, présentations, pubs et interviews prennent plus de temps */
-const DUR={3:37,5:45}; /* UFC 334 : ~35-40 min entre deux débuts de combat, même avec des KO rapides */
+const DUR={3:37,5:45}; /* UFC numéroté (PPV) : ~35-40 min entre deux débuts de combat, mesuré sur l'UFC 334 */
+/* UFC Fight Night et PFL : moins de pubs (UFC Fight Night Adesanya-Kopylov : 8 prelims en 3 h, soit ~22 min par combat) */
+const DUR3={3:26,5:38};
 /* Autres organisations MMA (ARES, Hexagone…) et early prelims : moins de pubs, combats plus rapprochés */
 const DUR2={3:24,5:36};
 /* Boxe : environ 4 min par round + présentations ; heure annoncée par la presse (f.t) prioritaire */
 let DUREV=null; /* soirée en cours de calcul (pour choisir la table de durées) */
-const dur=f=>((DUREV&&DUREV.sport!=="boxe"&&(!/^(UFC|PFL)/.test(DUREV.org||"")||f.s==="early"))?DUR2[f.r]:DUR[f.r])||(f.r*4+6);
+const isPPV=ev=>/^ufc\d/i.test(ev.id||"")||/^UFC \d/.test(ev.name||"");
+const dur=f=>{const e=DUREV;if(!e||e.sport==="boxe")return DUR[f.r]||(f.r*4+6);
+  const T=(!/^(UFC|PFL)/.test(e.org||"")||f.s==="early")?DUR2:isPPV(e)?DUR:DUR3;return T[f.r]||(f.r*4+6);};
 /* Recalage : un combat terminé dont on connaît le round et le temps (ex. KO R1 1:31) a duré beaucoup moins (ou plus) que la moyenne.
    Durée réelle = entrées et présentations (7 min) + temps de combat, repos compris + annonce du résultat (3 min).
    Les combats suivants sont décalés d'autant : les heures estimées se corrigent toutes seules au fil des résultats. */
@@ -1643,8 +1647,8 @@ function realDur(ev,f){
   if(ev.sport==="boxe") return 7+(r.round-1)*(rl+rest)+inRound+3;
   /* MMA : entrées + pub avant, annonce + interview après. UFC/PFL (télé, beaucoup de pubs) : ~27 min hors combat, mesuré sur l'UFC 334 */
   /* early prelims (streaming, peu de pubs) : ~13 min ; prelims et main card télé : ~25 min */
-  const big=/^(UFC|PFL)/.test(ev.org||"")&&f.s!=="early";
-  return (big?18:9)+(r.round-1)*(rl+rest)+inRound+(big?7:4);
+  const big=/^(UFC|PFL)/.test(ev.org||"")&&f.s!=="early", ppv=big&&isPPV(ev);
+  return (ppv?18:big?11:9)+(r.round-1)*(rl+rest)+inRound+(ppv?7:big?5:4);
 }
 function prepEvents(){EVENTS.forEach(ev=>{
   DUREV=ev;
@@ -1657,7 +1661,9 @@ function prepEvents(){EVENTS.forEach(ev=>{
   order.forEach(k=>{
     const sg=ev.segs.find(x=>x.k===k); if(!sg) return;
     /* MMA : le 1er combat d'une partie commence en général ~10 min après le début de la diffusion (présentation) */
-    const st=Date.parse(sg.t)+(ev.sport==="boxe"?0:10*60000); cur=Math.max(cur,st);
+    /* L'heure annoncée d'une partie fait foi : elle n'est jamais repoussée par une partie précédente estimée trop longue
+       (sinon une erreur s'accumule sur toute la soirée et on rate le combat ; le retard réel est rattrapé en direct par liveShift) */
+    const st=Date.parse(sg.t)+(ev.sport==="boxe"?0:10*60000); cur=st;
     /* Combats déjà terminés (résultat connu) d'abord : l'ordre réel peut différer de l'ordre annoncé */
     const l0=ev.fights.filter(f=>f.s===k).slice().reverse(), list=[...l0.filter(f=>f.res&&!f.t),...l0.filter(f=>f.res&&f.t).sort((x,y)=>Date.parse(x.t)-Date.parse(y.t)),...l0.filter(f=>!f.res)];
     /* sure : on n'affiche un combat « en cours » que si son heure de début est CONFIRMÉE (annoncée ou signalée). Sinon : heures estimées seulement */

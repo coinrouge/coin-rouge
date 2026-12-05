@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:27:06.294Z",
+ "updated": "2026-12-05T21:55:15.990Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2813,6 +2813,12 @@
       "rec": "16-5-0",
       "nat": "RUS",
       "wk": "Roman Kopylov"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime",
+      "round": 5,
+      "time": "5:00"
      }
     },
     {
@@ -2830,6 +2836,12 @@
       "rec": "30-1-0",
       "nat": "UKR",
       "wk": "Yaroslav Amosov"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO (front kick to the body and punches)",
+      "round": 4,
+      "time": "3:48"
      }
     },
     {
@@ -2848,7 +2860,7 @@
      },
      "res": {
       "w": "a",
-      "method": "Décision partagée",
+      "method": "Décision unanime",
       "round": 3,
       "time": "5:00"
      }
@@ -5722,7 +5734,7 @@
   [
    "Israel Adesanya",
    "NGR",
-   "24-6-0",
+   "24-7-0",
    "mma"
   ],
   [
@@ -5770,7 +5782,7 @@
   [
    "Roman Kopylov",
    "RUS",
-   "16-5-0",
+   "17-5-0",
    "mma"
   ],
   [
@@ -6292,7 +6304,7 @@
   [
    "Ian Machado Garry",
    "IRL",
-   "17-2-0",
+   "18-2-0",
    "mma"
   ],
   [
@@ -6436,7 +6448,7 @@
   [
    "Yaroslav Amosov",
    "UKR",
-   "30-1-0",
+   "30-2-0",
    "mma"
   ],
   [
@@ -11152,7 +11164,7 @@
   [
    "Galal Yafai",
    "",
-   "9-0-0",
+   "10-0-0",
    "boxe"
   ],
   [

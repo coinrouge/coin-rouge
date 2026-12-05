@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:55:26.682Z",
+ "updated": "2026-12-05T16:13:39.749Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2611,13 +2611,11 @@
      "r": 12,
      "a": {
       "n": "Aaron McKenna",
-      "wk": "Aaron McKenna",
-      "nick": "Silencer"
+      "wk": "Aaron McKenna"
      },
      "b": {
       "n": "Jevgenijs Aleksejevs",
-      "wk": "Jevgenijs Aleksejevs",
-      "nick": "The Hurricane"
+      "wk": "Jevgenijs Aleksejevs"
      },
      "res": {
       "w": "a",
@@ -2997,14 +2995,20 @@
      "r": 3,
      "a": {
       "n": "Marco Tulio",
-      "rec": "14-3-0",
+      "rec": "14-2-0",
       "nat": "BRA"
      },
      "b": {
       "n": "Park Jun-yong",
-      "rec": "18-8-0",
+      "rec": "17-8-0",
       "nat": "KOR",
       "wk": "Jun Yong Park"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision partagée",
+      "round": 3,
+      "time": "5:00"
      }
     },
     {
@@ -3013,14 +3017,20 @@
      "r": 3,
      "a": {
       "n": "Anvarbek Daniyalbekov",
-      "rec": "14-1-0",
+      "rec": "13-1-0",
       "nat": "RUS"
      },
      "b": {
       "n": "Robert Bryczek",
-      "rec": "18-7-0",
+      "rec": "18-6-0",
       "nat": "POL",
       "wk": "Robert Bryczek"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 3,
+      "time": "5:00"
      }
     }
    ],
@@ -3687,6 +3697,20 @@
       "rec": "20-9-0",
       "nat": "USA",
       "wk": "Charles Johnson (fighter)"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LHW",
+     "r": 3,
+     "a": {
+      "n": "Damian Pinas",
+      "rec": "11-1-0",
+      "nat": "ARU",
+      "wk": "Damian Pinas"
+     },
+     "b": {
+      "n": "Christopher Ewert"
      }
     },
     {
@@ -4844,6 +4868,12 @@
    "date": "2027-02-20",
    "name": "Affiche à annoncer",
    "org": "UFC 337 · Orlando"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-02-27",
+   "name": "Affiche à annoncer",
+   "org": "UFC Fight Night"
   },
   {
    "sport": "mma",

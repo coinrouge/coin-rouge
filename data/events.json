@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:44:49.732Z",
+ "updated": "2026-12-06T15:59:04.646Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2805,8 +2805,7 @@
       "n": "Israel Adesanya",
       "rec": "24-6-0",
       "nat": "NGR",
-      "wk": "Israel Adesanya",
-      "nick": "The Last Stylebender"
+      "wk": "Israel Adesanya"
      },
      "b": {
       "n": "Roman Kopylov",
@@ -3787,17 +3786,17 @@
     },
     {
      "s": "main",
-     "w": "Catchweight (165 lbs)",
+     "w": "BW",
      "r": 3,
      "a": {
-      "n": "King Green",
-      "rec": "36-18-1",
+      "n": "Kyler Phillips",
+      "rec": "12-5-0",
       "nat": "USA",
-      "wk": "King Green"
+      "wk": "Kyler Phillips"
      },
      "b": {
-      "n": "Jared Gordon",
-      "rec": "21-10-0",
+      "n": "Ethyn Ewing",
+      "rec": "10-2-0",
       "nat": "USA"
      }
     },

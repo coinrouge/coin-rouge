@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:59:04.646Z",
+ "updated": "2026-12-07T08:03:31.607Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -482,339 +482,6 @@
    "tvx": [
     "DAZN (monde entier)"
    ]
-  },
-  {
-   "tvx": [
-    "TNT Sports (Royaume-Uni)",
-    "VOOsport World (Belgique)",
-    "Paramount+ (États-Unis)"
-   ],
-   "id": "fn-cortesacosta-walker",
-   "org": "UFC",
-   "name": "UFC Fight Night",
-   "a": "Cortes-Acosta",
-   "b": "Walker",
-   "venue": "Meta Apex",
-   "city": "Las Vegas",
-   "ctry": "USA",
-   "tz": "America/Los_Angeles",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-11-07T22:00:00Z"
-    },
-    {
-     "k": "main",
-     "t": "2026-11-08T01:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 5,
-     "a": {
-      "n": "Waldo Cortes-Acosta",
-      "rec": "17-4-0",
-      "nat": "DOM",
-      "wk": "Waldo Cortes-Acosta"
-     },
-     "b": {
-      "n": "Johnny Walker",
-      "rec": "23-10-0",
-      "nat": "BRA",
-      "wk": "Johnny Walker (fighter)"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (coups de poing)",
-      "round": 3,
-      "time": "2:27"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WSW",
-     "r": 3,
-     "a": {
-      "n": "Tatiana Suarez",
-      "rec": "12-1-0",
-      "nat": "USA",
-      "wk": "Tatiana Suarez"
-     },
-     "b": {
-      "n": "Virna Jandiroba",
-      "rec": "23-3-0",
-      "nat": "BRA",
-      "wk": "Virna Jandiroba"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "BW",
-     "r": 3,
-     "a": {
-      "n": "Davey Grant",
-      "rec": "18-8-0",
-      "nat": "GBR",
-      "wk": "Davey Grant"
-     },
-     "b": {
-      "n": "Elijah Smith",
-      "rec": "10-1-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "b",
-      "method": "KO (coups de poing)",
-      "round": 1,
-      "time": "1:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "LHW",
-     "r": 3,
-     "a": {
-      "n": "Billy Elekana",
-      "rec": "10-2-0",
-      "nat": "USA",
-      "wk": "Billy Elekana"
-     },
-     "b": {
-      "n": "Lucas Fernando",
-      "rec": "14-3-0",
-      "nat": "BRA"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WBW",
-     "r": 3,
-     "a": {
-      "n": "Priscila Cachoeira",
-      "rec": "13-9-0",
-      "nat": "BRA",
-      "wk": "Priscila Cachoeira"
-     },
-     "b": {
-      "n": "Nina Nikolija Milošević",
-      "rec": "9-1-0",
-      "nat": "SRB"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (coudes et coups)",
-      "round": 2,
-      "time": "3:40"
-     }
-    },
-    {
-     "s": "main",
-     "w": "FLW",
-     "r": 3,
-     "a": {
-      "n": "Mitch Raposo",
-      "rec": "11-2-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Marcos Degli",
-      "rec": "15-3-0",
-      "nat": "BRA"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Keiichiro Nakamura",
-      "rec": "8-1-0",
-      "nat": "JPN"
-     },
-     "b": {
-      "n": "Ollie Schmid",
-      "rec": "4-3-0",
-      "nat": "HUN"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "HW",
-     "r": 3,
-     "a": {
-      "n": "Gabriel Lorenço",
-      "rec": "8-1-0",
-      "nat": "BRA"
-     },
-     "b": {
-      "n": "Thomas Petersen",
-      "rec": "11-5-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (coups de poing)",
-      "round": 3,
-      "time": "4:47"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WFLW",
-     "r": 3,
-     "a": {
-      "n": "Karine Silva",
-      "rec": "19-7-0",
-      "nat": "BRA",
-      "wk": "Karine Silva"
-     },
-     "b": {
-      "n": "Gabriella Fernandes",
-      "rec": "11-4-0",
-      "nat": "BRA"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "José Mauro Delano",
-      "rec": "16-3-0",
-      "nat": "BRA"
-     },
-     "b": {
-      "n": "Murtazali Magomedov",
-      "rec": "11-0-0",
-      "nat": "KGZ"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Austin Bashi",
-      "rec": "14-2-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Carlos Calderon",
-      "rec": "11-4-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "a",
-      "method": "Soumission (étranglement arrière)",
-      "round": 1,
-      "time": "1:07"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Mantas Kondratavičius",
-      "rec": "9-1-0",
-      "nat": "LTU"
-     },
-     "b": {
-      "n": "Andre Petroski",
-      "rec": "13-6-0",
-      "nat": "USA",
-      "wk": "Andre Petroski"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (coudes et coups)",
-      "round": 2,
-      "time": "4:39"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Ko Seok-hyeon",
-      "rec": "13-3-0",
-      "nat": "KOR"
-     },
-     "b": {
-      "n": "Wellington Turman",
-      "rec": "18-8-0",
-      "nat": "BRA",
-      "wk": "Wellington Turman"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Jonny Parsons",
-      "rec": "9-3-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "José Henrique Souza",
-      "rec": "9-1-0",
-      "nat": "BRA"
-     },
-     "res": {
-      "w": "b",
-      "method": "KO (coups de poing)",
-      "round": 1,
-      "time": "4:16"
-     }
-    }
-   ],
-   "wiki": "UFC Fight Night: Cortes-Acosta vs. Walker"
   },
   {
    "id": "bx-jkitou-corzo",
@@ -3834,6 +3501,20 @@
     },
     {
      "s": "early",
+     "w": "LHW",
+     "r": 3,
+     "a": {
+      "n": "Quentin Pasley"
+     },
+     "b": {
+      "n": "Junior Tafa",
+      "rec": "7-6-0",
+      "nat": "AUS",
+      "wk": "Junior Tafa"
+     }
+    },
+    {
+     "s": "early",
      "w": "WBW",
      "r": 3,
      "a": {
@@ -3850,16 +3531,17 @@
     },
     {
      "s": "early",
-     "w": "LHW",
+     "w": "FW",
      "r": 3,
      "a": {
-      "n": "Quentin Pasley"
+      "n": "Malcolm Wellmaker",
+      "rec": "10-3-0",
+      "nat": "USA"
      },
      "b": {
-      "n": "Junior Tafa",
-      "rec": "7-6-0",
-      "nat": "AUS",
-      "wk": "Junior Tafa"
+      "n": "John Yannis",
+      "rec": "10-5-0",
+      "nat": "USA"
      }
     },
     {
@@ -10924,12 +10606,6 @@
    "Josh Kelly",
    "",
    "18-1-1",
-   "boxe"
-  ],
-  [
-   "Vergil Ortiz Jr.",
-   "",
-   "24-0-0",
    "boxe"
   ],
   [

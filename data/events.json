@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:57:24.717Z",
+ "updated": "2026-12-08T03:55:51.724Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2307,6 +2307,10 @@
    "partial": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2026-12-05T23:00:00Z"
+    },
+    {
      "k": "main",
      "t": "2026-12-06T01:00:00Z"
     }
@@ -2333,13 +2337,17 @@
       "champ": 1,
       "tp": "222503-michal-cieslak"
      },
-     "t": "2026-12-06T03:45:00Z"
+     "t": "2026-12-06T03:45:00Z",
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 3
+     }
     },
     {
      "s": "main",
      "w": "Moyens",
-     "r": 12,
-     "ru": 1,
+     "r": 10,
      "a": {
       "n": "Vergil Ortiz Jr.",
       "nat": "USA",
@@ -2352,6 +2360,11 @@
       "nat": "USA",
       "rec": "23-5-0",
       "tp": "222776-brian-mendoza-la-bala"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision majoritaire",
+      "round": 10
      }
     },
     {
@@ -2369,6 +2382,11 @@
       "nat": "USA",
       "tp": "212737-omar-juarez-el-relampago",
       "rec": "21-2-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision partagée",
+      "round": 10
      }
     },
     {
@@ -2386,7 +2404,11 @@
       "tp": "219221-roberto-valenzuela-jr-viejo",
       "rec": "32-6-0"
      },
-     "ru": 1
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 8
+     }
     },
     {
      "s": "main",
@@ -2403,250 +2425,65 @@
       "nat": "USA",
       "rec": "10-4-0",
       "tp": "224617-cruse-stewart"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 1
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-moyens",
+     "r": 10,
+     "a": {
+      "n": "Elijah Garcia",
+      "nat": "USA"
+     },
+     "b": {
+      "n": "Thomas O'Toole"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 5
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Plumes",
+     "r": 12,
+     "a": {
+      "n": "Luis Reynaldo Nunez"
+     },
+     "b": {
+      "n": "Toshiki Shimomachi"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 12
+     }
+    },
+    {
+     "s": "prelims",
+     "r": 6,
+     "a": {
+      "n": "Ashley Roxana Felix Guadarrama"
+     },
+     "b": {
+      "n": "Naomy Valle"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime",
+      "round": 6
      }
     }
    ],
    "tvx": [
     "DAZN PPV (Royaume-Uni)",
     "DAZN PPV / Prime Video PPV (États-Unis)"
-   ]
-  },
-  {
-   "id": "bx-fury-joshua",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Boxe",
-   "a": "Fury",
-   "b": "Joshua",
-   "venue": "Principality Stadium",
-   "city": "Cardiff",
-   "tz": "Europe/London",
-   "tv": "Netflix",
-   "tbc": 1,
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-12-11T17:00:00Z",
-     "free": "The Ring / TikTok (Netflix)"
-    },
-    {
-     "k": "main",
-     "t": "2026-12-11T22:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 12,
-     "t": "2026-12-12T01:00:00Z",
-     "a": {
-      "n": "Tyson Fury",
-      "nat": "GBR",
-      "star": 1,
-      "tp": "202714-tyson-fury",
-      "nick": "The Gypsy King"
-     },
-     "b": {
-      "n": "Anthony Joshua",
-      "nat": "GBR",
-      "star": 1,
-      "tp": "212010-anthony-joshua-aj",
-      "nick": "AJ"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 10,
-     "ru": 1,
-     "a": {
-      "n": "Deontay Wilder",
-      "nat": "USA",
-      "rec": "45-4-1",
-      "star": 1,
-      "tp": "202716-deontay-wilder-the-bronze-bomber"
-     },
-     "b": {
-      "n": "Martin Bakole",
-      "nat": "COD",
-      "rec": "21-2-1",
-      "tp": "215997-martin-bakole-ilunga"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 10,
-     "ru": 1,
-     "a": {
-      "n": "Moses Jolly",
-      "rec": "12-0-1",
-      "tp": "338266-moses-jolly"
-     },
-     "b": {
-      "n": "Igor Adiel Macedo",
-      "rec": "15-1-0"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 10,
-     "ru": 1,
-     "a": {
-      "n": "Da'Mazion Vanhouter",
-      "nat": "USA",
-      "rec": "14-0-0",
-      "tp": "332101-da-mazion-vanhouter-mazirati"
-     },
-     "b": {
-      "n": "Michael Essomba",
-      "nat": "BEL",
-      "rec": "11-2-0",
-      "tp": "290772-michael-essomba"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Légers",
-     "r": 10,
-     "ru": 1,
-     "a": {
-      "n": "Joe Cordina",
-      "nat": "GBR",
-      "rec": "19-1-0",
-      "tp": "216056-joe-cordina"
-     },
-     "b": {
-      "n": "Mauricio Lara",
-      "nat": "MEX",
-      "rec": "31-3-2",
-      "wk": "Mauricio Lara"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Plumes",
-     "r": 8,
-     "ru": 1,
-     "a": {
-      "n": "Hayato Tsutsumi",
-      "nat": "JPN",
-      "rec": "9-0-0",
-      "tp": "343338-hayato-tsutsumi"
-     },
-     "b": {
-      "n": "Victor Pasillas",
-      "nat": "USA",
-      "rec": "19-1-0"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-plumes",
-     "r": 8,
-     "ru": 1,
-     "a": {
-      "n": "Reito Tsutsumi",
-      "nat": "JPN",
-      "rec": "6-0-0",
-      "tp": "493346-reito-tsutsumi"
-     },
-     "b": {
-      "n": "Muheeb Fazeldin",
-      "rec": "14-1-1"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Mi-lourds",
-     "r": 8,
-     "ru": 1,
-     "a": {
-      "n": "Constantino Nanga",
-      "rec": "15-0-0",
-      "tp": "316590-constantino-nanga-costas"
-     },
-     "b": {
-      "n": "Lerrone Richards",
-      "nat": "GBR",
-      "rec": "19-2-0",
-      "tp": "219828-lerrone-richards-sniper-the-boss"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-mouches",
-     "r": 8,
-     "ru": 1,
-     "a": {
-      "n": "Mikie Tallon",
-      "nat": "GBR",
-      "rec": "15-0-1",
-      "tp": "408422-mikie-tallon"
-     },
-     "b": {
-      "n": "Sean Bruce",
-      "rec": "8-3-0"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-plumes",
-     "r": 6,
-     "ru": 1,
-     "a": {
-      "n": "Mohammed Alakel",
-      "nat": "SAU",
-      "rec": "9-0-0",
-      "tp": "455928-mohammed-alakel"
-     },
-     "b": {
-      "n": "Rogger Rivera",
-      "nat": "PER",
-      "rec": "3-7-0"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-welters",
-     "r": 6,
-     "ru": 1,
-     "a": {
-      "n": "Odel Kamara",
-      "nat": "GBR",
-      "rec": "1-0-0",
-      "tp": "490452-odel-kamara"
-     },
-     "b": {
-      "n": "Patrik Matejcek",
-      "nat": "CZE",
-      "rec": "6-1-0",
-      "tp": "468583-patrik-matejcek"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Lourds",
-     "r": 6,
-     "ru": 1,
-     "a": {
-      "n": "Roman Fury",
-      "nat": "GBR",
-      "rec": "6-0-0",
-      "tp": "354957-roman-fury"
-     },
-     "b": {
-      "n": "Adam Kolařík",
-      "nat": "CZE",
-      "rec": "10-12-0",
-      "tp": "264270-adam-kolarik"
-     }
-    }
-   ],
-   "tvx": [
-    "Netflix (monde entier)"
    ]
   },
   {
@@ -2781,7 +2618,8 @@
      "ru": 1,
      "a": {
       "n": "Djihad Hireche-Baghdad",
-      "nat": "DZA"
+      "nat": "DZA",
+      "tp": "469707-djihad-hireche-baghdad"
      },
      "b": {
       "n": "Viktor Janković",
@@ -2813,7 +2651,8 @@
      },
      "b": {
       "n": "Khamzat Akhmadov",
-      "nat": "DEU"
+      "nat": "DEU",
+      "tp": "376037-khamzat-akhmadov"
      }
     },
     {
@@ -2823,13 +2662,255 @@
      "ru": 1,
      "a": {
       "n": "Akram Nasri",
-      "nat": "DZA"
+      "nat": "DZA",
+      "tp": "419954-akram-nasri"
      },
      "b": {
       "n": "Ludovic Agoue",
-      "nat": "CMR"
+      "nat": "CMR",
+      "tp": "432472-ludovic-agoue"
      }
     }
+   ],
+   "tv": "Canal+ Sport"
+  },
+  {
+   "id": "bx-fury-joshua",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Boxe",
+   "a": "Fury",
+   "b": "Joshua",
+   "venue": "Principality Stadium",
+   "city": "Cardiff",
+   "tz": "Europe/London",
+   "tv": "Netflix",
+   "tbc": 1,
+   "segs": [
+    {
+     "k": "prelims",
+     "t": "2026-12-11T20:00:00Z",
+     "free": "YouTube (The Ring)"
+    },
+    {
+     "k": "main",
+     "t": "2026-12-11T23:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Lourds",
+     "r": 12,
+     "t": "2026-12-12T01:00:00Z",
+     "a": {
+      "n": "Tyson Fury",
+      "nat": "GBR",
+      "star": 1,
+      "tp": "202714-tyson-fury",
+      "nick": "The Gypsy King"
+     },
+     "b": {
+      "n": "Anthony Joshua",
+      "nat": "GBR",
+      "star": 1,
+      "tp": "212010-anthony-joshua-aj",
+      "nick": "AJ"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Lourds",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Deontay Wilder",
+      "nat": "USA",
+      "rec": "45-4-1",
+      "star": 1,
+      "tp": "202716-deontay-wilder-the-bronze-bomber"
+     },
+     "b": {
+      "n": "Martin Bakole",
+      "nat": "COD",
+      "rec": "21-2-1",
+      "tp": "215997-martin-bakole-ilunga"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Lourds",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Moses Jolly",
+      "rec": "12-0-1",
+      "tp": "338266-moses-jolly"
+     },
+     "b": {
+      "n": "Igor Adiel Macedo",
+      "rec": "15-1-0"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Lourds",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Da'Mazion Vanhouter",
+      "nat": "USA",
+      "rec": "14-0-0",
+      "tp": "332101-da-mazion-vanhouter-mazirati"
+     },
+     "b": {
+      "n": "Michael Essomba",
+      "nat": "BEL",
+      "rec": "11-2-0",
+      "tp": "290772-michael-essomba"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Légers",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Joe Cordina",
+      "nat": "GBR",
+      "rec": "19-1-0",
+      "tp": "216056-joe-cordina"
+     },
+     "b": {
+      "n": "Mauricio Lara",
+      "nat": "MEX",
+      "rec": "31-3-2",
+      "wk": "Mauricio Lara"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Plumes",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Hayato Tsutsumi",
+      "nat": "JPN",
+      "rec": "9-0-0",
+      "tp": "343338-hayato-tsutsumi"
+     },
+     "b": {
+      "n": "Victor Pasillas",
+      "nat": "USA",
+      "rec": "19-1-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-plumes",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Reito Tsutsumi",
+      "nat": "JPN",
+      "rec": "6-0-0",
+      "tp": "493346-reito-tsutsumi"
+     },
+     "b": {
+      "n": "Muheeb Fazeldin",
+      "rec": "14-1-1",
+      "tp": "224525-muheeb-fazeldin-flashy"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Mi-lourds",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Constantino Nanga",
+      "rec": "15-0-0",
+      "tp": "316590-constantino-nanga-costas"
+     },
+     "b": {
+      "n": "Lerrone Richards",
+      "nat": "GBR",
+      "rec": "19-2-0",
+      "tp": "219828-lerrone-richards-sniper-the-boss"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-mouches",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Mikie Tallon",
+      "nat": "GBR",
+      "rec": "15-0-1",
+      "tp": "408422-mikie-tallon"
+     },
+     "b": {
+      "n": "Sean Bruce",
+      "rec": "8-3-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-plumes",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Mohammed Alakel",
+      "nat": "SAU",
+      "rec": "9-0-0",
+      "tp": "455928-mohammed-alakel"
+     },
+     "b": {
+      "n": "Rogger Rivera",
+      "nat": "PER",
+      "rec": "3-7-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-welters",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Odel Kamara",
+      "nat": "GBR",
+      "rec": "1-0-0",
+      "tp": "490452-odel-kamara"
+     },
+     "b": {
+      "n": "Patrik Matejcek",
+      "nat": "CZE",
+      "rec": "6-1-0",
+      "tp": "468583-patrik-matejcek"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Lourds",
+     "r": 6,
+     "ru": 1,
+     "a": {
+      "n": "Roman Fury",
+      "nat": "GBR",
+      "rec": "6-0-0",
+      "tp": "354957-roman-fury"
+     },
+     "b": {
+      "n": "Adam Kolařík",
+      "nat": "CZE",
+      "rec": "10-12-0",
+      "tp": "264270-adam-kolarik"
+     }
+    }
+   ],
+   "tvx": [
+    "Netflix (monde entier)"
    ]
   },
   {
@@ -3391,12 +3472,14 @@
      "a": {
       "n": "Jonathan Tetteh",
       "nat": "GHA",
-      "rec": "12-0-0"
+      "rec": "12-0-0",
+      "tp": "412232-jonathan-tetteh"
      },
      "b": {
       "n": "Elvis Ahorgah",
       "nat": "GHA",
-      "rec": "15-4-0"
+      "rec": "15-4-0",
+      "tp": "335214-elvis-ahorgah"
      }
     }
    ]
@@ -4199,8 +4282,8 @@
    "sport": "boxe",
    "date": "2026-12-24",
    "name": "Jake Paul vs Cédric Doumbè",
-   "org": "Boxe · Dubaï",
-   "note": "Combat de boxe annoncé · carte et diffusion à venir",
+   "org": "Boxe · Coca-Cola Arena, Dubaï",
+   "note": "8 rounds en lourds-légers · horaires et diffusion à venir",
    "fr": 1
   },
   {
@@ -12837,6 +12920,16 @@
   "Michelle Montague": "237486-michell-montague",
   "Yair Rodríguez": "70995-yair-rodriguez",
   "Ivan Gnizditskiy": "192710-ivan-gnizditskiy",
-  "Pavel Andrusca": "288273-pavel-andrusca"
+  "Pavel Andrusca": "288273-pavel-andrusca",
+  "King Green": "bobby-green-king",
+  "Chase Hooper": "158947-chase-hooper",
+  "Chris Padilla": "56978-chris-padilla",
+  "Ethyn Ewing": "200313-ethyn-ewing",
+  "Malcolm Wellmaker": "180221-malcolm-wellmaker",
+  "Angela Hill": "57525-angela-hill-overkill",
+  "Cody Haddon": "187868-cody-haddon",
+  "Dean Garnett": "22545-dean-garnett",
+  "Ciarán Clarke": "55691-ciaran-clarke",
+  "Lance Gibson Jr.": "109346-lance-gibson-jr"
  }
 }

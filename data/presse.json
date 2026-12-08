@@ -2,493 +2,6 @@
  "_lisezmoi": "Boxe et MMA français, tenus à jour par la veille presse quotidienne (tâche programmée). Format : voir scripts/check-presse.mjs. Heures en UTC (suffixe Z). f.t = heure annoncée par la presse pour un combat (entrée sur le ring).",
  "events": [
   {
-   "id": "bx-buatsi-hutchinson",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Queensberry",
-   "a": "Buatsi",
-   "b": "Hutchinson",
-   "venue": "AO Arena",
-   "city": "Manchester",
-   "tz": "Europe/London",
-   "tv": "DAZN",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-11-07T17:00:00Z",
-     "free": "DAZN"
-    },
-    {
-     "k": "main",
-     "t": "2026-11-07T19:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Mi-lourds",
-     "r": 12,
-     "title": "Titre WBC light heavyweight (vacant)",
-     "a": {
-      "n": "Willy Hutchinson",
-      "nat": "GBR",
-      "tp": "204583-willy-hutchinson-braveheart",
-      "rec": "20-2-0"
-     },
-     "b": {
-      "n": "Joshua Buatsi",
-      "nat": "GBR",
-      "tp": "205234-joshua-buatsi",
-      "rec": "20-1-0"
-     },
-     "t": "2026-11-07T22:00:00Z",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Welters",
-     "r": 12,
-     "sub": "Titre IBO welterweight (vacant)",
-     "a": {
-      "n": "Jack Rafferty",
-      "nat": "GBR",
-      "rec": "27-0-1",
-      "tp": "215459-jack-rafferty-demolition-man"
-     },
-     "b": {
-      "n": "Hovhannes Martirosyan",
-      "nat": "BEL",
-      "rec": "20-1-0",
-      "tp": "221414-hovhannes-maritosyan"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Plumes",
-     "r": 12,
-     "a": {
-      "n": "Gully Powar",
-      "nat": "GBR",
-      "rec": "13-1-1",
-      "tp": "359518-gully-powar"
-     },
-     "b": {
-      "n": "Zak Miller",
-      "nat": "GBR",
-      "rec": "17-1-0",
-      "tp": "243228-zack-miller"
-     },
-     "sub": "Titre britannique featherweight (vacant)",
-     "res": {
-      "w": "a",
-      "method": "Décision technique unanime",
-      "round": 10
-     }
-    },
-    {
-     "s": "main",
-     "w": "Mi-lourds",
-     "r": 10,
-     "a": {
-      "n": "Brad Rea",
-      "nat": "GBR",
-      "tp": "215466-bradley-rea",
-      "rec": "22-2-0"
-     },
-     "b": {
-      "n": "Ezra Taylor",
-      "nat": "GBR",
-      "tp": "256874-ezra-taylor",
-      "rec": "13-1-0"
-     },
-     "sub": "Titre WBA Intercontinental",
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 2,
-      "time": "0:58"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "r": 8,
-     "a": {
-      "n": "Stephen Clarke",
-      "nat": "GBR",
-      "rec": "10-0-0"
-     },
-     "b": {
-      "n": "Harley Collison"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision",
-      "round": 8
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-welters",
-     "r": 6,
-     "a": {
-      "n": "John Joe Carrigan",
-      "rec": "4-0-0"
-     },
-     "b": {
-      "n": "Cheikh Diop"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 4,
-      "time": "1:50"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Lourds",
-     "r": 6,
-     "a": {
-      "n": "Tony Yoka",
-      "nat": "FRA",
-      "rec": "15-3-0",
-      "star": 1,
-      "tp": "228969-tony-yoka-la-conquete"
-     },
-     "b": {
-      "n": "Kostiantyn Dovbyshchenko",
-      "nat": "UKR",
-      "rec": "10-20-1",
-      "tp": "219244-kostiantyn-dovbyshchenko"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision",
-      "round": 6
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-moyens",
-     "r": 6,
-     "a": {
-      "n": "Alex Arthur Jr."
-     },
-     "b": {
-      "n": "Jose Aguirre"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision",
-      "round": 6
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Mi-lourds",
-     "r": 6,
-     "a": {
-      "n": "Ryan Macmillan"
-     },
-     "b": {
-      "n": "Nazeer Khan"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 2
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-légers",
-     "r": 4,
-     "a": {
-      "n": "Tumi Phillips"
-     },
-     "b": {
-      "n": "Angelo Dragone"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision",
-      "round": 4
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Mi-lourds",
-     "r": 6,
-     "a": {
-      "n": "Billy Deniz"
-     },
-     "b": {
-      "n": "Joe O'Sullivan"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision",
-      "round": 6
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Super-moyens",
-     "r": 6,
-     "a": {
-      "n": "Javokhir Ummataliev"
-     },
-     "b": {
-      "n": "Atacayte Santana"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision",
-      "round": 6
-     }
-    }
-   ],
-   "sources": [
-    "https://www.fightmag.com/boxing-joshua-buatsi-vs-willy-hutchinson-2-live-results/",
-    "https://www.skysports.com/boxing/news/13609599/willy-hutchinson-crowned-as-new-wbc-light-heavyweight-champion-after-beating-joshua-buatsi-in-rematch"
-   ],
-   "tvx": [
-    "DAZN (monde entier)"
-   ]
-  },
-  {
-   "id": "bx-billamsmith-clarke",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Zuffa Boxing",
-   "a": "Billam-Smith",
-   "b": "Clarke",
-   "venue": "Copper Box Arena",
-   "city": "Londres",
-   "tz": "Europe/London",
-   "tbc": 1,
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-11-07T16:30:00Z"
-    },
-    {
-     "k": "main",
-     "t": "2026-11-07T19:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Lourds-légers",
-     "r": 10,
-     "a": {
-      "n": "Cheavon Clarke",
-      "nat": "GBR",
-      "tp": "324167-cheavon-clarke",
-      "rec": "12-2-0"
-     },
-     "b": {
-      "n": "Chris Billam-Smith",
-      "nat": "GBR",
-      "tp": "223576-chris-billam-smith-the-gentleman",
-      "rec": "22-2-0"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 7,
-      "time": "1:24"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "r": 10,
-     "a": {
-      "n": "Denzel Bentley",
-      "nat": "GBR",
-      "tp": "215049-denzel-bentley",
-      "rec": "22-3-1"
-     },
-     "b": {
-      "n": "Shane Mosley Jr.",
-      "nat": "USA",
-      "tp": "226321-shane-mosley-jr",
-      "rec": "22-4-0"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 10
-     }
-    },
-    {
-     "s": "main",
-     "w": "Mi-lourds",
-     "r": 10,
-     "a": {
-      "n": "Umar Dzambekov",
-      "nat": "AUT",
-      "rec": "14-0-0",
-      "tp": "303660-umar-dzambekov"
-     },
-     "b": {
-      "n": "Zach Parker",
-      "nat": "GBR",
-      "rec": "26-2-0",
-      "tp": "223627-zach-parker"
-     },
-     "ru": 1,
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 4,
-      "time": "1:47"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds-légers",
-     "r": 8,
-     "a": {
-      "n": "Lucas Roehrig",
-      "nat": "GBR",
-      "tp": "474253-lucas-roehrig",
-      "rec": "8-0-0"
-     },
-     "b": {
-      "n": "Connal McDonald",
-      "nat": "GBR",
-      "rec": "5-1-0"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 7,
-      "time": "0:58"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "r": 8,
-     "a": {
-      "n": "Sam Hickey",
-      "nat": "GBR",
-      "tp": "463404-sam-hickey",
-      "rec": "6-0-0"
-     },
-     "b": {
-      "n": "Amaury Massenaux"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 5,
-      "time": "2:31"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 8,
-     "a": {
-      "n": "Da'Mazion Vanhouter",
-      "nat": "USA",
-      "rec": "13-0-0"
-     },
-     "b": {
-      "n": "Ivan Baláž",
-      "nat": "SVK",
-      "rec": "9-1-0"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 1,
-      "time": "2:04"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-légers",
-     "r": 6,
-     "a": {
-      "n": "Kayla Allen",
-      "rec": "1-0-0"
-     },
-     "b": {
-      "n": "Julia Igel",
-      "rec": "5-2-0"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision",
-      "round": 6
-     }
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "r": 8,
-     "ru": 1,
-     "a": {
-      "n": "Vinnie Kemp"
-     },
-     "b": {
-      "n": "Liam McElhinney"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 1,
-      "time": "2:33"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Plumes",
-     "r": 8,
-     "a": {
-      "n": "Masood Abdullah",
-      "nat": "GBR",
-      "rec": "13-1-0",
-      "tp": "277138-masood-abdullah"
-     },
-     "b": {
-      "n": "Adan Palma",
-      "rec": "14-1-0",
-      "tp": "328156-adan-palma"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 8
-     }
-    }
-   ],
-   "sources": [
-    "https://www.fightmag.com/zuffa-boxing-12-billam-smith-vs-clarke-live-results/",
-    "https://boxingnews.com/results/zuffa-boxing-12-2026-11-06"
-   ],
-   "tvx": [
-    "Sky Sports (Royaume-Uni)",
-    "Paramount+ (États-Unis)"
-   ],
-   "tv": "RMC Sport"
-  },
-  {
    "id": "ares-45",
    "sport": "mma",
    "org": "ARES",
@@ -811,7 +324,8 @@
      "ru": 1,
      "a": {
       "n": "Djihad Hireche-Baghdad",
-      "nat": "DZA"
+      "nat": "DZA",
+      "tp": "469707-djihad-hireche-baghdad"
      },
      "b": {
       "n": "Viktor Janković",
@@ -843,7 +357,8 @@
      },
      "b": {
       "n": "Khamzat Akhmadov",
-      "nat": "DEU"
+      "nat": "DEU",
+      "tp": "376037-khamzat-akhmadov"
      }
     },
     {
@@ -853,18 +368,21 @@
      "ru": 1,
      "a": {
       "n": "Akram Nasri",
-      "nat": "DZA"
+      "nat": "DZA",
+      "tp": "419954-akram-nasri"
      },
      "b": {
       "n": "Ludovic Agoue",
-      "nat": "CMR"
+      "nat": "CMR",
+      "tp": "432472-ludovic-agoue"
      }
     }
    ],
    "sources": [
     "https://lasueur.com/evenements/ares-46",
     "https://www.ufc-fr.com/event-769.html"
-   ]
+   ],
+   "tv": "Canal+ Sport"
   },
   {
    "id": "bx-kabayel-hysa",
@@ -993,6 +511,10 @@
    "partial": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2026-12-05T23:00:00Z"
+    },
+    {
      "k": "main",
      "t": "2026-12-06T01:00:00Z"
     }
@@ -1019,13 +541,17 @@
       "champ": 1,
       "tp": "222503-michal-cieslak"
      },
-     "t": "2026-12-06T03:45:00Z"
+     "t": "2026-12-06T03:45:00Z",
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 3
+     }
     },
     {
      "s": "main",
      "w": "Moyens",
-     "r": 12,
-     "ru": 1,
+     "r": 10,
      "a": {
       "n": "Vergil Ortiz Jr.",
       "nat": "USA",
@@ -1038,6 +564,11 @@
       "nat": "USA",
       "rec": "23-5-0",
       "tp": "222776-brian-mendoza-la-bala"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision majoritaire",
+      "round": 10
      }
     },
     {
@@ -1055,6 +586,11 @@
       "nat": "USA",
       "tp": "212737-omar-juarez-el-relampago",
       "rec": "21-2-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision partagée",
+      "round": 10
      }
     },
     {
@@ -1072,7 +608,11 @@
       "tp": "219221-roberto-valenzuela-jr-viejo",
       "rec": "32-6-0"
      },
-     "ru": 1
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 8
+     }
     },
     {
      "s": "main",
@@ -1089,12 +629,65 @@
       "nat": "USA",
       "rec": "10-4-0",
       "tp": "224617-cruse-stewart"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 1
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-moyens",
+     "r": 10,
+     "a": {
+      "n": "Elijah Garcia",
+      "nat": "USA"
+     },
+     "b": {
+      "n": "Thomas O'Toole"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 5
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Plumes",
+     "r": 12,
+     "a": {
+      "n": "Luis Reynaldo Nunez"
+     },
+     "b": {
+      "n": "Toshiki Shimomachi"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 12
+     }
+    },
+    {
+     "s": "prelims",
+     "r": 6,
+     "a": {
+      "n": "Naomy Valle"
+     },
+     "b": {
+      "n": "Ashley Roxana Felix Guadarrama"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 6
      }
     }
    ],
    "sources": [
-    "https://www.dazn.com/en-US/news/boxing/david-benavidez-vs-michal-cieslak-undercard-fighters-date-start-time-ringwalks/1gkq39bk4mhkx1lfe75u1mefwx",
-    "https://sports.yahoo.com/boxing/article/david-benavidez-vs-michal-cieslak-full-fight-card-start-time-ring-walks-odds-how-to-watch-saturdays-title-fight-003220785.html"
+    "https://www.boxing247.com/boxing-news/benavidez-vs-cieslak-live-results-and-undercard-updates/311630",
+    "https://sports.yahoo.com/boxing/live/david-benavidez-vs-michal-cieslak-live-results-round-by-round-updates-ring-walks-for-todays-title-fight-203000111.html"
    ],
    "tvx": [
     "DAZN PPV (Royaume-Uni)",
@@ -1159,12 +752,12 @@
    "segs": [
     {
      "k": "prelims",
-     "t": "2026-12-11T17:00:00Z",
-     "free": "The Ring / TikTok (Netflix)"
+     "t": "2026-12-11T20:00:00Z",
+     "free": "YouTube (The Ring)"
     },
     {
      "k": "main",
-     "t": "2026-12-11T22:00:00Z"
+     "t": "2026-12-11T23:00:00Z"
     }
    ],
    "fights": [
@@ -1288,7 +881,8 @@
      },
      "b": {
       "n": "Muheeb Fazeldin",
-      "rec": "14-1-1"
+      "rec": "14-1-1",
+      "tp": "224525-muheeb-fazeldin-flashy"
      }
     },
     {
@@ -1379,8 +973,8 @@
     }
    ],
    "sources": [
-    "https://www.boxinginsider.com/headlines/fury-vs-joshua-prelims-set-with-eight-fights-added-cordina-faces-lara-in-cardiff/",
-    "https://www.fightmag.com/joe-cordina-vs-mauricio-lara-leads-fury-joshua-prelims/"
+    "https://www.espn.com/boxing/story/_/id/50020132/tyson-fury-vs-anthony-joshua-how-watch-uk-date-tv-channel-start-location",
+    "https://www.maxboxing.com/news/fury-v-joshua-tonight"
    ],
    "tvx": [
     "Netflix (monde entier)"
@@ -1967,12 +1561,14 @@
      "a": {
       "n": "Jonathan Tetteh",
       "nat": "GHA",
-      "rec": "12-0-0"
+      "rec": "12-0-0",
+      "tp": "412232-jonathan-tetteh"
      },
      "b": {
       "n": "Elvis Ahorgah",
       "nat": "GHA",
-      "rec": "15-4-0"
+      "rec": "15-4-0",
+      "tp": "335214-elvis-ahorgah"
      }
     }
    ],
@@ -1995,8 +1591,8 @@
    "sport": "boxe",
    "date": "2026-12-24",
    "name": "Jake Paul vs Cédric Doumbè",
-   "org": "Boxe · Dubaï",
-   "note": "Combat de boxe annoncé · carte et diffusion à venir",
+   "org": "Boxe · Coca-Cola Arena, Dubaï",
+   "note": "8 rounds en lourds-légers · horaires et diffusion à venir",
    "fr": 1
   },
   {

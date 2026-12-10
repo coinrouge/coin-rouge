@@ -1,4 +1,4 @@
-Combattants : 967
+Combattants : 966
   2027 in Professional Fighters League : HTTP 404
 Soirées retenues : UFC 334: Gane vs. Hokit / PFL Dubai: Nemkov vs. Bilostenniy / UFC Fight Night: Procházka vs. Stirling / UFC Fight Night: Adesanya vs. Kopylov / UFC 335: Oliveira vs. Lopes / PFL Lyon: Lapilus vs. McKee / UFC Fight Night: Rodríguez vs. Garcia / UFC Fight Night: Bonfim vs. Brady / UFC 336: Van vs. Kape / UFC Fight Night: Salkilld vs. Saint Denis / UFC Fight Night: Pyfer vs. Nickal / UFC 337 / UFC Fight Night 300 / UFC Fight Night 301
   ufc334 : 13 combats, 13 résultats
@@ -11,12 +11,13 @@ Soirées retenues : UFC 334: Gane vs. Hokit / PFL Dubai: Nemkov vs. Bilostenniy 
   fn-bonfim-brady : 11 combats, 0 résultats
   ufc336 : 9 combats, 0 résultats
   fn-salkilld-saintdenis : 5 combats, 0 résultats
-  fn-pyfer-nickal : 1 combats, 0 résultats
+  Taner Trembley : HTTP 404
+  fn-pyfer-nickal : 7 combats, 0 résultats
   UFC Fight Night 301 : HTTP 404
 Presse : 12 soirées, 4 à l'agenda
   bx-zuffa-14 : 9 combats
   2027 in Zuffa Boxing : HTTP 404
-Annuaire : 1037 combattants (dont 70 champions de boxe)
+Annuaire : 1036 combattants (dont 70 champions de boxe)
 Annuaire francophone (fr.wikipedia) : 334 ajoutés
 Annuaire permanent : 51 francophones (29 hors autres listes)
 data/events.json écrit (24 soirées détaillées, 7 à l'agenda).

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:58:48.226Z",
+ "updated": "2026-12-11T03:54:08.740Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2531,7 +2531,7 @@
     {
      "s": "main",
      "w": "WSW",
-     "r": 3,
+     "r": 5,
      "ru": 1,
      "a": {
       "n": "Jade Jorand",
@@ -2540,10 +2540,10 @@
       "fr": 1
      },
      "b": {
-      "n": "Kinga Jendrasik",
-      "nat": "POL",
-      "tp": "28955-kinga-jendrasik"
-     }
+      "n": "Noelle Grandjean",
+      "tp": "309531-noelle-grandjean"
+     },
+     "title": "Titre strawweight ARES"
     },
     {
      "s": "main",
@@ -2678,7 +2678,7 @@
    "id": "bx-fury-joshua",
    "sport": "boxe",
    "org": "Boxe",
-   "name": "Boxe",
+   "name": "Fury vs Joshua",
    "a": "Fury",
    "b": "Joshua",
    "venue": "Principality Stadium",
@@ -2690,7 +2690,7 @@
     {
      "k": "prelims",
      "t": "2026-12-11T20:00:00Z",
-     "free": "YouTube (The Ring)"
+     "free": "TikTok (Netflix)"
     },
     {
      "k": "main",
@@ -2716,7 +2716,8 @@
       "star": 1,
       "tp": "212010-anthony-joshua-aj",
       "nick": "AJ"
-     }
+     },
+     "title": "Titre WBA heavyweight"
     },
     {
      "s": "main",
@@ -2949,6 +2950,102 @@
       "nat": "GBR",
       "tp": "241412-callum-smith-mundo",
       "nick": "Mundo"
+     },
+     "t": "2026-12-12T19:30:00Z"
+    }
+   ],
+   "tv": "DAZN"
+  },
+  {
+   "id": "bx-soro-liddard",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Monte-Carlo Showdown VII",
+   "a": "Soro",
+   "b": "Liddard",
+   "venue": "Salle des Étoiles, Sporting Monte-Carlo",
+   "city": "Monaco",
+   "ctry": "MCO",
+   "tz": "Europe/Monaco",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2026-12-12T19:00:00Z"
+    }
+   ],
+   "tvx": [
+    "DAZN (Royaume-Uni)",
+    "DAZN (États-Unis)"
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 12,
+     "t": "2026-12-12T22:00:00Z",
+     "sub": "Titre IBO",
+     "a": {
+      "n": "Michel Soro",
+      "nat": "FRA",
+      "rec": "39-4-2",
+      "tp": "230749-michel-soro",
+      "fr": 1
+     },
+     "b": {
+      "n": "George Liddard",
+      "nat": "GBR",
+      "rec": "15-0-0",
+      "tp": "354414-george-liddard"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-plumes",
+     "r": 12,
+     "a": {
+      "n": "Josh Padley",
+      "nat": "GBR",
+      "rec": "19-1-0",
+      "tp": "255341-josh-padley"
+     },
+     "b": {
+      "n": "Moussa Gholam",
+      "nat": "FRA",
+      "rec": "26-1-0",
+      "tp": "209366-moussa-gholam",
+      "fr": 1
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-welters",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Ishmael Davis",
+      "rec": "15-4-0"
+     },
+     "b": {
+      "n": "Junaid Bostan",
+      "rec": "11-1-1"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Lourds",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Leo Atang",
+      "nat": "GBR",
+      "rec": "8-0-0"
+     },
+     "b": {
+      "n": "Mateus Munhoz Da Penha",
+      "nat": "BRA",
+      "rec": "7-3-2"
      }
     }
    ]
@@ -3195,6 +3292,50 @@
    "wiki": "UFC 335"
   },
   {
+   "id": "bx-lara-tszyu",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Lara vs Tszyu",
+   "a": "Lara",
+   "b": "Tszyu",
+   "venue": "Cbus Super Stadium",
+   "city": "Gold Coast",
+   "ctry": "AUS",
+   "tz": "Australia/Brisbane",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2026-12-13T02:00:00Z"
+    }
+   ],
+   "tvx": [
+    "DAZN (Royaume-Uni)",
+    "DAZN (États-Unis)"
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 12,
+     "t": "2026-12-13T05:00:00Z",
+     "title": "Titre WBA middleweight",
+     "a": {
+      "n": "Erislandy Lara",
+      "champ": 1,
+      "nick": "The American Dream",
+      "tp": "210712-erislandy-lara-the-american-dream"
+     },
+     "b": {
+      "n": "Tim Tszyu",
+      "nat": "AUS",
+      "tp": "209448-tim-tszyu"
+     }
+    }
+   ]
+  },
+  {
    "tvx": [
     "DAZN (Europe)",
     "ESPN+ (États-Unis)"
@@ -3235,7 +3376,8 @@
      "b": {
       "n": "Mitchell McKee",
       "rec": "11-0-0",
-      "nat": "USA"
+      "nat": "USA",
+      "nick": "Merciless"
      },
      "title": "Titre Bantamweight"
     },
@@ -3347,13 +3489,12 @@
      "w": "BW",
      "r": 3,
      "a": {
-      "n": "Jan Ciepłowski",
-      "rec": "11-1-0",
-      "nat": "POL",
-      "wk": "Jan Ciepłowski"
+      "n": "Mauricio Partida"
      },
      "b": {
-      "n": "Mauricio Partida"
+      "n": "Luciano Pereira",
+      "rec": "16-1-0",
+      "nat": "Uruguay"
      }
     },
     {
@@ -3480,6 +3621,104 @@
       "nat": "GHA",
       "rec": "15-4-0",
       "tp": "335214-elvis-ahorgah"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bx-paul-doumbe",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Jake Paul vs Cédric Doumbè",
+   "a": "Paul",
+   "b": "Doumbè",
+   "venue": "Coca-Cola Arena",
+   "city": "Dubaï",
+   "ctry": "ARE",
+   "tz": "Asia/Dubai",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2026-12-24T19:00:00Z"
+    }
+   ],
+   "tv": "DAZN (PPV) / Prime Video (PPV)",
+   "tvx": [
+    "DAZN (PPV) / Prime Video (Royaume-Uni)",
+    "DAZN (PPV) / Prime Video (États-Unis)"
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Lourds-légers",
+     "r": 8,
+     "a": {
+      "n": "Jake Paul",
+      "nat": "USA",
+      "rec": "12-2-0",
+      "star": 1,
+      "nick": "The Problem Child"
+     },
+     "b": {
+      "n": "Cédric Doumbè",
+      "nat": "FRA",
+      "rec": "1-0-0",
+      "nick": "Le Meilleur",
+      "tp": "237752-cedric-doumbe-le-meilleur",
+      "fr": 1
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-welters",
+     "r": 10,
+     "title": "Titres WBA, WBC et WBO super welterweight",
+     "a": {
+      "n": "Chantelle Cameron",
+      "nat": "GBR",
+      "rec": "23-1-0",
+      "champ": 1,
+      "tp": "220098-chantelle-cameron-wham-bam-cham"
+     },
+     "b": {
+      "n": "Mikaela Mayer",
+      "nat": "USA",
+      "rec": "22-3-0",
+      "tp": "203822-mikaela-mayer"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Lourds",
+     "r": 6,
+     "a": {
+      "n": "Alistair Overeem",
+      "nat": "NED",
+      "tp": "alistair-overeem-demolition-man"
+     },
+     "b": {
+      "n": "Jimi Manuwa",
+      "nat": "GBR",
+      "rec": "1-0-0",
+      "tp": "jimi-manuwa-the-poster-boy"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-coqs",
+     "r": 10,
+     "title": "Titre WBC super bantamweight",
+     "a": {
+      "n": "Skye Nicolson",
+      "nat": "AUS",
+      "champ": 1,
+      "tp": "320026-skye-nicolson"
+     },
+     "b": {
+      "n": "Narymane Benloucif",
+      "tp": "338467-narymane-benloucif"
      }
     }
    ]
@@ -3884,19 +4123,6 @@
       "n": "Marina Spasić",
       "rec": "7-2-0",
       "nat": "SRB"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Ty Miller",
-      "rec": "8-0-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Christopher Alvidrez"
      }
     },
     {
@@ -4366,14 +4592,6 @@
    "name": "Palatina Boxing 10",
    "org": "Boxe · Espace Mayenne, Laval",
    "note": "Jordy Weiss (demi-finale IBO), Dylan Paré-Lemonnier (EBU Silver) · carte à venir",
-   "fr": 1
-  },
-  {
-   "sport": "boxe",
-   "date": "2026-12-24",
-   "name": "Jake Paul vs Cédric Doumbè",
-   "org": "Boxe · Coca-Cola Arena, Dubaï",
-   "note": "8 rounds en lourds-légers · horaires et diffusion à venir",
    "fr": 1
   },
   {
@@ -12771,6 +12989,12 @@
    "mma"
   ],
   [
+   "Moussa Gholam",
+   "FRA",
+   "26-1-0",
+   "boxe"
+  ],
+  [
    "Phruethukorn Chaichongcharden",
    "FRA",
    "4-4-1",
@@ -13014,6 +13238,7 @@
   "Cody Haddon": "187868-cody-haddon",
   "Dean Garnett": "22545-dean-garnett",
   "Ciarán Clarke": "55691-ciaran-clarke",
-  "Lance Gibson Jr.": "109346-lance-gibson-jr"
+  "Lance Gibson Jr.": "109346-lance-gibson-jr",
+  "Christopher Ewert": "374868-christopher-ewert-el-tanke"
  }
 }

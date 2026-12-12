@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:54:08.740Z",
+ "updated": "2026-12-12T09:16:19.694Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -3137,7 +3137,7 @@
     },
     {
      "s": "main",
-     "w": "Catchweight (165 lbs)",
+     "w": "Catchweight (165 lb)",
      "r": 3,
      "a": {
       "n": "King Green",
@@ -3163,7 +3163,9 @@
       "wk": "Damian Pinas"
      },
      "b": {
-      "n": "Christopher Ewert"
+      "n": "Christopher Ewert",
+      "rec": "9-2-0",
+      "nat": "CHI"
      }
     },
     {
@@ -3216,10 +3218,12 @@
     },
     {
      "s": "prelims",
-     "w": "LHW",
+     "w": "Catchweight (222 lb)",
      "r": 3,
      "a": {
-      "n": "Quentin Pasley"
+      "n": "Quentin Pasley",
+      "rec": "4-0-0",
+      "nat": "USA"
      },
      "b": {
       "n": "Junior Tafa",
@@ -3280,7 +3284,9 @@
      "w": "FLW",
      "r": 3,
      "a": {
-      "n": "Roque Conceição Jr."
+      "n": "Roque Conceição",
+      "rec": "12-3-0",
+      "nat": "BRA"
      },
      "b": {
       "n": "Nilson Rojas",
@@ -5231,6 +5237,12 @@
    "mma"
   ],
   [
+   "Damian Pinas",
+   "ARU",
+   "11-1-0",
+   "mma"
+  ],
+  [
    "Luke Fernandez",
    "USA",
    "6-1-0",
@@ -5300,6 +5312,18 @@
    "Ivan Gnizditskiy",
    "RUS",
    "7-1-0",
+   "mma"
+  ],
+  [
+   "Quentin Pasley",
+   "USA",
+   "4-0-0",
+   "mma"
+  ],
+  [
+   "Christopher Ewert",
+   "CHI",
+   "9-2-0",
    "mma"
   ],
   [
@@ -5666,12 +5690,6 @@
    "Cezary Oleksiejczuk",
    "POL",
    "17-3-0",
-   "mma"
-  ],
-  [
-   "Damian Pinas",
-   "ARU",
-   "11-1-0",
    "mma"
   ],
   [
@@ -6527,6 +6545,12 @@
    "mma"
   ],
   [
+   "Diego Lopes",
+   "BRA",
+   "28-8-0",
+   "mma"
+  ],
+  [
    "Darrius Flowers",
    "USA",
    "13-9-1",
@@ -6953,12 +6977,6 @@
    "mma"
   ],
   [
-   "Diego Lopes",
-   "BRA",
-   "28-8-0",
-   "mma"
-  ],
-  [
    "Chepe Mariscal",
    "USA",
    "18-7-0",
@@ -7067,6 +7085,12 @@
    "mma"
   ],
   [
+   "Malcolm Wellmaker",
+   "USA",
+   "10-3-0",
+   "mma"
+  ],
+  [
    "Yadier del Valle",
    "CUB",
    "10-1-0",
@@ -7082,6 +7106,12 @@
    "Yoo Joo-sang",
    "KOR",
    "9-2-0",
+   "mma"
+  ],
+  [
+   "John Yannis",
+   "USA",
+   "10-5-0",
    "mma"
   ],
   [
@@ -7583,18 +7613,6 @@
    "mma"
   ],
   [
-   "Malcolm Wellmaker",
-   "USA",
-   "10-3-0",
-   "mma"
-  ],
-  [
-   "John Yannis",
-   "USA",
-   "10-5-0",
-   "mma"
-  ],
-  [
    "Santiago Luna",
    "MEX",
    "9-1-0",
@@ -7994,6 +8012,12 @@
    "Marcos Degli",
    "BRA",
    "15-4-0",
+   "mma"
+  ],
+  [
+   "Roque Conceição",
+   "BRA",
+   "12-3-0",
    "mma"
   ],
   [
@@ -10409,9 +10433,9 @@
    "mma"
   ],
   [
-   "Murat Gassiev",
+   "Anthony Joshua",
    "",
-   "34-2-0",
+   "31-4-0",
    "boxe"
   ],
   [
@@ -10436,6 +10460,12 @@
    "Oleksandr Usyk",
    "",
    "25-0-0",
+   "boxe"
+  ],
+  [
+   "Murat Gassiev",
+   "",
+   "34-2-0",
    "boxe"
   ],
   [

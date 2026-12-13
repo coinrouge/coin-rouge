@@ -1,88 +1,8 @@
 {
- "updated": "2026-12-13T07:25:02.418Z",
+ "updated": "2026-12-13T21:28:50.249Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
-  {
-   "id": "bx-jkitou-corzo",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Paris Fight Night",
-   "a": "Jkitou",
-   "b": "Corzo",
-   "venue": "Clichy Hall",
-   "city": "Clichy",
-   "ctry": "FRA",
-   "tz": "Europe/Paris",
-   "tbc": 1,
-   "partial": 1,
-   "segs": [
-    {
-     "k": "main",
-     "t": "2026-11-13T18:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Moyens",
-     "title": "Titre mondial IBA",
-     "a": {
-      "n": "Bilel Jkitou",
-      "nat": "FRA",
-      "rec": "21-2-0",
-      "tp": "238253-bilel-jkitou",
-      "fr": 1
-     },
-     "b": {
-      "n": "Gabriel Corzo",
-      "nat": "ARG",
-      "rec": "23-1-0",
-      "tp": "286417-gabriel-alberto-corzo-el-terrible"
-     },
-     "r": 12,
-     "ru": 1,
-     "res": {
-      "w": "a",
-      "method": "Arrêt de l'arbitre (TKO)",
-      "round": 8
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds",
-     "a": {
-      "n": "Maxime Vaz",
-      "nat": "FRA",
-      "rec": "6-0-0",
-      "fr": 1
-     },
-     "b": {
-      "n": "Wilmer Vasquez",
-      "nat": "VEN",
-      "rec": "14-5-2"
-     },
-     "r": 8,
-     "ru": 1
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "a": {
-      "n": "Damien Lapilus",
-      "nat": "FRA",
-      "rec": "17-18-2",
-      "fr": 1
-     },
-     "b": {
-      "n": "Data Gelashvili",
-      "rec": "1-2-0"
-     },
-     "r": 6,
-     "ru": 1
-    }
-   ]
-  },
   {
    "tvx": [
     "DAZN (Europe)",
@@ -2948,8 +2868,7 @@
      "b": {
       "n": "Callum Smith",
       "nat": "GBR",
-      "tp": "241412-callum-smith-mundo",
-      "nick": "Mundo"
+      "tp": "241412-callum-smith-mundo"
      },
      "t": "2026-12-12T19:30:00Z"
     }
@@ -3193,7 +3112,7 @@
      },
      "res": {
       "w": "a",
-      "method": "TKO (coup de poing)",
+      "method": "TKO (coups de poing)",
       "round": 1,
       "time": "2:31"
      }
@@ -4646,6 +4565,22 @@
       "rec": "7-3-0",
       "nat": "USA"
      }
+    },
+    {
+     "s": "main",
+     "w": "WFLW",
+     "r": 3,
+     "a": {
+      "n": "Miranda Maverick",
+      "rec": "15-6-0",
+      "nat": "USA",
+      "wk": "Miranda Maverick"
+     },
+     "b": {
+      "n": "Eduarda Moura",
+      "rec": "12-3-0",
+      "nat": "BRA"
+     }
     }
    ],
    "wiki": "UFC Fight Night: Pyfer vs. Nickal"
@@ -4669,6 +4604,12 @@
    "date": "2027-03-06",
    "name": "Affiche à annoncer",
    "org": "UFC Fight Night"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-03-28",
+   "name": "Affiche à annoncer",
+   "org": "UFC Fight Night · Nagoya"
   },
   {
    "sport": "boxe",

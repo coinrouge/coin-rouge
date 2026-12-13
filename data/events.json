@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:22:15.432Z",
+ "updated": "2026-12-13T07:25:02.418Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -961,7 +961,7 @@
      "r": 3,
      "a": {
       "n": "Jared Gordon",
-      "rec": "21-9-0",
+      "rec": "22-9-0",
       "nat": "USA",
       "wk": "Jared Gordon"
      },
@@ -3099,7 +3099,13 @@
       "nat": "BRA",
       "wk": "Diego Lopes (fighter)"
      },
-     "title": "Ceinture BMF"
+     "title": "Ceinture BMF",
+     "res": {
+      "w": "b",
+      "method": "KO (coups de poing)",
+      "round": 1,
+      "time": "0:58"
+     }
     },
     {
      "s": "main",
@@ -3116,6 +3122,12 @@
       "rec": "13-4-0",
       "nat": "BRA",
       "wk": "Alex Pereira"
+     },
+     "res": {
+      "w": "b",
+      "method": "KO (coups de poing)",
+      "round": 2,
+      "time": "2:28"
      }
     },
     {
@@ -3124,13 +3136,13 @@
      "r": 3,
      "a": {
       "n": "Brandon Moreno",
-      "rec": "23-10-2",
+      "rec": "24-10-2",
       "nat": "MEX",
       "wk": "Brandon Moreno"
      },
      "b": {
       "n": "Charles Johnson",
-      "rec": "20-8-0",
+      "rec": "20-9-0",
       "nat": "USA",
       "wk": "Charles Johnson (fighter)"
      },
@@ -3153,7 +3165,7 @@
      },
      "b": {
       "n": "Jared Gordon",
-      "rec": "20-10-0",
+      "rec": "21-10-0",
       "nat": "USA",
       "wk": "Jared Gordon"
      },
@@ -4837,7 +4849,7 @@
   [
    "Sergei Pavlovich",
    "RUS",
-   "21-3-0",
+   "21-4-0",
    "mma"
   ],
   [
@@ -4873,7 +4885,7 @@
   [
    "Alex Pereira",
    "BRA",
-   "13-4-0",
+   "14-4-0",
    "mma"
   ],
   [
@@ -6271,7 +6283,7 @@
   [
    "Charles Oliveira",
    "BRA",
-   "37-11-0",
+   "37-12-0",
    "mma"
   ],
   [
@@ -6283,7 +6295,7 @@
   [
    "King Green *",
    "USA",
-   "36-18-1",
+   "36-19-1",
    "mma"
   ],
   [
@@ -6343,7 +6355,7 @@
   [
    "Jared Gordon",
    "USA",
-   "21-10-0",
+   "22-10-0",
    "mma"
   ],
   [
@@ -6613,7 +6625,7 @@
   [
    "Diego Lopes",
    "BRA",
-   "28-8-0",
+   "29-8-0",
    "mma"
   ],
   [
@@ -7819,7 +7831,7 @@
   [
    "Brandon Moreno",
    "MEX",
-   "24-10-2",
+   "25-10-2",
    "mma"
   ],
   [
@@ -7903,7 +7915,7 @@
   [
    "Charles Johnson",
    "USA",
-   "20-9-0",
+   "20-10-0",
    "mma"
   ],
   [
@@ -10597,7 +10609,7 @@
   [
    "Erislandy Lara",
    "",
-   "32-3-3",
+   "33-3-3",
    "boxe"
   ],
   [
@@ -10730,12 +10742,6 @@
    "O'Shaquie Foster",
    "",
    "26-3-0",
-   "boxe"
-  ],
-  [
-   "Elnur Samedov",
-   "",
-   "22-1-0",
    "boxe"
   ],
   [

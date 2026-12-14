@@ -1,315 +1,8 @@
 {
- "updated": "2026-12-13T21:28:50.249Z",
+ "updated": "2026-12-14T13:58:55.946Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
-  {
-   "tvx": [
-    "DAZN (Europe)",
-    "ESPN+ (États-Unis)"
-   ],
-   "id": "pfl-nemkov-bilostenniy",
-   "org": "PFL",
-   "name": "PFL Dubai",
-   "a": "Nemkov",
-   "b": "Bilostenniy",
-   "venue": "Coca-Cola Arena",
-   "city": "Dubai",
-   "ctry": "UAE",
-   "tz": "Asia/Dubai",
-   "tbc": 1,
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-11-14T14:00:00Z"
-    },
-    {
-     "k": "main",
-     "t": "2026-11-14T16:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 5,
-     "a": {
-      "n": "Vadim Nemkov",
-      "rec": "20-2-0",
-      "nat": "RUS",
-      "champ": 1,
-      "wk": "Vadim Nemkov"
-     },
-     "b": {
-      "n": "Sergey Bilostenniy",
-      "rec": "15-4-0",
-      "nat": "RUS",
-      "wk": "Sergey Bilostenniy"
-     },
-     "title": "Titre Heavyweight",
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 5,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Patrick Habirora",
-      "rec": "8-0-0",
-      "nat": "BEL",
-      "wk": "Patrick Habirora"
-     },
-     "b": {
-      "n": "Omar El Dafrawy",
-      "rec": "16-5-0",
-      "nat": "EGY"
-     },
-     "res": {
-      "w": "a",
-      "method": "Soumission technique (guillotine)",
-      "round": 1,
-      "time": "3:11"
-     }
-    },
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 3,
-     "a": {
-      "n": "Oleg Popov",
-      "rec": "22-2-0",
-      "nat": "RUS",
-      "wk": "Oleg Popov (fighter)"
-     },
-     "b": {
-      "n": "Pouya Rahmani",
-      "rec": "6-0-0",
-      "nat": "IRI"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "BW",
-     "r": 3,
-     "a": {
-      "n": "Jōji Gotō"
-     },
-     "b": {
-      "n": "Sergio Pettis",
-      "rec": "25-7-0",
-      "nat": "USA",
-      "wk": "Sergio Pettis"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "BW",
-     "r": 3,
-     "a": {
-      "n": "Lewis McGrillen"
-     },
-     "b": {
-      "n": "Nawras Abzakh",
-      "rec": "15-5-0",
-      "nat": "JOR"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (retirement)",
-      "round": 1,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Shaqueme Rock",
-      "rec": "12-2-1",
-      "nat": "GBR"
-     },
-     "b": {
-      "n": "Connor Hughes",
-      "rec": "11-3-0",
-      "nat": "GBR"
-     },
-     "res": {
-      "w": "b",
-      "method": "KO (coup de poing)",
-      "round": 2,
-      "time": "1:04"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Saygid Izagakhmaev",
-      "rec": "22-4-0",
-      "nat": "RUS"
-     },
-     "b": {
-      "n": "David Martinez",
-      "rec": "17-5-0",
-      "nat": "AUS"
-     },
-     "res": {
-      "w": "a",
-      "method": "Soumission (étranglement arrière)",
-      "round": 3,
-      "time": "4:27"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Alexei Pergande",
-      "rec": "8-0-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Akhmed Magomedov",
-      "rec": "10-2-0",
-      "nat": "RUS"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Khasan Magomedsharipov",
-      "rec": "11-0-0",
-      "nat": "RUS",
-      "wk": "Khasan Magomedsharipov"
-     },
-     "b": {
-      "n": "Ádám Borics",
-      "rec": "20-4-0",
-      "nat": "HUN",
-      "wk": "Ádám Borics"
-     },
-     "res": {
-      "w": "b",
-      "method": "Soumission (triangle armbar)",
-      "round": 1,
-      "time": "4:17"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "HW",
-     "r": 3,
-     "a": {
-      "n": "Denis Goltsov",
-      "rec": "37-9-0",
-      "nat": "RUS",
-      "wk": "Denis Goltsov"
-     },
-     "b": {
-      "n": "Maxwell Djantou Nana",
-      "rec": "9-2-0",
-      "nat": "CMR"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (coups de poing)",
-      "round": 1,
-      "time": "3:41"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Rhys McKee",
-      "rec": "15-7-1",
-      "nat": "IRL",
-      "wk": "Rhys McKee"
-     },
-     "b": {
-      "n": "Ernesto Rodriguez",
-      "rec": "11-2-0",
-      "nat": "CUB"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (coups de poing)",
-      "round": 1,
-      "time": "2:28"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LHW",
-     "r": 3,
-     "a": {
-      "n": "Khabib Nabiev",
-      "rec": "12-0-0",
-      "nat": "RUS"
-     },
-     "b": {
-      "n": "Styve Ngono Essono"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (elbow and punches)",
-      "round": 3,
-      "time": "0:46"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WSW",
-     "r": 3,
-     "a": {
-      "n": "Aleksandra Savicheva",
-      "rec": "8-2-0",
-      "nat": "RUS"
-     },
-     "b": {
-      "n": "Jacinta Austin",
-      "rec": "9-2-0",
-      "nat": "AUS"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    }
-   ],
-   "wiki": "PFL Dubai: Nemkov vs. Bilostenniy"
-  },
   {
    "id": "bx-adames-warburton",
    "sport": "boxe",
@@ -637,335 +330,6 @@
      }
     }
    ]
-  },
-  {
-   "tvx": [
-    "TNT Sports (Royaume-Uni)",
-    "VOOsport World (Belgique)",
-    "Paramount+ (États-Unis)"
-   ],
-   "id": "ufc334",
-   "org": "UFC",
-   "name": "UFC 334",
-   "a": "Gane",
-   "b": "Hokit",
-   "venue": "Madison Square Garden",
-   "city": "New York",
-   "ctry": "USA",
-   "tz": "America/New_York",
-   "segs": [
-    {
-     "k": "early",
-     "t": "2026-11-14T22:00:00Z"
-    },
-    {
-     "k": "prelims",
-     "t": "2026-11-15T00:00:00Z"
-    },
-    {
-     "k": "main",
-     "t": "2026-11-15T02:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 5,
-     "a": {
-      "n": "Ciryl Gane",
-      "rec": "13-2-0",
-      "nat": "FRA",
-      "fr": 1,
-      "champ": 1,
-      "wk": "Ciryl Gane"
-     },
-     "b": {
-      "n": "Josh Hokit",
-      "rec": "10-0-0",
-      "nat": "USA",
-      "wk": "Josh Hokit"
-     },
-     "title": "Titre Heavyweight",
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 5,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WBW",
-     "r": 5,
-     "a": {
-      "n": "Kayla Harrison",
-      "rec": "18-1-0",
-      "nat": "USA",
-      "champ": 1,
-      "wk": "Kayla Harrison"
-     },
-     "b": {
-      "n": "Amanda Nunes",
-      "rec": "23-4-0",
-      "nat": "BRA",
-      "wk": "Amanda Nunes"
-     },
-     "title": "Titre Women's Bantamweight",
-     "res": {
-      "w": "a",
-      "method": "Soumission (étranglement arrière)",
-      "round": 4,
-      "time": "1:29"
-     }
-    },
-    {
-     "s": "main",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Caio Borralho",
-      "rec": "18-2-0",
-      "nat": "BRA",
-      "wk": "Caio Borralho"
-     },
-     "b": {
-      "n": "Yousri Belgaroui",
-      "rec": "11-3-0",
-      "nat": "NED",
-      "wk": "Yousri Belgaroui"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Uroš Medić",
-      "rec": "14-3-0",
-      "nat": "SRB",
-      "wk": "Uroš Medić"
-     },
-     "b": {
-      "n": "Kevin Holland",
-      "rec": "29-15-0",
-      "nat": "USA",
-      "wk": "Kevin Holland"
-     },
-     "res": {
-      "w": "draw",
-      "method": "Match nul",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "main",
-     "w": "FLW",
-     "r": 3,
-     "a": {
-      "n": "Bilal Hasan",
-      "rec": "10-0-0",
-      "nat": "IDN",
-      "wk": "Bilal Hasan"
-     },
-     "b": {
-      "n": "Luis Gurule",
-      "rec": "11-4-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision partagée",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "WW",
-     "r": 3,
-     "a": {
-      "n": "Stephen Thompson",
-      "wk": "Stephen Thompson (fighter)"
-     },
-     "b": {
-      "n": "Charles Radtke",
-      "rec": "12-5-0",
-      "nat": "USA"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (spinning wheel kick)",
-      "round": 3,
-      "time": "2:54"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Drew Dober",
-      "rec": "29-15-0",
-      "nat": "USA",
-      "wk": "Drew Dober"
-     },
-     "b": {
-      "n": "Chris Duncan",
-      "rec": "15-2-0",
-      "nat": "GBR",
-      "wk": "Chris Duncan (fighter)"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Catchweight (160.2 lb)",
-     "r": 3,
-     "a": {
-      "n": "Jim Miller",
-      "rec": "39-19-0",
-      "nat": "USA",
-      "wk": "Jim Miller (fighter)"
-     },
-     "b": {
-      "n": "Terrance McKinney",
-      "rec": "18-9-0",
-      "nat": "USA",
-      "wk": "Terrance McKinney"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (coups de poing)",
-      "round": 1,
-      "time": "1:53"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "Catchweight (190 lb)",
-     "r": 3,
-     "a": {
-      "n": "Donte Johnson",
-      "rec": "9-0-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "César Almeida",
-      "rec": "7-3-0",
-      "nat": "BRA",
-      "wk": "César Almeida (fighter)"
-     },
-     "res": {
-      "w": "b",
-      "method": "TKO (coups de poing)",
-      "round": 1,
-      "time": "3:20"
-     }
-    },
-    {
-     "s": "early",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Jared Gordon",
-      "rec": "22-9-0",
-      "nat": "USA",
-      "wk": "Jared Gordon"
-     },
-     "b": {
-      "n": "Melquizael Costa",
-      "rec": "26-8-0",
-      "nat": "BRA",
-      "wk": "Melquizael Costa"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "early",
-     "w": "WBW",
-     "r": 3,
-     "a": {
-      "n": "Macy Chiasson",
-      "rec": "10-6-0",
-      "nat": "USA",
-      "wk": "Macy Chiasson"
-     },
-     "b": {
-      "n": "Beatriz Mesquita",
-      "rec": "8-0-0",
-      "nat": "BRA",
-      "wk": "Beatriz Mesquita"
-     },
-     "res": {
-      "w": "b",
-      "method": "Soumission (étranglement arrière)",
-      "round": 1,
-      "time": "3:23"
-     }
-    },
-    {
-     "s": "early",
-     "w": "Catchweight (136.4 lb)",
-     "r": 3,
-     "a": {
-      "n": "Alateng Heili",
-      "rec": "18-10-2",
-      "nat": "CHN",
-      "wk": "Alateng Heili"
-     },
-     "b": {
-      "n": "Juan Díaz",
-      "rec": "16-1-1",
-      "nat": "PER"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    },
-    {
-     "s": "early",
-     "w": "LW",
-     "r": 3,
-     "a": {
-      "n": "Evan Elder",
-      "rec": "10-2-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Samuel Sanches",
-      "rec": "11-1-0",
-      "nat": "BRA"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3,
-      "time": "5:00"
-     }
-    }
-   ],
-   "wiki": "UFC 334"
   },
   {
    "id": "ares-45",
@@ -3009,8 +2373,7 @@
       "rec": "37-11-0",
       "nat": "BRA",
       "champ": 1,
-      "wk": "Charles Oliveira",
-      "nick": "Do Bronx"
+      "wk": "Charles Oliveira"
      },
      "b": {
       "n": "Diego Lopes",
@@ -4584,15 +3947,74 @@
     }
    ],
    "wiki": "UFC Fight Night: Pyfer vs. Nickal"
+  },
+  {
+   "tvx": [
+    "TNT Sports (Royaume-Uni)",
+    "VOOsport World (Belgique)",
+    "Paramount+ (États-Unis)"
+   ],
+   "id": "ufc337",
+   "org": "UFC",
+   "name": "UFC 337",
+   "a": "Strickland",
+   "b": "Imavov",
+   "venue": "Kia Center",
+   "city": "Orlando",
+   "ctry": "USA",
+   "tz": "America/New_York",
+   "segs": [
+    {
+     "k": "prelims",
+     "t": "2027-02-21T00:00:00Z"
+    },
+    {
+     "k": "main",
+     "t": "2027-02-21T02:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "MW",
+     "r": 5,
+     "a": {
+      "n": "Sean Strickland",
+      "rec": "31-7-0",
+      "nat": "USA",
+      "champ": 1,
+      "wk": "Sean Strickland"
+     },
+     "b": {
+      "n": "Nassourdine Imavov",
+      "rec": "17-4-0",
+      "nat": "FRA",
+      "fr": 1,
+      "wk": "Nassourdine Imavov",
+      "nick": "The Sniper"
+     },
+     "title": "Titre Middleweight"
+    },
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 3,
+     "a": {
+      "n": "Jorge Masvidal",
+      "rec": "35-17-0",
+      "nat": "USA",
+      "wk": "Jorge Masvidal"
+     },
+     "b": {
+      "n": "Mike Perry",
+      "wk": "Mike Perry (fighter)"
+     }
+    }
+   ],
+   "wiki": "UFC 337"
   }
  ],
  "agenda": [
-  {
-   "sport": "mma",
-   "date": "2027-02-20",
-   "name": "Affiche à annoncer",
-   "org": "UFC 337 · Orlando"
-  },
   {
    "sport": "mma",
    "date": "2027-02-27",
@@ -4699,8 +4121,8 @@
   ],
   [
    "Kayla Harrison",
-   "USA",
-   "19-1-0",
+   "",
+   "",
    "mma"
   ],
   [
@@ -10683,6 +10105,12 @@
    "O'Shaquie Foster",
    "",
    "26-3-0",
+   "boxe"
+  ],
+  [
+   "Liam Wilson",
+   "",
+   "19-3-0",
    "boxe"
   ],
   [

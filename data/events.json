@@ -1,336 +1,8 @@
 {
- "updated": "2026-12-14T13:58:55.946Z",
+ "updated": "2026-12-15T03:52:01.869Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
-  {
-   "id": "bx-adames-warburton",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Zuffa Boxing 13",
-   "a": "Adames",
-   "b": "Warburton",
-   "venue": "The Venue",
-   "city": "Riyad",
-   "tz": "Asia/Riyadh",
-   "tbc": 1,
-   "partial": 1,
-   "segs": [
-    {
-     "k": "main",
-     "t": "2026-11-14T17:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Poids négocié (74,8 kg)",
-     "r": 10,
-     "a": {
-      "n": "Carlos Adames",
-      "nat": "DOM",
-      "tp": "207809-carlos-adames",
-      "rec": "25-1-1"
-     },
-     "b": {
-      "n": "Gerome Warburton",
-      "nat": "GBR",
-      "tp": "245959-gerome-warburton-bread-maker",
-      "rec": "18-2-2"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 10
-     }
-    },
-    {
-     "s": "main",
-     "w": "Coqs",
-     "r": 10,
-     "a": {
-      "n": "Jason Moloney",
-      "nat": "AUS",
-      "rec": "29-4-0",
-      "tp": "215808-jason-moloney"
-     },
-     "b": {
-      "n": "Andrés Terán",
-      "nat": "MEX",
-      "rec": "19-2-0",
-      "tp": "268929-jose-andres-teran-loquillo"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 10
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-moyens",
-     "r": 10,
-     "a": {
-      "n": "Bruno Surace",
-      "nat": "FRA",
-      "tp": "243150-bruno-surace-brunello",
-      "rec": "26-1-2",
-      "fr": 1
-     },
-     "b": {
-      "n": "Kamil Bednarek",
-      "nat": "POL",
-      "tp": "174234-kamil-bednarek",
-      "rec": "17-0-0"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 10
-     }
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "r": 10,
-     "a": {
-      "n": "Radzhab Butaev",
-      "nat": "RUS",
-      "rec": "16-2-0",
-      "tp": "215451-radzhab-butaev-the-python"
-     },
-     "b": {
-      "n": "Alexander Castro",
-      "nat": "COL",
-      "rec": "15-2-0",
-      "tp": "274254-alexander-castro"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision majoritaire",
-      "round": 10
-     }
-    },
-    {
-     "s": "main",
-     "w": "Légers",
-     "r": 8,
-     "a": {
-      "n": "Iván Ortiz",
-      "nat": "MEX",
-      "rec": "13-0-2"
-     },
-     "b": {
-      "n": "Dariial Kuchmenov",
-      "rec": "10-0-0",
-      "tp": "301416-darial-kuchmenov"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision partagée",
-      "round": 8
-     }
-    },
-    {
-     "s": "main",
-     "w": "Mi-lourds",
-     "r": 8,
-     "ru": 1,
-     "a": {
-      "n": "Rakhmatullo Boymatov",
-      "rec": "1-0-0",
-      "tp": "465224-rakhmatullo-boymatov"
-     },
-     "b": {
-      "n": "Moro Kanla Inusah",
-      "rec": "10-1-0"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO",
-      "round": 1,
-      "time": "1:29"
-     }
-    }
-   ],
-   "tv": "RMC Sport",
-   "tvx": [
-    "Paramount+ (Royaume-Uni)",
-    "Paramount+ (États-Unis)"
-   ]
-  },
-  {
-   "id": "bx-riley-coupe",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Riley vs Coupé",
-   "a": "Riley",
-   "b": "Coupé",
-   "venue": "OVO Arena Wembley",
-   "city": "Londres",
-   "ctry": "GBR",
-   "tz": "Europe/London",
-   "tbc": 1,
-   "partial": 1,
-   "segs": [
-    {
-     "k": "main",
-     "t": "2026-11-14T17:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Lourds-légers",
-     "r": 12,
-     "sub": "Titre européen EBU",
-     "a": {
-      "n": "Viddal Riley",
-      "nat": "GBR",
-      "rec": "14-0-0",
-      "tp": "208140-viddal-riley"
-     },
-     "b": {
-      "n": "Seydi Coupé",
-      "nat": "FRA",
-      "rec": "14-0-0",
-      "tp": "341026-seydi-coupe",
-      "fr": 1
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Légers",
-     "r": 10,
-     "ru": 1,
-     "a": {
-      "n": "Zelfa Barrett",
-      "nat": "GBR",
-      "rec": "35-3-0",
-      "tp": "217234-zelfa-barrett-brown-flash"
-     },
-     "b": {
-      "n": "Gavin Gwynne",
-      "nat": "GBR",
-      "rec": "19-4-2",
-      "tp": "228371-gavin-gwynne"
-     },
-     "sub": "Titre WBA Intercontinental (vacant)",
-     "res": {
-      "w": "a",
-      "method": "Abandon à la fin du round (TKO)",
-      "round": 5
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-légers",
-     "r": 12,
-     "sub": "Titres Commonwealth et WBO European",
-     "a": {
-      "n": "Yaser Al Ghena"
-     },
-     "b": {
-      "n": "Ben Marksby"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-welters",
-     "r": 10,
-     "a": {
-      "n": "Dan Toward"
-     },
-     "b": {
-      "n": "Jak Corrie"
-     },
-     "sub": "Titre WBA Continental Europe (vacant)",
-     "res": {
-      "w": "a",
-      "method": "Décision partagée",
-      "round": 10
-     }
-    },
-    {
-     "s": "main",
-     "w": "Plumes",
-     "r": 10,
-     "ru": 1,
-     "a": {
-      "n": "Tom Welland"
-     },
-     "b": {
-      "n": "Jack Dillingham"
-     },
-     "sub": "Titre anglais (vacant)",
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 7,
-      "time": "2:50"
-     }
-    }
-   ],
-   "tvx": [
-    "DAZN (Royaume-Uni)",
-    "DAZN (États-Unis)"
-   ]
-  },
-  {
-   "id": "bx-samake-lima",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Samaké Promotion",
-   "a": "Samaké",
-   "b": "Lima",
-   "venue": "Palais des Sports Marcel-Cerdan",
-   "city": "Levallois-Perret",
-   "ctry": "FRA",
-   "tz": "Europe/Paris",
-   "tbc": 1,
-   "partial": 1,
-   "segs": [
-    {
-     "k": "main",
-     "t": "2026-11-14T17:30:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Super-welters",
-     "r": 12,
-     "sub": "Titre WBC Silver",
-     "a": {
-      "n": "Bakary Samaké",
-      "nat": "FRA",
-      "tp": "296310-bakary-samake",
-      "fr": 1
-     },
-     "b": {
-      "n": "Uisma Lima",
-      "nat": "POR",
-      "rec": "16-2-0",
-      "tp": "309147-uisma-lima"
-     },
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 12
-     }
-    }
-   ]
-  },
   {
    "id": "ares-45",
    "sport": "mma",
@@ -2001,7 +1673,12 @@
       "tp": "212010-anthony-joshua-aj",
       "nick": "AJ"
      },
-     "title": "Titre WBA heavyweight"
+     "title": "Titre WBA heavyweight",
+     "res": {
+      "w": "b",
+      "method": "Décision majoritaire",
+      "round": 12
+     }
     },
     {
      "s": "main",
@@ -2234,7 +1911,12 @@
       "nat": "GBR",
       "tp": "241412-callum-smith-mundo"
      },
-     "t": "2026-12-12T19:30:00Z"
+     "t": "2026-12-12T19:30:00Z",
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 12
+     }
     }
    ],
    "tv": "DAZN"
@@ -2281,6 +1963,12 @@
       "nat": "GBR",
       "rec": "15-0-0",
       "tp": "354414-george-liddard"
+     },
+     "res": {
+      "w": "b",
+      "method": "KO technique",
+      "round": 12,
+      "time": "2:14"
      }
     },
     {
@@ -2944,16 +2632,19 @@
    "partial": 1,
    "segs": [
     {
-     "k": "main",
+     "k": "prelims",
      "t": "2026-12-20T17:00:00Z"
+    },
+    {
+     "k": "main",
+     "t": "2026-12-20T19:00:00Z"
     }
    ],
    "fights": [
     {
      "s": "main",
      "w": "Lourds",
-     "r": 10,
-     "ru": 1,
+     "r": 12,
      "a": {
       "n": "Tony Yoka",
       "nat": "FRA",
@@ -2969,11 +2660,12 @@
       "rec": "28-1-2",
       "nick": "Big Baby",
       "tp": "29674-jarrell-miller"
-     }
+     },
+     "t": "2026-12-20T21:00:00Z"
     },
     {
      "s": "main",
-     "w": "Mi-lourds",
+     "w": "Super-moyens",
      "r": 10,
      "ru": 1,
      "a": {
@@ -3040,7 +2732,7 @@
      "s": "main",
      "w": "Super-welters",
      "r": 10,
-     "title": "Titres WBA, WBC et WBO super welterweight",
+     "title": "Titres WBA, WBO et The Ring super welterweight",
      "a": {
       "n": "Chantelle Cameron",
       "nat": "GBR",
@@ -3084,7 +2776,84 @@
      },
      "b": {
       "n": "Narymane Benloucif",
-      "tp": "338467-narymane-benloucif"
+      "tp": "338467-narymane-benloucif",
+      "nat": "FRA",
+      "fr": 1
+     }
+    },
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 10,
+     "ru": 1,
+     "title": "Titres IBF, WBO et The Ring middleweight",
+     "a": {
+      "n": "Tammara Thibeault",
+      "nat": "CAN",
+      "champ": 1,
+      "tp": "402285-tammara-thibeault-tamm"
+     },
+     "b": {
+      "n": "Melinda Watpool",
+      "nat": "CAN",
+      "tp": "348394-melinda-watpool"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-mouches",
+     "r": 10,
+     "ru": 1,
+     "title": "Titres WBO et The Ring super flyweight",
+     "a": {
+      "n": "Mizuki Hiruta",
+      "nat": "JPN",
+      "champ": 1,
+      "tp": "309254-mizuki-hiruta"
+     },
+     "b": {
+      "n": "Stephanie Silva",
+      "nat": "ITA"
+     }
+    },
+    {
+     "s": "main",
+     "r": 10,
+     "ru": 1,
+     "title": "Titre WBC minimumweight",
+     "a": {
+      "n": "Yokasta Valle",
+      "nat": "CRI",
+      "champ": 1
+     },
+     "b": {
+      "n": "Brook Sibrian"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Avious Griffin",
+      "nat": "USA"
+     },
+     "b": {
+      "n": "Jhan Carlos Ubarnez",
+      "nat": "COL"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Légers",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Jahmal Harvey"
+     },
+     "b": {
+      "n": "Craig Morgan"
      }
     }
    ]
@@ -4015,6 +3784,12 @@
   }
  ],
  "agenda": [
+  {
+   "sport": "mma",
+   "date": "2027-01-01",
+   "name": "Affiche à annoncer",
+   "org": "UFC Fight Night"
+  },
   {
    "sport": "mma",
    "date": "2027-02-27",
@@ -12458,6 +12233,12 @@
    "FRA",
    "4-3-0",
    "mma"
+  ],
+  [
+   "Narymane Benloucif",
+   "FRA",
+   "",
+   "boxe"
   ],
   [
    "Phruethukorn Chaichongcharden",

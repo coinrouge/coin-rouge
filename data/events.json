@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:52:01.869Z",
+ "updated": "2026-12-16T08:31:09.891Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -3696,22 +3696,6 @@
       "n": "Ryan Loder",
       "rec": "7-3-0",
       "nat": "USA"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WFLW",
-     "r": 3,
-     "a": {
-      "n": "Miranda Maverick",
-      "rec": "15-6-0",
-      "nat": "USA",
-      "wk": "Miranda Maverick"
-     },
-     "b": {
-      "n": "Eduarda Moura",
-      "rec": "12-3-0",
-      "nat": "BRA"
      }
     }
    ],

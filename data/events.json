@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:31:09.891Z",
+ "updated": "2026-12-16T21:01:24.502Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -3093,6 +3093,20 @@
       "nat": "POL",
       "wk": "Karolina Kowalkiewicz"
      }
+    },
+    {
+     "s": "main",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Jackson McVey",
+      "rec": "8-2-0",
+      "nat": "USA",
+      "wk": "Jackson McVey"
+     },
+     "b": {
+      "n": "Douglas da Lapa"
+     }
     }
    ],
    "wiki": "UFC Fight Night: Rodríguez vs. Garcia"
@@ -3785,6 +3799,18 @@
    "date": "2027-03-06",
    "name": "Affiche à annoncer",
    "org": "UFC Fight Night"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-03-13",
+   "name": "Affiche à annoncer",
+   "org": "UFC 338"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-03-20",
+   "name": "Affiche à annoncer",
+   "org": "UFC Fight Night · London"
   },
   {
    "sport": "mma",

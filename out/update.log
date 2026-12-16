@@ -1,21 +1,23 @@
 Combattants : 969
   2027 in Professional Fighters League : HTTP 404
-Soirées retenues : UFC Fight Night: Procházka vs. Stirling / UFC Fight Night: Adesanya vs. Kopylov / UFC 335: Oliveira vs. Lopes / PFL Lyon: Lapilus vs. McKee / UFC Fight Night / UFC Fight Night: Rodríguez vs. Garcia / UFC Fight Night: Bonfim vs. Brady / UFC 336: Van vs. Kape / UFC Fight Night: Salkilld vs. Saint Denis / UFC Fight Night: Pyfer vs. Nickal / UFC 337: Strickland vs. Imavov 2 / UFC Fight Night 300 / UFC Fight Night 301 / UFC Fight Night 302
+Soirées retenues : UFC Fight Night: Procházka vs. Stirling / UFC Fight Night: Adesanya vs. Kopylov / UFC 335: Oliveira vs. Lopes / PFL Lyon: Lapilus vs. McKee / UFC Fight Night / UFC Fight Night: Rodríguez vs. Garcia / UFC Fight Night: Bonfim vs. Brady / UFC 336: Van vs. Kape / UFC Fight Night: Salkilld vs. Saint Denis / UFC Fight Night: Pyfer vs. Nickal / UFC 337: Strickland vs. Imavov 2 / UFC Fight Night 300 / UFC Fight Night 301 / UFC 338 / UFC Fight Night 302 / UFC Fight Night 303
   fn-prochazka-stirling : 12 combats, 12 résultats
   fn-adesanya-kopylov : 14 combats, 14 résultats
   ufc335 : 13 combats, 13 résultats
   pfl-lapilus-mckee : 14 combats, 0 résultats
-  fn-rodriguez-garcia : 13 combats, 0 résultats
+  Douglas da Lapa : HTTP 404
+  fn-rodriguez-garcia : 14 combats, 0 résultats
   fn-bonfim-brady : 10 combats, 0 résultats
   ufc336 : 9 combats, 0 résultats
   fn-salkilld-saintdenis : 5 combats, 0 résultats
   fn-pyfer-nickal : 7 combats, 0 résultats
   ufc337 : 2 combats, 0 résultats
   UFC Fight Night 301 : HTTP 404
+  UFC 338 : HTTP 404
 Presse : 11 soirées, 3 à l'agenda
   bx-zuffa-14 : 9 combats
   2027 in Zuffa Boxing : HTTP 404
 Annuaire : 1040 combattants (dont 71 champions de boxe)
 Annuaire francophone (fr.wikipedia) : 334 ajoutés
 Annuaire permanent : 56 francophones (30 hors autres listes)
-data/events.json écrit (22 soirées détaillées, 7 à l'agenda).
+data/events.json écrit (22 soirées détaillées, 9 à l'agenda).

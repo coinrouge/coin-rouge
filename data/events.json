@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:01:24.502Z",
+ "updated": "2026-12-17T05:48:16.325Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2925,23 +2925,6 @@
      "w": "WW",
      "r": 3,
      "a": {
-      "n": "Geoff Neal",
-      "rec": "16-8-0",
-      "nat": "USA",
-      "wk": "Geoff Neal"
-     },
-     "b": {
-      "n": "Chris Curtis",
-      "rec": "32-13-0",
-      "nat": "USA",
-      "wk": "Chris Curtis (fighter)"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "a": {
       "n": "Chidi Njokuani",
       "rec": "26-12-0",
       "nat": "USA",
@@ -2956,65 +2939,19 @@
     },
     {
      "s": "main",
-     "w": "HW",
+     "w": "WW",
      "r": 3,
      "a": {
-      "n": "Ryan Spann",
-      "rec": "24-12-0",
+      "n": "Geoff Neal",
+      "rec": "16-8-0",
       "nat": "USA",
-      "wk": "Ryan Spann"
+      "wk": "Geoff Neal"
      },
      "b": {
-      "n": "Louie Sutherland",
-      "rec": "11-6-0",
-      "nat": "GBR"
-     }
-    },
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 3,
-     "a": {
-      "n": "Kennedy Nzechukwu",
-      "rec": "14-7-1",
-      "nat": "NGR",
-      "wk": "Kennedy Nzechukwu"
-     },
-     "b": {
-      "n": "Elisha Ellison",
-      "rec": "5-3-0",
-      "nat": "USA"
-     }
-    },
-    {
-     "s": "main",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Gilbert Urbina",
-      "rec": "8-4-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Robert Valentin",
-      "rec": "12-6-0",
-      "nat": "SUI"
-     }
-    },
-    {
-     "s": "main",
-     "w": "FLW",
-     "r": 3,
-     "a": {
-      "n": "Alden Coria",
-      "rec": "13-4-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Michael Aljarouj",
-      "rec": "13-4-0",
-      "nat": "FRA",
-      "fr": 1
+      "n": "Chris Curtis",
+      "rec": "32-13-0",
+      "nat": "USA",
+      "wk": "Chris Curtis (fighter)"
      }
     },
     {
@@ -3048,22 +2985,7 @@
      }
     },
     {
-     "s": "main",
-     "w": "BW",
-     "r": 3,
-     "a": {
-      "n": "John Garza",
-      "rec": "7-2-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Toshiomi Kazama",
-      "rec": "11-5-0",
-      "nat": "JPN"
-     }
-    },
-    {
-     "s": "main",
+     "s": "prelims",
      "w": "HW",
      "r": 3,
      "a": {
@@ -3078,7 +3000,70 @@
      }
     },
     {
-     "s": "main",
+     "s": "prelims",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Gilbert Urbina",
+      "rec": "8-4-0",
+      "nat": "USA"
+     },
+     "b": {
+      "n": "Robert Valentin",
+      "rec": "12-6-0",
+      "nat": "SUI"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "HW",
+     "r": 3,
+     "a": {
+      "n": "Ryan Spann",
+      "rec": "24-12-0",
+      "nat": "USA",
+      "wk": "Ryan Spann"
+     },
+     "b": {
+      "n": "Louie Sutherland",
+      "rec": "11-6-0",
+      "nat": "GBR"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "FLW",
+     "r": 3,
+     "a": {
+      "n": "Alden Coria",
+      "rec": "13-4-0",
+      "nat": "USA"
+     },
+     "b": {
+      "n": "Michael Aljarouj",
+      "rec": "13-4-0",
+      "nat": "FRA",
+      "fr": 1
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "HW",
+     "r": 3,
+     "a": {
+      "n": "Kennedy Nzechukwu",
+      "rec": "14-7-1",
+      "nat": "NGR",
+      "wk": "Kennedy Nzechukwu"
+     },
+     "b": {
+      "n": "Elisha Ellison",
+      "rec": "5-3-0",
+      "nat": "USA"
+     }
+    },
+    {
+     "s": "prelims",
      "w": "WSW",
      "r": 3,
      "a": {
@@ -3095,17 +3080,18 @@
      }
     },
     {
-     "s": "main",
-     "w": "MW",
+     "s": "prelims",
+     "w": "BW",
      "r": 3,
      "a": {
-      "n": "Jackson McVey",
-      "rec": "8-2-0",
-      "nat": "USA",
-      "wk": "Jackson McVey"
+      "n": "John Garza",
+      "rec": "7-2-0",
+      "nat": "USA"
      },
      "b": {
-      "n": "Douglas da Lapa"
+      "n": "Toshiomi Kazama",
+      "rec": "11-5-0",
+      "nat": "JPN"
      }
     }
    ],
@@ -3217,6 +3203,22 @@
       "n": "Ezra Elliott",
       "rec": "8-0-0",
       "nat": "USA"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LHW",
+     "r": 3,
+     "a": {
+      "n": "Damian Piwowarczyk",
+      "rec": "12-4-0",
+      "nat": "POL",
+      "wk": "Damian Piwowarczyk"
+     },
+     "b": {
+      "n": "Felipe Franco",
+      "rec": "11-3-0",
+      "nat": "BRA"
      }
     },
     {
@@ -3531,6 +3533,52 @@
     },
     {
      "s": "main",
+     "w": "LHW",
+     "r": 3,
+     "a": {
+      "n": "Modestas Bukauskas",
+      "rec": "21-7-0",
+      "nat": "LTU",
+      "wk": "Modestas Bukauskas"
+     },
+     "b": {
+      "n": "Jimmy Crute",
+      "rec": "14-4-2",
+      "nat": "AUS",
+      "wk": "Jimmy Crute"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WBW",
+     "r": 3,
+     "a": {
+      "n": "Nina Nikolija Milošević",
+      "rec": "10-1-0",
+      "nat": "SRB"
+     },
+     "b": {
+      "n": "Josiane Nunes",
+      "rec": "10-4-0",
+      "nat": "BRA",
+      "wk": "Josiane Nunes"
+     }
+    },
+    {
+     "s": "main",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Ben Johnston",
+      "rec": "5-2-0",
+      "nat": "AUS"
+     },
+     "b": {
+      "n": "Preston LaGrange"
+     }
+    },
+    {
+     "s": "main",
      "w": "WW",
      "r": 3,
      "a": {
@@ -3636,6 +3684,23 @@
       "n": "Carlos Vera",
       "rec": "12-4-0",
       "nat": "ECU"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WFLW",
+     "r": 3,
+     "a": {
+      "n": "Manon Fiorot",
+      "nat": "FRA",
+      "fr": 1,
+      "wk": "Manon Fiorot"
+     },
+     "b": {
+      "n": "Wang Cong",
+      "rec": "10-2-0",
+      "nat": "CHN",
+      "wk": "Wang Cong"
      }
     },
     {
@@ -3775,6 +3840,151 @@
      "b": {
       "n": "Mike Perry",
       "wk": "Mike Perry (fighter)"
+     }
+    },
+    {
+     "s": "main",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Caio Borralho",
+      "rec": "19-2-0",
+      "nat": "BRA",
+      "wk": "Caio Borralho"
+     },
+     "b": {
+      "n": "Gregory Rodrigues",
+      "rec": "20-6-0",
+      "nat": "BRA",
+      "wk": "Gregory Rodrigues"
+     }
+    },
+    {
+     "s": "main",
+     "w": "HW",
+     "r": 3,
+     "a": {
+      "n": "Anthony Wint",
+      "rec": "9-0-0",
+      "nat": "USA",
+      "wk": "Anthony Wint"
+     },
+     "b": {
+      "n": "Allen Frye Jr.",
+      "rec": "7-1-0",
+      "nat": "USA"
+     }
+    },
+    {
+     "s": "main",
+     "w": "BW",
+     "r": 3,
+     "a": {
+      "n": "Charles Jourdain",
+      "rec": "18-9-1",
+      "nat": "CAN",
+      "wk": "Charles Jourdain"
+     },
+     "b": {
+      "n": "Rob Font",
+      "rec": "22-10-0",
+      "nat": "USA",
+      "wk": "Rob Font"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WFLW",
+     "r": 3,
+     "a": {
+      "n": "Maycee Barber",
+      "rec": "15-3-0",
+      "nat": "USA",
+      "wk": "Maycee Barber"
+     },
+     "b": {
+      "n": "Carli Judice",
+      "rec": "7-2-0",
+      "nat": "USA"
+     }
+    },
+    {
+     "s": "main",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Ryan Gandra",
+      "rec": "11-1-0",
+      "nat": "BRA"
+     },
+     "b": {
+      "n": "Brunno Ferreira",
+      "rec": "15-5-0",
+      "nat": "BRA",
+      "wk": "Brunno Ferreira"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WSW",
+     "r": 3,
+     "a": {
+      "n": "Jéssica Andrade",
+      "rec": "26-15-0",
+      "nat": "BRA",
+      "wk": "Jéssica Andrade"
+     },
+     "b": {
+      "n": "Valesca Machado",
+      "rec": "16-4-0",
+      "nat": "BRA",
+      "wk": "Valesca Machado"
+     }
+    },
+    {
+     "s": "main",
+     "w": "MW",
+     "r": 3,
+     "a": {
+      "n": "Luis Hernandez",
+      "rec": "9-0-0",
+      "nat": "USA"
+     },
+     "b": {
+      "n": "Mickey Gall",
+      "rec": "7-8-0",
+      "nat": "USA",
+      "wk": "Mickey Gall"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 3,
+     "a": {
+      "n": "Billy Quarantillo",
+      "rec": "18-8-0",
+      "nat": "USA",
+      "wk": "Billy Quarantillo"
+     },
+     "b": {
+      "n": "Adam Livingston"
+     }
+    },
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 3,
+     "a": {
+      "n": "Mike Davis",
+      "rec": "12-4-0",
+      "nat": "USA",
+      "wk": "Mike Davis (fighter)"
+     },
+     "b": {
+      "n": "Richie Miranda",
+      "rec": "13-2-0",
+      "nat": "USA"
      }
     }
    ],

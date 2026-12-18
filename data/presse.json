@@ -236,6 +236,10 @@
       "n": "Bilal Bakhouche-Chareuf",
       "nat": "FRA",
       "tp": "336985-bilal-bakhouche-chareuf"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime"
      }
     },
     {
@@ -252,22 +256,12 @@
       "n": "Noelle Grandjean",
       "tp": "309531-noelle-grandjean"
      },
-     "title": "Titre strawweight ARES"
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Jean Magny",
-      "nat": "FRA",
-      "tp": "337524-jean-magny"
-     },
-     "b": {
-      "n": "Kevin Cadoni",
-      "nat": "ITA",
-      "tp": "469514-kevin-cadoni"
+     "title": "Titre strawweight ARES",
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 2,
+      "time": "3:40"
      }
     },
     {
@@ -284,6 +278,12 @@
       "n": "Axel Djarallah",
       "nat": "DZA",
       "tp": "544191-axel-djarallah"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 1,
+      "time": "3:35"
      }
     },
     {
@@ -300,11 +300,15 @@
       "n": "Giresse Tsague",
       "nat": "SEN",
       "tp": "469255-gireesse-tsague"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime"
      }
     },
     {
      "s": "main",
-     "w": "WSW",
+     "w": "Poids négocié (53,1 kg)",
      "r": 3,
      "ru": 1,
      "a": {
@@ -313,23 +317,13 @@
       "tp": "501325-assita-ouattara-ouattara"
      },
      "b": {
-      "n": "Ghita Chafik",
-      "nat": "MAR"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Djihad Hireche-Baghdad",
-      "nat": "DZA",
-      "tp": "469707-djihad-hireche-baghdad"
+      "n": "Jaylane Rebeka Valente"
      },
-     "b": {
-      "n": "Viktor Janković",
-      "nat": "SRB"
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 1,
+      "time": "0:48"
      }
     },
     {
@@ -338,12 +332,18 @@
      "r": 3,
      "ru": 1,
      "a": {
-      "n": "Maria Guedez",
+      "n": "Maria Guedez Jr.",
       "nat": "VEN"
      },
      "b": {
       "n": "Natasha Pazarioti",
       "nat": "GRC"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (clé de bras)",
+      "round": 2,
+      "time": "4:06"
      }
     },
     {
@@ -352,13 +352,36 @@
      "r": 3,
      "ru": 1,
      "a": {
-      "n": "Daniel Donatello",
-      "nat": "BRA"
+      "n": "Ale Joseph"
      },
      "b": {
       "n": "Khamzat Akhmadov",
       "nat": "DEU",
       "tp": "376037-khamzat-akhmadov"
+     },
+     "res": {
+      "w": "b",
+      "method": "TKO",
+      "round": 1,
+      "time": "3:18"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Poids négocié (86,2 kg)",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Alou Camara"
+     },
+     "b": {
+      "n": "Arthur Polidoro"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 1,
+      "time": "3:26"
      }
     },
     {
@@ -375,12 +398,36 @@
       "n": "Ludovic Agoue",
       "nat": "CMR",
       "tp": "432472-ludovic-agoue"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (guillotine)",
+      "round": 1,
+      "time": "1:26"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "MW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Steven Mendes Furtado"
+     },
+     "b": {
+      "n": "Kevin Czernik"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (étranglement arrière)",
+      "round": 1,
+      "time": "1:52"
      }
     }
    ],
    "sources": [
-    "https://www.sortiraparis.com/loisirs/sport/articles/360883-ares-46-a-paris-jade-jorand-vise-la-ceinture-face-a-noelle-grandjean",
-    "https://boxemag.ouest-france.fr/evenement/ares-46-avec-alexis-nicolas-jean-magny-et-bogdan-ozdoev/"
+    "https://www.actumma.com/ares-46-barboza-vs-bakhouche-chareuf-tous-les-resultats-de-la-soiree/195783/",
+    "https://boxemag.ouest-france.fr/mma/ares-46-resultats-complets-soiree/"
    ],
    "tv": "Canal+ Sport"
   },
@@ -1149,7 +1196,25 @@
       "nick": "Big Baby",
       "tp": "29674-jarrell-miller"
      },
-     "t": "2026-12-20T21:00:00Z"
+     "t": "2026-12-20T21:55:00Z"
+    },
+    {
+     "s": "main",
+     "w": "Super-mouches",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Theophilous Allotey",
+      "nat": "GHA",
+      "rec": "15-0-0",
+      "tp": "411863-theophilous-allotey"
+     },
+     "b": {
+      "n": "Charlie Edwards",
+      "nat": "GBR",
+      "rec": "21-3-0",
+      "tp": "205233-charlie-edwards"
+     }
     },
     {
      "s": "main",
@@ -1168,11 +1233,54 @@
       "rec": "15-4-0",
       "tp": "335214-elvis-ahorgah"
      }
+    },
+    {
+     "s": "main",
+     "w": "Légers",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Jursly Vargas"
+     },
+     "b": {
+      "n": "Isaac Masembe"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Légers",
+     "r": 10,
+     "ru": 1,
+     "a": {
+      "n": "Samuel Takyi",
+      "nat": "GHA",
+      "rec": "9-0-0",
+      "tp": "333832-samuel-takyi"
+     },
+     "b": {
+      "n": "Reece Bellotti",
+      "nat": "GBR",
+      "rec": "20-8-0",
+      "tp": "205229-reece-bellotti-bomber"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-welters",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Odel Kamara",
+      "tp": "490452-odel-kamara"
+     },
+     "b": {
+      "n": "Ally Mbukwa"
+     }
     }
    ],
    "sources": [
-    "https://esprit-combat.com/blogs/actualites/tony-yoka-jarrell-miller-20-decembre-accra",
-    "https://www.lemeilleurdufight.fr/tony-yoka-jarrell-miller-pronostic-boxe-et-horaires/"
+    "https://www.dazn.com/en-CA/news/boxing/miller-vs-yoka-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/xfkpqbpqvxrv1ssk6wyxdpeq4",
+    "https://dave.sport/news/miller-vs-yoka-preview-accra/"
    ]
   },
   {
@@ -1301,8 +1409,8 @@
     "DAZN (États-Unis)"
    ],
    "sources": [
-    "https://dave.sport/news/boxing-this-weekend-fury-joshua-bivol-smith-tv-times/",
-    "https://www.espn.com/boxing/story/_/id/12508267/boxing-schedule"
+    "https://www.boxingscene.com/articles/erislandy-lara-defends-title-with-spectacular-ko-of-tim-tszyu",
+    "https://www.flashscore.com/news/lara-retains-wba-middleweight-belt-after-brutal-knockout-to-tszyu/b3vPSjrC/"
    ],
    "fights": [
     {
@@ -1321,6 +1429,49 @@
       "n": "Tim Tszyu",
       "nat": "AUS",
       "tp": "209448-tim-tszyu"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 10
+     }
+    },
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 10,
+     "a": {
+      "n": "Jermell Charlo",
+      "nat": "USA"
+     },
+     "b": {
+      "n": "Brock Jarvis",
+      "nat": "AUS"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 5
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-plumes",
+     "r": 12,
+     "ru": 1,
+     "title": "Titre WBA super featherweight",
+     "a": {
+      "n": "Elnur Samedov",
+      "champ": 1
+     },
+     "b": {
+      "n": "Liam Wilson",
+      "nat": "AUS"
+     },
+     "res": {
+      "w": "b",
+      "method": "TKO",
+      "round": 2
      }
     }
    ]
@@ -1337,8 +1488,11 @@
    "ctry": "ARE",
    "tz": "Asia/Dubai",
    "tbc": 1,
-   "partial": 1,
    "segs": [
+    {
+     "k": "prelims",
+     "t": "2026-12-24T12:00:00Z"
+    },
     {
      "k": "main",
      "t": "2026-12-24T19:00:00Z"
@@ -1350,8 +1504,8 @@
     "DAZN (PPV) / Prime Video (États-Unis)"
    ],
    "sources": [
-    "https://www.khaleejtimes.com/four-world-title-fights-added-to-jake-paul-doumbe-card-in-dubai",
-    "https://agentmma.com/news/93837-jake-paul-vs-cedric-doumbe-full-14-fight-card-announced-for-dec-24-in-dubai"
+    "https://www.mostvaluablepromotions.com/event/paul-vs-doumbe/",
+    "https://goodfights.app/blog/jake-paul-vs-cedric-doumbe"
    ],
    "fights": [
     {
@@ -1362,7 +1516,9 @@
       "n": "Jake Paul",
       "nat": "USA",
       "rec": "12-2-0",
-      "star": 1
+      "star": 1,
+      "nick": "The Problem Child",
+      "wk": "Jake Paul"
      },
      "b": {
       "n": "Cédric Doumbè",
@@ -1409,6 +1565,34 @@
     },
     {
      "s": "main",
+     "w": "Moyens",
+     "r": 10,
+     "title": "Titres IBF, WBO et The Ring middleweight",
+     "a": {
+      "n": "Tammara Thibeault",
+      "nat": "CAN",
+      "champ": 1,
+      "tp": "402285-tammara-thibeault-tamm"
+     },
+     "b": {
+      "n": "Melinda Watpool",
+      "nat": "CAN",
+      "tp": "348394-melinda-watpool"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Légers",
+     "r": 8,
+     "a": {
+      "n": "Jahmal Harvey"
+     },
+     "b": {
+      "n": "Craig Morgan"
+     }
+    },
+    {
+     "s": "prelims",
      "w": "Super-coqs",
      "r": 10,
      "title": "Titre WBC super bantamweight",
@@ -1425,28 +1609,9 @@
      }
     },
     {
-     "s": "main",
-     "w": "Moyens",
-     "r": 10,
-     "ru": 1,
-     "title": "Titres IBF, WBO et The Ring middleweight",
-     "a": {
-      "n": "Tammara Thibeault",
-      "nat": "CAN",
-      "champ": 1,
-      "tp": "402285-tammara-thibeault-tamm"
-     },
-     "b": {
-      "n": "Melinda Watpool",
-      "nat": "CAN",
-      "tp": "348394-melinda-watpool"
-     }
-    },
-    {
-     "s": "main",
+     "s": "prelims",
      "w": "Super-mouches",
      "r": 10,
-     "ru": 1,
      "title": "Titres WBO et The Ring super flyweight",
      "a": {
       "n": "Mizuki Hiruta",
@@ -1460,24 +1625,9 @@
      }
     },
     {
-     "s": "main",
-     "r": 10,
-     "ru": 1,
-     "title": "Titre WBC minimumweight",
-     "a": {
-      "n": "Yokasta Valle",
-      "nat": "CRI",
-      "champ": 1
-     },
-     "b": {
-      "n": "Brook Sibrian"
-     }
-    },
-    {
-     "s": "main",
+     "s": "prelims",
      "w": "Welters",
      "r": 10,
-     "ru": 1,
      "a": {
       "n": "Avious Griffin",
       "nat": "USA"
@@ -1488,17 +1638,156 @@
      }
     },
     {
-     "s": "main",
-     "w": "Légers",
-     "r": 8,
-     "ru": 1,
+     "s": "prelims",
+     "r": 10,
+     "title": "Titre WBC minimumweight",
      "a": {
-      "n": "Jahmal Harvey"
+      "n": "Yokasta Valle",
+      "nat": "CRI",
+      "champ": 1
      },
      "b": {
-      "n": "Craig Morgan"
+      "n": "Brook Sibrian"
+     },
+     "w": "Pailles"
+    },
+    {
+     "s": "prelims",
+     "w": "Lourds",
+     "r": 8,
+     "a": {
+      "n": "Nelvie Tiafack",
+      "nat": "GER",
+      "rec": "5-0-0",
+      "tp": "410619-nelvie-tiafack"
+     },
+     "b": {
+      "n": "Seun Salami",
+      "rec": "9-0-1"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Légers",
+     "r": 8,
+     "a": {
+      "n": "Luan Medeiros",
+      "rec": "8-0-0"
+     },
+     "b": {
+      "n": "Keshan Jacoby Koaly",
+      "rec": "8-2-1"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-légers",
+     "r": 8,
+     "a": {
+      "n": "Albina Moldazhanova",
+      "rec": "6-0-0"
+     },
+     "b": {
+      "n": "Hélène Connart",
+      "rec": "5-1-1"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Welters",
+     "r": 6,
+     "a": {
+      "n": "Pedro Conceição",
+      "rec": "6-0-0"
+     },
+     "b": {
+      "n": "Noah Villaverde",
+      "rec": "3-0-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Coqs",
+     "r": 10,
+     "sub": "Titre IBO",
+     "a": {
+      "n": "Anahit Aroyan",
+      "rec": "17-1-0",
+      "tp": "214394-anahit-aroyan"
+     },
+     "b": {
+      "n": "Sharadene Fortuin",
+      "rec": "16-2-2"
      }
     }
+   ]
+  },
+  {
+   "id": "bx-haney-paro",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Haney vs Paro",
+   "a": "Haney",
+   "b": "Paro",
+   "venue": "Chase Center",
+   "city": "San Francisco",
+   "ctry": "USA",
+   "tz": "America/Los_Angeles",
+   "partial": 1,
+   "tvx": [
+    "DAZN PPV (États-Unis)"
+   ],
+   "segs": [
+    {
+     "k": "main",
+     "t": "2026-12-20T01:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 12,
+     "title": "Titres WBO et IBF welterweight",
+     "a": {
+      "n": "Devin Haney",
+      "nick": "The Dream",
+      "nat": "USA",
+      "rec": "33-0-0",
+      "champ": 1,
+      "star": 1,
+      "tp": "206790-devin-haney-the-dream"
+     },
+     "b": {
+      "n": "Liam Paro",
+      "nick": "The Prodigy",
+      "nat": "AUS",
+      "rec": "28-1-0",
+      "champ": 1,
+      "tp": "210186-liam-paro"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 10,
+     "a": {
+      "n": "Brian Norman Jr.",
+      "nat": "USA",
+      "rec": "29-1-0",
+      "tp": "208655-brian-norman-jr-the-assassin-ii"
+     },
+     "b": {
+      "n": "Abel Ramos",
+      "nat": "USA",
+      "rec": "29-6-3",
+      "tp": "213310-abel-ramos"
+     }
+    }
+   ],
+   "sources": [
+    "https://boxingnews.com/news/haney-paro-fight-card-start-time",
+    "https://www.sportsgrid.com/boxing/article/devin-haney-liam-paro-welterweight-unification-official-for-dec-19-at-chase-center"
    ]
   }
  ],
@@ -1526,6 +1815,13 @@
    "org": "Hexagone MMA · Zénith Sud, Montpellier",
    "note": "Affiche à annoncer",
    "fr": 1
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-01-30",
+   "name": "Dubois vs Parker",
+   "org": "Boxe · Manchester",
+   "note": "Titre WBO des lourds : Daniel Dubois (champion) contre Joseph Parker"
   }
  ]
 }

@@ -4,7 +4,7 @@ Soirées retenues : UFC Fight Night: Procházka vs. Stirling / UFC Fight Night: 
   fn-prochazka-stirling : 12 combats, 12 résultats
   fn-adesanya-kopylov : 14 combats, 14 résultats
   ufc335 : 13 combats, 13 résultats
-  pfl-lapilus-mckee : 14 combats, 0 résultats
+  pfl-lapilus-mckee : 14 combats, 14 résultats
   fn-rodriguez-garcia : 13 combats, 0 résultats
   fn-bonfim-brady : 11 combats, 0 résultats
   ufc336 : 9 combats, 0 résultats
@@ -19,4 +19,4 @@ Presse : 12 soirées, 4 à l'agenda
 Annuaire : 1041 combattants (dont 72 champions de boxe)
 Annuaire francophone (fr.wikipedia) : 334 ajoutés
 Annuaire permanent : 57 francophones (30 hors autres listes)
-Aucun changement.
+data/events.json écrit (23 soirées détaillées, 10 à l'agenda).

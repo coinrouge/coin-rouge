@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:42:54.843Z",
+ "updated": "2026-12-19T23:49:56.888Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2510,7 +2510,7 @@
      "r": 5,
      "a": {
       "n": "Taylor Lapilus",
-      "rec": "25-4-0",
+      "rec": "24-4-0",
       "nat": "FRA",
       "fr": 1,
       "wk": "Taylor Lapilus",
@@ -2522,7 +2522,13 @@
       "nat": "USA",
       "nick": "Merciless"
      },
-     "title": "Titre Bantamweight"
+     "title": "Titre Bantamweight",
+     "res": {
+      "w": "a",
+      "method": "TKO (coups de poing)",
+      "round": 1,
+      "time": "0:16"
+     }
     },
     {
      "s": "main",
@@ -2530,7 +2536,7 @@
      "r": 3,
      "a": {
       "n": "Bryan Battle",
-      "rec": "13-3-0",
+      "rec": "12-3-0",
       "nat": "USA",
       "wk": "Bryan Battle"
      },
@@ -2538,6 +2544,12 @@
       "n": "Boris Mbarga Atangana",
       "rec": "9-0-0",
       "nat": "BEL"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (étranglement arrière)",
+      "round": 1,
+      "time": "4:19"
      }
     },
     {
@@ -2546,12 +2558,18 @@
      "r": 3,
      "a": {
       "n": "Abdoul Abdouraguimov",
-      "rec": "20-1-0",
+      "rec": "19-1-0",
       "nat": "FRA",
       "fr": 1
      },
      "b": {
       "n": "Andreeas Binder"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (arm-triangle)",
+      "round": 1,
+      "time": "4:31"
      }
     },
     {
@@ -2563,9 +2581,15 @@
      },
      "b": {
       "n": "Alex Lohoré",
-      "rec": "26-12-0",
+      "rec": "25-12-0",
       "nat": "FRA",
       "fr": 1
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision partagée",
+      "round": 3,
+      "time": "5:00"
      }
     },
     {
@@ -2574,7 +2598,7 @@
      "r": 3,
      "a": {
       "n": "Fabian Edwards",
-      "rec": "16-5-0",
+      "rec": "15-5-0",
       "nat": "GBR",
       "wk": "Fabian Edwards"
      },
@@ -2582,6 +2606,12 @@
       "n": "Ilian Bouafia",
       "nat": "FRA",
       "fr": 1
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (étranglement arrière)",
+      "round": 1,
+      "time": "4:25"
      }
     },
     {
@@ -2590,14 +2620,20 @@
      "r": 3,
      "a": {
       "n": "Baris Adiguzel",
-      "rec": "10-2-0",
+      "rec": "9-2-0",
       "nat": "FRA",
       "fr": 1
      },
      "b": {
       "n": "Jack Cartwright",
-      "rec": "14-2-0",
+      "rec": "14-1-0",
       "nat": "GBR"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO (retirement)",
+      "round": 2,
+      "time": "2:06"
      }
     },
     {
@@ -2609,6 +2645,12 @@
      },
      "b": {
       "n": "Coby Bradford"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO (coup de poing)",
+      "round": 1,
+      "time": "0:08"
      }
     },
     {
@@ -2617,14 +2659,20 @@
      "r": 3,
      "a": {
       "n": "Dean Garnett",
-      "rec": "15-4-1",
+      "rec": "15-3-1",
       "nat": "GBR"
      },
      "b": {
       "n": "Bryce Meredith",
-      "rec": "8-1-0",
+      "rec": "7-1-0",
       "nat": "USA",
       "wk": "Bryce Meredith"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime",
+      "round": 3,
+      "time": "5:00"
      }
     },
     {
@@ -2636,8 +2684,14 @@
      },
      "b": {
       "n": "Luciano Pereira",
-      "rec": "16-1-0",
+      "rec": "16-0-0",
       "nat": "Uruguay"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO (elbow and punches)",
+      "round": 3,
+      "time": "2:58"
      }
     },
     {
@@ -2649,9 +2703,15 @@
      },
      "b": {
       "n": "Adam Meskini",
-      "rec": "11-3-0",
+      "rec": "11-2-0",
       "nat": "FRA",
       "fr": 1
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO (flying knee and punches)",
+      "round": 1,
+      "time": "0:58"
      }
     },
     {
@@ -2660,11 +2720,17 @@
      "r": 3,
      "a": {
       "n": "Ciarán Clarke",
-      "rec": "10-1-0",
+      "rec": "10-0-0",
       "nat": "IRL"
      },
      "b": {
       "n": "Gocha Shainidze"
+     },
+     "res": {
+      "w": "b",
+      "method": "TKO (coudes et coups)",
+      "round": 3,
+      "time": "2:16"
      }
     },
     {
@@ -2676,6 +2742,12 @@
      },
      "b": {
       "n": "Amin Bouazza"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (étranglement arrière)",
+      "round": 1,
+      "time": "2:48"
      }
     },
     {
@@ -2687,6 +2759,12 @@
      },
      "b": {
       "n": "Stiven Shehu"
+     },
+     "res": {
+      "w": "b",
+      "method": "TKO (coups de poing)",
+      "round": 2,
+      "time": "1:36"
      }
     },
     {
@@ -2700,6 +2778,12 @@
       "n": "Shelda Chipito",
       "rec": "2-0-0",
       "nat": "ZAM"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission (clé de bras)",
+      "round": 1,
+      "time": "3:23"
      }
     }
    ],

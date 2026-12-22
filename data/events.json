@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:31:31.009Z",
+ "updated": "2026-12-22T03:53:41.212Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -66,6 +66,10 @@
       "n": "Tamerlan Albiekov",
       "rec": "4-1-0",
       "tp": "255799-tamerlan-albiekov"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime"
      }
     },
     {
@@ -80,6 +84,11 @@
      "b": {
       "n": "Georges N'Goma",
       "tp": "394189-georges-n-goma"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO/TKO",
+      "round": 1
      }
     },
     {
@@ -95,6 +104,11 @@
      },
      "b": {
       "n": "Benjamin Molnar"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission",
+      "round": 3
      }
     },
     {
@@ -112,6 +126,11 @@
       "nat": "CZE",
       "rec": "4-0-0",
       "tp": "202513-vaclav-zemla"
+     },
+     "res": {
+      "w": "b",
+      "method": "Soumission",
+      "round": 2
      }
     }
    ]
@@ -2335,6 +2354,11 @@
       "rec": "28-1-0",
       "champ": 1,
       "tp": "210186-liam-paro"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 12
      }
     },
     {
@@ -2401,7 +2425,13 @@
       "nick": "Big Baby",
       "tp": "29674-jarrell-miller"
      },
-     "t": "2026-12-20T21:55:00Z"
+     "t": "2026-12-20T21:55:00Z",
+     "res": {
+      "w": "b",
+      "method": "KO",
+      "round": 4,
+      "time": "2:13"
+     }
     },
     {
      "s": "main",
@@ -2724,6 +2754,155 @@
      "b": {
       "n": "Sharadene Fortuin",
       "rec": "16-2-2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hexagone-50",
+   "sport": "mma",
+   "org": "Hexagone MMA",
+   "name": "Hexagone MMA 50",
+   "a": "Kobakhidze",
+   "b": "Lapilus",
+   "venue": "Zénith Paris – La Villette",
+   "city": "Paris",
+   "ctry": "FRA",
+   "tz": "Europe/Paris",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2027-01-08T19:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "FW",
+     "r": 5,
+     "ru": 1,
+     "title": "Titre featherweight Hexagone MMA",
+     "a": {
+      "n": "Nika Kobakhidze",
+      "rec": "8-3-0",
+      "tp": "297593-nika-kobaxidze"
+     },
+     "b": {
+      "n": "Damien Lapilus",
+      "nat": "FRA",
+      "rec": "22-15-3",
+      "tp": "35664-damien-lapilus",
+      "fr": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "ares-47",
+   "sport": "mma",
+   "org": "ARES",
+   "name": "ARES 47",
+   "a": "Oudelha",
+   "b": "Masmoudi",
+   "venue": "Palais des Sports",
+   "city": "Marseille",
+   "ctry": "FRA",
+   "tz": "Europe/Paris",
+   "tv": "Canal+ Sport",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2027-01-16T18:30:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 5,
+     "ru": 1,
+     "title": "Titre lightweight ARES",
+     "a": {
+      "n": "Ghiles Oudelha",
+      "rec": "16-8-0",
+      "tp": "116915-ghiles-oudelha"
+     },
+     "b": {
+      "n": "Walid Masmoudi",
+      "rec": "5-0-0",
+      "tp": "339030-walid-masmoudi"
+     }
+    },
+    {
+     "s": "main",
+     "w": "FLW",
+     "r": 5,
+     "ru": 1,
+     "title": "Titre flyweight ARES",
+     "a": {
+      "n": "Akhmed Amaev",
+      "rec": "6-0-0"
+     },
+     "b": {
+      "n": "Sami Yahia",
+      "tp": "143328-sami-yahia"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WFLW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Melissa Nebbache",
+      "rec": "3-1-0"
+     },
+     "b": {
+      "n": "Clara Ricignuolo"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Vincent Del Guerra"
+     },
+     "b": {
+      "n": "Chequina Noso Pedro"
+     }
+    },
+    {
+     "s": "main",
+     "w": "FW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Abdoulaye Dione",
+      "rec": "2-2-0"
+     },
+     "b": {
+      "n": "Ulysse Obame Ndong",
+      "rec": "3-2-0"
+     }
+    },
+    {
+     "s": "main",
+     "w": "BW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Corentin Roux",
+      "rec": "2-0-0"
+     },
+     "b": {
+      "n": "Ibrahima N'Diaye",
+      "rec": "3-3-0"
      }
     }
    ]
@@ -3685,7 +3864,8 @@
       "rec": "31-7-0",
       "nat": "USA",
       "champ": 1,
-      "wk": "Sean Strickland"
+      "wk": "Sean Strickland",
+      "nick": "Tarzan"
      },
      "b": {
       "n": "Nassourdine Imavov",
@@ -3899,27 +4079,88 @@
    "org": "UFC Fight Night · Nagoya"
   },
   {
-   "sport": "mma",
-   "date": "2027-01-08",
-   "name": "Hexagone MMA Paris",
-   "org": "Hexagone MMA · Zénith Paris La Villette",
-   "note": "Affiche à annoncer",
-   "fr": 1
-  },
-  {
-   "sport": "mma",
-   "date": "2027-01-15",
-   "name": "Hexagone MMA Montpellier",
-   "org": "Hexagone MMA · Zénith Sud, Montpellier",
-   "note": "Affiche à annoncer",
-   "fr": 1
-  },
-  {
    "sport": "boxe",
    "date": "2027-01-30",
    "name": "Dubois vs Parker",
    "org": "Boxe · Manchester",
    "note": "Titre WBO des lourds : Daniel Dubois (champion) contre Joseph Parker"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-02-05",
+   "name": "ARES 48",
+   "org": "ARES · Paris",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-02-06",
+   "name": "Hexagone MMA 51",
+   "org": "Hexagone MMA · Futuroscope Arena, Poitiers",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-02-06",
+   "name": "Garcia vs Lopez",
+   "org": "Boxe · Las Vegas",
+   "note": "Titre WBC des welters : Ryan Garcia (champion) contre Teofimo Lopez"
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-02-27",
+   "name": "Ennis vs Kelly",
+   "org": "Boxe · Atlanta",
+   "note": "Réunification des super-welters : Jaron Ennis contre Josh Kelly"
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-03-09",
+   "name": "Inoue vs Carrington",
+   "org": "Boxe · Tokyo",
+   "note": "Titres incontestés des super-coqs : Naoya Inoue (champion) contre Bruce Carrington"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-03-19",
+   "name": "Hexagone MMA Series",
+   "org": "Hexagone MMA · Vélodrome national, Saint-Quentin-en-Yvelines",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-02",
+   "name": "ARES Paris",
+   "org": "ARES · Paris",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-02",
+   "name": "Hexagone MMA Clermont-Ferrand",
+   "org": "Hexagone MMA · Zénith d'Auvergne, Clermont-Ferrand",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-10",
+   "name": "Hexagone MMA Aix-en-Provence",
+   "org": "Hexagone MMA · Arena du Pays d'Aix",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-17",
+   "name": "Hexagone MMA Nantes",
+   "org": "Hexagone MMA · Zénith de Nantes",
+   "note": "Affiche à annoncer",
+   "fr": 1
   }
  ],
  "roster": [
@@ -12254,8 +12495,8 @@
   [
    "Damien Lapilus",
    "FRA",
-   "17-18-2",
-   "boxe"
+   "22-15-3",
+   "mma"
   ],
   [
    "Ghassen Jbalia",
@@ -12582,6 +12823,9 @@
   "Lance Gibson Jr.": "109346-lance-gibson-jr",
   "Christopher Ewert": "374868-christopher-ewert-el-tanke",
   "Roberto Soldić": "90283-roberto-soldic",
-  "Manon Fiorot": "136168-manon-fiorot"
+  "Manon Fiorot": "136168-manon-fiorot",
+  "Sean Strickland": "6055-sean-strickland-tarzan",
+  "Nassourdine Imavov": "125404-nassourdine-imavov",
+  "Jorge Masvidal": "jorge-masvidal-gamebred"
  }
 }

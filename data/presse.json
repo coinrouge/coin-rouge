@@ -2,203 +2,6 @@
  "_lisezmoi": "Boxe et MMA français, tenus à jour par la veille presse quotidienne (tâche programmée). Format : voir scripts/check-presse.mjs. Heures en UTC (suffixe Z). f.t = heure annoncée par la presse pour un combat (entrée sur le ring).",
  "events": [
   {
-   "id": "ares-45",
-   "sport": "mma",
-   "org": "ARES",
-   "name": "ARES 45",
-   "a": "Zébo",
-   "b": "Chamsoudinov",
-   "venue": "Adidas Arena",
-   "city": "Paris",
-   "ctry": "FRA",
-   "tz": "Europe/Paris",
-   "segs": [
-    {
-     "k": "prelims",
-     "t": "2026-11-20T18:30:00Z",
-     "free": "Twitch (Canal+ Sport)"
-    },
-    {
-     "k": "main",
-     "t": "2026-11-20T19:30:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 5,
-     "a": {
-      "n": "Jordan Zébo",
-      "nat": "FRA",
-      "rec": "11-1-0",
-      "champ": 1,
-      "tp": "242335-jordan-zebo",
-      "nick": "Le Fauve"
-     },
-     "b": {
-      "n": "Baysangur Chamsoudinov",
-      "nat": "FRA",
-      "rec": "9-1-0",
-      "tp": "245988-chamsoudinov-baysangur",
-      "nick": "Baki"
-     },
-     "title": "Titre welterweight ARES",
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 5
-     }
-    },
-    {
-     "s": "main",
-     "w": "FW",
-     "r": 3,
-     "a": {
-      "n": "Ghassen Jbalia",
-      "nat": "FRA",
-      "rec": "6-1-0",
-      "tp": "328549-ghassen-jbalia"
-     },
-     "b": {
-      "n": "Modibo Diakité",
-      "nat": "FRA",
-      "rec": "4-0-0",
-      "tp": "367052-modibo-diakite"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Poids négocié (62,5 kg)",
-     "r": 3,
-     "a": {
-      "n": "Amir Aliev",
-      "nat": "RUS",
-      "rec": "8-1-0",
-      "tp": "196749-amir-aliev"
-     },
-     "b": {
-      "n": "Matheus Malta",
-      "rec": "13-7-0",
-      "tp": "106052-matheus-malta"
-     },
-     "ru": 1,
-     "res": {
-      "w": "a",
-      "method": "Décision unanime",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "w": "Poids négocié (80 kg)",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Nimo Djagbo",
-      "tp": "372025-djabo-nimo"
-     },
-     "b": {
-      "n": "Sidney Aguero"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO",
-      "round": 1,
-      "time": "3:25"
-     }
-    },
-    {
-     "s": "main",
-     "w": "WW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Marvin Capéran",
-      "tp": "372034-marvin-caperan"
-     },
-     "b": {
-      "n": "Bruno Pudins",
-      "tp": "557216-bruno-pudins"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (coudes et poings)",
-      "round": 1,
-      "time": "2:09"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "LHW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Ibrahima Wade",
-      "tp": "340401-ibrahim-wade"
-     },
-     "b": {
-      "n": "Jovan Todorović"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (poings)",
-      "round": 1,
-      "time": "4:18"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "FW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Lamp Touré",
-      "tp": "356098-lamp-toure"
-     },
-     "b": {
-      "n": "Valeriu Asaftei",
-      "tp": "526750-asaftei-valeriu"
-     },
-     "res": {
-      "w": "a",
-      "method": "TKO (frappes)",
-      "round": 3,
-      "time": "2:40"
-     }
-    },
-    {
-     "s": "prelims",
-     "w": "HW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Rony Bouzy",
-      "tp": "157500-rony-bouzy"
-     },
-     "b": {
-      "n": "Ezequias Glim"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO (poing)",
-      "round": 1,
-      "time": "1:38"
-     }
-    }
-   ],
-   "sources": [
-    "https://mma-official.com/en/ares-45-results-baki-regains-welterweight-title-from-jordan-zebo/",
-    "https://sport-minute.com/en/mma/ares-45-zebo-baki"
-   ],
-   "tv": "Canal+ Sport 360"
-  },
-  {
    "id": "ares-46",
    "sport": "mma",
    "org": "ARES",
@@ -1100,6 +903,10 @@
       "n": "Tamerlan Albiekov",
       "rec": "4-1-0",
       "tp": "255799-tamerlan-albiekov"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime"
      }
     },
     {
@@ -1114,6 +921,11 @@
      "b": {
       "n": "Georges N'Goma",
       "tp": "394189-georges-n-goma"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO/TKO",
+      "round": 1
      }
     },
     {
@@ -1128,6 +940,11 @@
      },
      "b": {
       "n": "Benjamin Molnar"
+     },
+     "res": {
+      "w": "a",
+      "method": "Soumission",
+      "round": 3
      }
     },
     {
@@ -1144,6 +961,11 @@
       "nat": "CZE",
       "rec": "4-0-0",
       "tp": "202513-vaclav-zemla"
+     },
+     "res": {
+      "w": "b",
+      "method": "Soumission",
+      "round": 2
      }
     }
    ],
@@ -1196,7 +1018,13 @@
       "nick": "Big Baby",
       "tp": "29674-jarrell-miller"
      },
-     "t": "2026-12-20T21:55:00Z"
+     "t": "2026-12-20T21:55:00Z",
+     "res": {
+      "w": "b",
+      "method": "KO",
+      "round": 4,
+      "time": "2:13"
+     }
     },
     {
      "s": "main",
@@ -1279,8 +1107,8 @@
     }
    ],
    "sources": [
-    "https://www.dazn.com/en-CA/news/boxing/miller-vs-yoka-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/xfkpqbpqvxrv1ssk6wyxdpeq4",
-    "https://dave.sport/news/miller-vs-yoka-preview-accra/"
+    "https://www.fight.tv/post/miller-vs-yoka-results-jarrell-miller-stops-yoka-in-round-4",
+    "https://boxemag.ouest-france.fr/boxe/jarrell-miller-met-ko-tony-yoka-au-round-4-a-accra/"
    ]
   },
   {
@@ -1765,6 +1593,11 @@
       "rec": "28-1-0",
       "champ": 1,
       "tp": "210186-liam-paro"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 12
      }
     },
     {
@@ -1789,39 +1622,248 @@
     "https://boxingnews.com/news/haney-paro-fight-card-start-time",
     "https://www.sportsgrid.com/boxing/article/devin-haney-liam-paro-welterweight-unification-official-for-dec-19-at-chase-center"
    ]
+  },
+  {
+   "id": "hexagone-50",
+   "sport": "mma",
+   "org": "Hexagone MMA",
+   "name": "Hexagone MMA 50",
+   "a": "Kobakhidze",
+   "b": "Lapilus",
+   "venue": "Zénith Paris – La Villette",
+   "city": "Paris",
+   "ctry": "FRA",
+   "tz": "Europe/Paris",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2027-01-08T19:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "FW",
+     "r": 5,
+     "ru": 1,
+     "title": "Titre featherweight Hexagone MMA",
+     "a": {
+      "n": "Nika Kobakhidze",
+      "rec": "8-3-0",
+      "tp": "297593-nika-kobaxidze"
+     },
+     "b": {
+      "n": "Damien Lapilus",
+      "nat": "FRA",
+      "rec": "22-15-3",
+      "tp": "35664-damien-lapilus"
+     }
+    }
+   ],
+   "sources": [
+    "https://hexagonemma.fr/evenements/",
+    "https://festscanner.com/en/event/hexagone-mma-paris-2027-01-08"
+   ]
+  },
+  {
+   "id": "ares-47",
+   "sport": "mma",
+   "org": "ARES",
+   "name": "ARES 47",
+   "a": "Oudelha",
+   "b": "Masmoudi",
+   "venue": "Palais des Sports",
+   "city": "Marseille",
+   "ctry": "FRA",
+   "tz": "Europe/Paris",
+   "tv": "Canal+ Sport",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2027-01-16T18:30:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 5,
+     "ru": 1,
+     "title": "Titre lightweight ARES",
+     "a": {
+      "n": "Ghiles Oudelha",
+      "rec": "16-8-0",
+      "tp": "116915-ghiles-oudelha"
+     },
+     "b": {
+      "n": "Walid Masmoudi",
+      "rec": "5-0-0",
+      "tp": "339030-walid-masmoudi"
+     }
+    },
+    {
+     "s": "main",
+     "w": "FLW",
+     "r": 5,
+     "ru": 1,
+     "title": "Titre flyweight ARES",
+     "a": {
+      "n": "Akhmed Amaev",
+      "rec": "6-0-0"
+     },
+     "b": {
+      "n": "Sami Yahia",
+      "tp": "143328-sami-yahia"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WFLW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Melissa Nebbache",
+      "rec": "3-1-0"
+     },
+     "b": {
+      "n": "Clara Ricignuolo"
+     }
+    },
+    {
+     "s": "main",
+     "w": "WW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Vincent Del Guerra"
+     },
+     "b": {
+      "n": "Chequina Noso Pedro"
+     }
+    },
+    {
+     "s": "main",
+     "w": "FW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Abdoulaye Dione",
+      "rec": "2-2-0"
+     },
+     "b": {
+      "n": "Ulysse Obame Ndong",
+      "rec": "3-2-0"
+     }
+    },
+    {
+     "s": "main",
+     "w": "BW",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Corentin Roux",
+      "rec": "2-0-0"
+     },
+     "b": {
+      "n": "Ibrahima N'Diaye",
+      "rec": "3-3-0"
+     }
+    }
+   ],
+   "sources": [
+    "https://boxemag.ouest-france.fr/evenement/ares-47-masmoudi-vs-oudelha/",
+    "https://www.aresfighting.com/fr/events/"
+   ]
   }
  ],
  "agenda": [
-  {
-   "sport": "boxe",
-   "date": "2026-12-19",
-   "name": "Palatina Boxing 10",
-   "org": "Boxe · Espace Mayenne, Laval",
-   "note": "Jordy Weiss (demi-finale IBO), Dylan Paré-Lemonnier (EBU Silver) · carte à venir",
-   "fr": 1
-  },
-  {
-   "sport": "mma",
-   "date": "2027-01-08",
-   "name": "Hexagone MMA Paris",
-   "org": "Hexagone MMA · Zénith Paris La Villette",
-   "note": "Affiche à annoncer",
-   "fr": 1
-  },
-  {
-   "sport": "mma",
-   "date": "2027-01-15",
-   "name": "Hexagone MMA Montpellier",
-   "org": "Hexagone MMA · Zénith Sud, Montpellier",
-   "note": "Affiche à annoncer",
-   "fr": 1
-  },
   {
    "sport": "boxe",
    "date": "2027-01-30",
    "name": "Dubois vs Parker",
    "org": "Boxe · Manchester",
    "note": "Titre WBO des lourds : Daniel Dubois (champion) contre Joseph Parker"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-02-05",
+   "name": "ARES 48",
+   "org": "ARES · Paris",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-02-06",
+   "name": "Hexagone MMA 51",
+   "org": "Hexagone MMA · Futuroscope Arena, Poitiers",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-02-06",
+   "name": "Garcia vs Lopez",
+   "org": "Boxe · Las Vegas",
+   "note": "Titre WBC des welters : Ryan Garcia (champion) contre Teofimo Lopez"
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-02-27",
+   "name": "Ennis vs Kelly",
+   "org": "Boxe · Atlanta",
+   "note": "Réunification des super-welters : Jaron Ennis contre Josh Kelly"
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-03-09",
+   "name": "Inoue vs Carrington",
+   "org": "Boxe · Tokyo",
+   "note": "Titres incontestés des super-coqs : Naoya Inoue (champion) contre Bruce Carrington"
+  },
+  {
+   "sport": "mma",
+   "date": "2027-03-19",
+   "name": "Hexagone MMA Series",
+   "org": "Hexagone MMA · Vélodrome national, Saint-Quentin-en-Yvelines",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-02",
+   "name": "ARES Paris",
+   "org": "ARES · Paris",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-02",
+   "name": "Hexagone MMA Clermont-Ferrand",
+   "org": "Hexagone MMA · Zénith d'Auvergne, Clermont-Ferrand",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-10",
+   "name": "Hexagone MMA Aix-en-Provence",
+   "org": "Hexagone MMA · Arena du Pays d'Aix",
+   "note": "Affiche à annoncer",
+   "fr": 1
+  },
+  {
+   "sport": "mma",
+   "date": "2027-04-17",
+   "name": "Hexagone MMA Nantes",
+   "org": "Hexagone MMA · Zénith de Nantes",
+   "note": "Affiche à annoncer",
+   "fr": 1
   }
  ]
 }

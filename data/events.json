@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:42:05.984Z",
+ "updated": "2026-12-25T22:37:03.848Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -3144,21 +3144,6 @@
     },
     {
      "s": "prelims",
-     "w": "MW",
-     "r": 3,
-     "a": {
-      "n": "Gilbert Urbina",
-      "rec": "8-4-0",
-      "nat": "USA"
-     },
-     "b": {
-      "n": "Robert Valentin",
-      "rec": "12-6-0",
-      "nat": "SUI"
-     }
-    },
-    {
-     "s": "prelims",
      "w": "HW",
      "r": 3,
      "a": {
@@ -3439,6 +3424,82 @@
    "wiki": "UFC Fight Night: Bonfim vs. Brady"
   },
   {
+   "id": "bx-zuffa-15",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Zuffa Boxing 15",
+   "a": "Berlanga",
+   "b": "Coyle",
+   "venue": "Cosmopolitan of Las Vegas",
+   "city": "Las Vegas",
+   "tz": "America/Los_Angeles",
+   "tbc": 1,
+   "tv": "RMC Sport",
+   "tvx": [
+    "Paramount+ (Royaume-Uni)",
+    "Paramount+ (États-Unis)"
+   ],
+   "segs": [
+    {
+     "k": "main",
+     "t": "2027-01-30T01:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Super-moyens",
+     "r": 10,
+     "a": {
+      "n": "Edgar Berlanga",
+      "wk": "Edgar Berlanga"
+     },
+     "b": {
+      "n": "Connor Coyle",
+      "wk": "Connor Coyle",
+      "nick": "The Kid"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 10,
+     "a": {
+      "n": "Andy Hiraoka",
+      "wk": "Andy Hiraoka"
+     },
+     "b": {
+      "n": "Ricardo Salas"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 10,
+     "a": {
+      "n": "Cain Sandoval",
+      "wk": "Cain Sandoval"
+     },
+     "b": {
+      "n": "Vlad Panin"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Plumes",
+     "r": 10,
+     "a": {
+      "n": "Omar Trinidad"
+     },
+     "b": {
+      "n": "Azat Hovhannisyan",
+      "wk": "Azat Hovhannisyan"
+     }
+    }
+   ],
+   "wiki": "2027 in Zuffa Boxing"
+  },
+  {
    "tvx": [
     "TNT Sports (Royaume-Uni)",
     "VOOsport World (Belgique)",
@@ -3609,6 +3670,69 @@
     }
    ],
    "wiki": "UFC 336"
+  },
+  {
+   "id": "bx-zuffa-16",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Zuffa Boxing 16",
+   "a": "Hitchins",
+   "b": "Rodriguez",
+   "venue": "Borgata Hotel Casino & Spa",
+   "city": "Atlantic City",
+   "tz": "America/New_York",
+   "tbc": 1,
+   "tv": "RMC Sport",
+   "tvx": [
+    "Paramount+ (Royaume-Uni)",
+    "Paramount+ (États-Unis)"
+   ],
+   "segs": [
+    {
+     "k": "main",
+     "t": "2027-02-06T01:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Welters",
+     "r": 10,
+     "a": {
+      "n": "Richardson Hitchins",
+      "wk": "Richardson Hitchins",
+      "nick": "Africa"
+     },
+     "b": {
+      "n": "Julian Rodriguez"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 10,
+     "a": {
+      "n": "Jalil Hackett"
+     },
+     "b": {
+      "n": "Serhii Bohachuk",
+      "wk": "Serhii Bohachuk"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Moyens",
+     "r": 10,
+     "a": {
+      "n": "Andreas Katzourakis",
+      "wk": "Andreas Katzourakis"
+     },
+     "b": {
+      "n": "Leo Ruiz"
+     }
+    }
+   ],
+   "wiki": "2027 in Zuffa Boxing"
   },
   {
    "tvx": [

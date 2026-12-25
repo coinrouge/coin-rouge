@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:57:59.217Z",
+ "updated": "2026-12-25T13:42:05.984Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2058,7 +2058,7 @@
      "r": 3,
      "a": {
       "n": "Bryan Battle",
-      "rec": "12-3-0",
+      "rec": "13-3-0",
       "nat": "USA",
       "wk": "Bryan Battle"
      },
@@ -2120,12 +2120,13 @@
      "r": 3,
      "a": {
       "n": "Fabian Edwards",
-      "rec": "15-5-0",
+      "rec": "16-5-0",
       "nat": "GBR",
       "wk": "Fabian Edwards"
      },
      "b": {
       "n": "Ilian Bouafia",
+      "rec": "8-1-0",
       "nat": "FRA",
       "fr": 1
      },
@@ -2163,7 +2164,10 @@
      "w": "LHW",
      "r": 3,
      "a": {
-      "n": "Bafode Gassama"
+      "n": "Bafode Gassama",
+      "rec": "3-0-0",
+      "nat": "FRA",
+      "fr": 1
      },
      "b": {
       "n": "Coby Bradford"
@@ -8439,6 +8443,12 @@
    "mma"
   ],
   [
+   "Bafode Gassama",
+   "FRA",
+   "4-0-0",
+   "mma"
+  ],
+  [
    "Grégory Babene",
    "FRA",
    "23-13-0",
@@ -8465,7 +8475,7 @@
   [
    "Fabian Edwards",
    "GBR",
-   "16-5-0",
+   "17-5-0",
    "mma"
   ],
   [
@@ -8519,7 +8529,7 @@
   [
    "Boris Mbarga Atangana",
    "BEL",
-   "9-0-0",
+   "9-1-0",
    "mma"
   ],
   [
@@ -8537,7 +8547,13 @@
   [
    "Bryan Battle",
    "USA",
-   "13-3-0",
+   "14-3-0",
+   "mma"
+  ],
+  [
+   "Ilian Bouafia",
+   "FRA",
+   "8-2-0",
    "mma"
   ],
   [
@@ -12613,12 +12629,6 @@
    "BEL",
    "20-1-0",
    "boxe"
-  ],
-  [
-   "Ilian Bouafia",
-   "FRA",
-   "",
-   "mma"
   ],
   [
    "Jade Jorand",

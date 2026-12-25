@@ -1332,8 +1332,8 @@
     "DAZN (PPV) / Prime Video (États-Unis)"
    ],
    "sources": [
-    "https://www.mostvaluablepromotions.com/event/paul-vs-doumbe/",
-    "https://goodfights.app/blog/jake-paul-vs-cedric-doumbe"
+    "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss",
+    "https://sports.yahoo.com/boxing/articles/c-dric-doumb-knocks-jake-001533209.html"
    ],
    "fights": [
     {
@@ -1354,6 +1354,12 @@
       "rec": "1-0-0",
       "nick": "Le Meilleur",
       "tp": "237752-cedric-doumbe-le-meilleur"
+     },
+     "res": {
+      "w": "b",
+      "method": "KO",
+      "round": 6,
+      "time": "2:59"
      }
     },
     {
@@ -1373,6 +1379,11 @@
       "nat": "USA",
       "rec": "22-3-0",
       "tp": "203822-mikaela-mayer"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -1385,10 +1396,9 @@
       "tp": "alistair-overeem-demolition-man"
      },
      "b": {
-      "n": "Jimi Manuwa",
-      "nat": "GBR",
-      "rec": "1-0-0",
-      "tp": "jimi-manuwa-the-poster-boy"
+      "n": "Errol Zimmerman",
+      "nat": "NED",
+      "tp": "errol-zimmerman-bonecrusher"
      }
     },
     {
@@ -1490,8 +1500,7 @@
       "tp": "410619-nelvie-tiafack"
      },
      "b": {
-      "n": "Seun Salami",
-      "rec": "9-0-1"
+      "n": "Sergio Sarabia"
      }
     },
     {
@@ -1658,13 +1667,98 @@
       "n": "Damien Lapilus",
       "nat": "FRA",
       "rec": "22-15-3",
-      "tp": "35664-damien-lapilus"
+      "tp": "35664-damien-lapilus",
+      "nick": "The Walking Dead"
      }
     }
    ],
    "sources": [
     "https://hexagonemma.fr/evenements/",
     "https://festscanner.com/en/event/hexagone-mma-paris-2027-01-08"
+   ]
+  },
+  {
+   "id": "bx-serrano-falzon",
+   "sport": "boxe",
+   "org": "Boxe",
+   "name": "Amanda Serrano vs Skye Falzon",
+   "a": "Serrano",
+   "b": "Falzon",
+   "venue": "Coliseo de Puerto Rico",
+   "city": "San Juan",
+   "ctry": "PRI",
+   "tz": "America/Puerto_Rico",
+   "tbc": 1,
+   "partial": 1,
+   "segs": [
+    {
+     "k": "main",
+     "t": "2027-01-10T03:00:00Z"
+    }
+   ],
+   "tvx": [
+    "DAZN (monde)",
+    "TNT Sports (États-Unis)"
+   ],
+   "sources": [
+    "https://www.boxingscene.com/articles/oscar-collazo-amongst-host-of-puerto-ricans-added-to-amanda-serrano-swansong",
+    "https://boxingnews.com/live/amanda-serrano-vs-skye-falzon-2027-01-09"
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "Plumes",
+     "r": 12,
+     "title": "Titres WBA et WBO featherweight",
+     "a": {
+      "n": "Amanda Serrano",
+      "nat": "PUR",
+      "rec": "50-4-1",
+      "star": 1,
+      "champ": 1,
+      "nick": "The Real Deal",
+      "tp": "184324-amanda-serrano-the-real-deal"
+     },
+     "b": {
+      "n": "Skye Falzon",
+      "nat": "AUS",
+      "rec": "12-2-0",
+      "tp": "344132-skye-falzon"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Pailles",
+     "r": 12,
+     "ru": 1,
+     "title": "Titre WBA minimumweight",
+     "a": {
+      "n": "Oscar Collazo",
+      "nat": "PUR",
+      "rec": "15-0-0",
+      "champ": 1,
+      "tp": "254698-oscar-collazo"
+     },
+     "b": {
+      "n": "Joey Canoy",
+      "rec": "26-5-2",
+      "tp": "246754-joey-canoy"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Coqs",
+     "r": 8,
+     "ru": 1,
+     "a": {
+      "n": "Shurretta Metcalf",
+      "rec": "15-6-1"
+     },
+     "b": {
+      "n": "Krystal Rosado",
+      "rec": "10-1-0"
+     }
+    }
    ]
   },
   {
@@ -1781,6 +1875,20 @@
   }
  ],
  "agenda": [
+  {
+   "sport": "boxe",
+   "date": "2027-01-11",
+   "name": "Santiago vs Iwata",
+   "org": "Boxe · Tokyo",
+   "note": "Titres mondiaux des mi-mouches : René Santiago (WBA, WBO) contre Shokichi Iwata ; Tenshin Nasukawa contre Antonio Vargas en sous-carte"
+  },
+  {
+   "sport": "boxe",
+   "date": "2027-01-23",
+   "name": "Bank vs Alimkhanuly",
+   "org": "Boxe · Horsens",
+   "note": "Titre WBO vacant des super-moyens : Jacob Bank contre Janibek Alimkhanuly"
+  },
   {
    "sport": "boxe",
    "date": "2027-01-30",

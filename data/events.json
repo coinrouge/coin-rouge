@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:15:56.386Z",
+ "updated": "2026-12-27T01:01:37.702Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2080,12 +2080,14 @@
      "r": 3,
      "a": {
       "n": "Abdoul Abdouraguimov",
-      "rec": "19-1-0",
+      "rec": "20-1-0",
       "nat": "FRA",
       "fr": 1
      },
      "b": {
-      "n": "Andreeas Binder"
+      "n": "Andreeas Binder",
+      "rec": "12-2-0",
+      "nat": "IRL"
      },
      "res": {
       "w": "a",
@@ -2103,7 +2105,7 @@
      },
      "b": {
       "n": "Alex Lohoré",
-      "rec": "25-12-0",
+      "rec": "26-12-0",
       "nat": "FRA",
       "fr": 1
      },
@@ -2143,13 +2145,13 @@
      "r": 3,
      "a": {
       "n": "Baris Adiguzel",
-      "rec": "9-2-0",
+      "rec": "10-2-0",
       "nat": "FRA",
       "fr": 1
      },
      "b": {
       "n": "Jack Cartwright",
-      "rec": "14-1-0",
+      "rec": "14-2-0",
       "nat": "GBR"
      },
      "res": {
@@ -2165,12 +2167,14 @@
      "r": 3,
      "a": {
       "n": "Bafode Gassama",
-      "rec": "3-0-0",
+      "rec": "4-0-0",
       "nat": "FRA",
       "fr": 1
      },
      "b": {
-      "n": "Coby Bradford"
+      "n": "Coby Bradford",
+      "rec": "6-4-0",
+      "nat": "USA"
      },
      "res": {
       "w": "a",
@@ -2185,12 +2189,12 @@
      "r": 3,
      "a": {
       "n": "Dean Garnett",
-      "rec": "15-3-1",
+      "rec": "15-4-1",
       "nat": "GBR"
      },
      "b": {
       "n": "Bryce Meredith",
-      "rec": "7-1-0",
+      "rec": "8-1-0",
       "nat": "USA",
       "wk": "Bryce Meredith"
      },
@@ -2206,11 +2210,13 @@
      "w": "BW",
      "r": 3,
      "a": {
-      "n": "Mauricio Partida"
+      "n": "Mauricio Partida",
+      "rec": "11-0-0",
+      "nat": "VEN"
      },
      "b": {
       "n": "Luciano Pereira",
-      "rec": "16-0-0",
+      "rec": "16-1-0",
       "nat": "Uruguay"
      },
      "res": {
@@ -2225,11 +2231,14 @@
      "w": "FW",
      "r": 3,
      "a": {
-      "n": "Brandon Brachet"
+      "n": "Brandon Brachet",
+      "rec": "9-1-0",
+      "nat": "FRA",
+      "fr": 1
      },
      "b": {
       "n": "Adam Meskini",
-      "rec": "11-2-0",
+      "rec": "11-3-0",
       "nat": "FRA",
       "fr": 1
      },
@@ -2246,7 +2255,7 @@
      "r": 3,
      "a": {
       "n": "Ciarán Clarke",
-      "rec": "10-0-0",
+      "rec": "10-1-0",
       "nat": "IRL"
      },
      "b": {
@@ -2298,7 +2307,10 @@
      "w": "WSW",
      "r": 3,
      "a": {
-      "n": "Mathilde Aschenbrenner"
+      "n": "Mathilde Aschenbrenner",
+      "rec": "3-0-0",
+      "nat": "FRA",
+      "fr": 1
      },
      "b": {
       "n": "Shelda Chipito",
@@ -8567,9 +8579,15 @@
    "mma"
   ],
   [
+   "Coby Bradford",
+   "USA",
+   "6-5-0",
+   "mma"
+  ],
+  [
    "Bafode Gassama",
    "FRA",
-   "4-0-0",
+   "5-0-0",
    "mma"
   ],
   [
@@ -8579,21 +8597,9 @@
    "mma"
   ],
   [
-   "Mike Shipman",
-   "GBR",
-   "17-5-0",
-   "mma"
-  ],
-  [
    "Costello van Steenis",
    "ESP",
    "18-3-0",
-   "mma"
-  ],
-  [
-   "Sadibou Sy",
-   "SWE",
-   "17-9-2",
    "mma"
   ],
   [
@@ -8633,21 +8639,9 @@
    "mma"
   ],
   [
-   "Andrew Sanchez",
-   "USA",
-   "14-9-0",
-   "mma"
-  ],
-  [
    "Eslam Abdul Baset",
    "EGY",
-   "16-4-0",
-   "mma"
-  ],
-  [
-   "Haider Khan",
-   "GBR",
-   "10-2-0",
+   "17-4-0",
    "mma"
   ],
   [
@@ -8719,7 +8713,7 @@
   [
    "Abdoul Abdouraguimov",
    "FRA",
-   "20-1-0",
+   "21-1-0",
    "mma"
   ],
   [
@@ -8765,12 +8759,6 @@
    "mma"
   ],
   [
-   "Danny Roberts",
-   "GBR",
-   "18-9-0",
-   "mma"
-  ],
-  [
    "Khamzat Abaev",
    "BEL",
    "6-1-0",
@@ -8809,7 +8797,7 @@
   [
    "David Martinez",
    "AUS",
-   "17-6-0",
+   "17-7-0",
    "mma"
   ],
   [
@@ -8827,7 +8815,7 @@
   [
    "Alex Lohoré",
    "FRA",
-   "26-12-0",
+   "27-12-0",
    "mma"
   ],
   [
@@ -8857,13 +8845,19 @@
   [
    "Oualay Tandia",
    "FRA",
-   "6-0-0",
+   "6-1-0",
    "mma"
   ],
   [
    "Saygid Izagakhmaev",
    "RUS",
    "23-4-0",
+   "mma"
+  ],
+  [
+   "Andreeas Binder",
+   "IRL",
+   "12-3-0",
    "mma"
   ],
   [
@@ -8891,21 +8885,9 @@
    "mma"
   ],
   [
-   "Mike Hamel",
-   "USA",
-   "11-7-0",
-   "mma"
-  ],
-  [
    "Usman Nurmagomedov",
    "RUS",
    "22-0-0",
-   "mma"
-  ],
-  [
-   "Clay Collard",
-   "USA",
-   "25-15-0",
    "mma"
   ],
   [
@@ -8933,21 +8915,15 @@
    "mma"
   ],
   [
-   "Bruno Miranda",
-   "BRA",
-   "17-6-0",
-   "mma"
-  ],
-  [
    "Alexei Pergande",
    "USA",
-   "8-0-0",
+   "8-1-0",
    "mma"
   ],
   [
    "Akhmed Magomedov",
    "RUS",
-   "11-2-0",
+   "12-2-0",
    "mma"
   ],
   [
@@ -8965,7 +8941,7 @@
   [
    "Connor Hughes",
    "GBR",
-   "12-3-0",
+   "13-3-0",
    "mma"
   ],
   [
@@ -9109,7 +9085,7 @@
   [
    "Shaqueme Rock",
    "GBR",
-   "12-3-1",
+   "12-4-1",
    "mma"
   ],
   [
@@ -9134,12 +9110,6 @@
    "Movlid Khaybulaev",
    "RUS",
    "24-0-1",
-   "mma"
-  ],
-  [
-   "Brendan Loughnane",
-   "GBR",
-   "30-6-0",
    "mma"
   ],
   [
@@ -9181,7 +9151,7 @@
   [
    "Adam Meskini",
    "FRA",
-   "11-3-0",
+   "11-4-0",
    "mma"
   ],
   [
@@ -9275,6 +9245,12 @@
    "mma"
   ],
   [
+   "Brandon Brachet",
+   "FRA",
+   "10-1-0",
+   "mma"
+  ],
+  [
    "Leandro Higo",
    "BRA",
    "23-8-0",
@@ -9283,7 +9259,7 @@
   [
    "Ciarán Clarke",
    "IRL",
-   "10-1-0",
+   "10-2-0",
    "mma"
   ],
   [
@@ -9305,12 +9281,6 @@
    "mma"
   ],
   [
-   "Matheus Mattos",
-   "BRA",
-   "14-4-1",
-   "mma"
-  ],
-  [
    "Sarvarjon Khamidov",
    "TJK",
    "18-1-0",
@@ -9325,7 +9295,7 @@
   [
    "Bryce Meredith",
    "USA",
-   "8-1-0",
+   "9-1-0",
    "mma"
   ],
   [
@@ -9349,7 +9319,7 @@
   [
    "Dean Garnett",
    "GBR",
-   "15-4-1",
+   "15-5-1",
    "mma"
   ],
   [
@@ -9403,13 +9373,13 @@
   [
    "Baris Adiguzel",
    "FRA",
-   "10-2-0",
+   "11-2-0",
    "mma"
   ],
   [
    "Jack Cartwright",
    "GBR",
-   "14-2-0",
+   "14-3-0",
    "mma"
   ],
   [
@@ -9421,7 +9391,7 @@
   [
    "Luciano Pereira",
    "Uruguay",
-   "16-1-0",
+   "16-2-0",
    "mma"
   ],
   [
@@ -9491,6 +9461,12 @@
    "mma"
   ],
   [
+   "Mauricio Partida",
+   "VEN",
+   "12-0-0",
+   "mma"
+  ],
+  [
    "Cris Cyborg",
    "BRA",
    "30-2-0",
@@ -9545,12 +9521,6 @@
    "mma"
   ],
   [
-   "Diana Avsaragova",
-   "RUS",
-   "6-2-0",
-   "mma"
-  ],
-  [
    "Dakota Ditcheva",
    "GBR",
    "16-0-0",
@@ -9599,21 +9569,9 @@
    "mma"
   ],
   [
-   "Gemma Auld",
-   "GBR",
-   "2-0-0",
-   "mma"
-  ],
-  [
    "Elora Dana",
    "BRA",
    "8-3-0",
-   "mma"
-  ],
-  [
-   "Sammy-Jo Luxton",
-   "GBR",
-   "2-1-0",
    "mma"
   ],
   [
@@ -9691,7 +9649,7 @@
   [
    "Benita van Rooij",
    "NED",
-   "7-2-0",
+   "8-2-0",
    "mma"
   ],
   [
@@ -9707,15 +9665,21 @@
    "mma"
   ],
   [
-   "Abdoullah Kane",
-   "SEN",
-   "6-2-0",
+   "Mathilde Aschenbrenner",
+   "FRA",
+   "4-0-0",
    "mma"
   ],
   [
    "Justin Clarke",
    "RSA",
-   "5-1-0",
+   "6-1-0",
+   "mma"
+  ],
+  [
+   "Abdoullah Kane",
+   "SEN",
+   "6-2-0",
    "mma"
   ],
   [
@@ -9727,19 +9691,19 @@
   [
    "Jordan Fongno",
    "CMR",
-   "5-1-0",
+   "6-1-0",
    "mma"
   ],
   [
    "Yahaya Yahuza",
    "NGR",
-   "8-1-0",
+   "8-2-0",
    "mma"
   ],
   [
    "Shido Boris Esperanca",
    "ANG",
-   "13-2-0",
+   "13-3-0",
    "mma"
   ],
   [
@@ -9749,27 +9713,27 @@
    "mma"
   ],
   [
+   "David Samuel",
+   "NGR",
+   "8-0-0",
+   "mma"
+  ],
+  [
+   "Rivaldo Pereira",
+   "Guinea-Bissau",
+   "5-3-0",
+   "mma"
+  ],
+  [
    "Emilios Dassi",
    "CMR",
    "5-3-0",
    "mma"
   ],
   [
-   "David Samuel",
-   "NGR",
-   "7-0-0",
-   "mma"
-  ],
-  [
    "Kunle Lawal",
    "NGR",
    "3-2-0",
-   "mma"
-  ],
-  [
-   "Rivaldo Pereira",
-   "Guinea-Bissau",
-   "4-3-0",
    "mma"
   ],
   [
@@ -9781,7 +9745,7 @@
   [
    "Mouhamed Ba",
    "SEN",
-   "4-1-0",
+   "4-2-0",
    "mma"
   ],
   [
@@ -9793,19 +9757,25 @@
   [
    "Patrick Ocheme",
    "NGR",
-   "10-1-0",
+   "11-1-0",
    "mma"
   ],
   [
    "Cornel Thompson",
    "NGR",
-   "12-4-0",
+   "12-5-0",
    "mma"
   ],
   [
    "Abderrahman Errachidy",
    "MAR",
    "5-2-0",
+   "mma"
+  ],
+  [
+   "Hussain Al Kurdi",
+   "Chad",
+   "3-1-0",
    "mma"
   ],
   [
@@ -9827,18 +9797,6 @@
    "mma"
   ],
   [
-   "Hussain Al Kurdi",
-   "Chad",
-   "3-0-0",
-   "mma"
-  ],
-  [
-   "Tshilomba Mikixi",
-   "COD",
-   "5-0-0",
-   "mma"
-  ],
-  [
    "Wasi Adeshina",
    "NGR",
    "10-4-0",
@@ -9851,27 +9809,21 @@
    "mma"
   ],
   [
-   "Frans Mlambo",
-   "RSA",
-   "15-7-0",
-   "mma"
-  ],
-  [
    "Boule Godogo",
    "ANG",
-   "5-3-0",
+   "6-3-0",
    "mma"
   ],
   [
    "Raphael Uchegbu",
    "NGR",
-   "11-2-0",
+   "12-2-0",
    "mma"
   ],
   [
    "Dwight Joseph",
    "Liberia",
-   "17-3-0",
+   "17-4-0",
    "mma"
   ],
   [
@@ -9925,25 +9877,25 @@
   [
    "Juliet Ukah",
    "NGR",
-   "9-1-0",
+   "9-2-0",
    "mma"
   ],
   [
    "Shelda Chipito",
    "ZAM",
-   "2-0-0",
+   "2-1-0",
+   "mma"
+  ],
+  [
+   "Felista Mugo",
+   "KEN",
+   "7-2-1",
    "mma"
   ],
   [
    "Jane Osigwe",
    "NGR",
    "6-4-0",
-   "mma"
-  ],
-  [
-   "Felista Mugo",
-   "KEN",
-   "6-2-1",
    "mma"
   ],
   [
@@ -9965,15 +9917,21 @@
    "mma"
   ],
   [
+   "Badreddine Diani",
+   "MAR",
+   "13-4-0",
+   "mma"
+  ],
+  [
    "Mohammad Alaqraa",
    "Kuwait",
    "10-1-0",
    "mma"
   ],
   [
-   "Badreddine Diani",
-   "MAR",
-   "12-4-0",
+   "Abdelkrim Zouad",
+   "ALG",
+   "9-3-0",
    "mma"
   ],
   [
@@ -9983,9 +9941,9 @@
    "mma"
   ],
   [
-   "Abdelkrim Zouad",
-   "ALG",
-   "9-2-0",
+   "Ahmed Albrahim",
+   "KSA",
+   "2-0-0",
    "mma"
   ],
   [
@@ -10004,12 +9962,6 @@
    "Hazem Kayyali",
    "JOR",
    "3-1-2",
-   "mma"
-  ],
-  [
-   "Ahmed Albrahim",
-   "KSA",
-   "1-0-0",
    "mma"
   ],
   [
@@ -10043,21 +9995,15 @@
    "mma"
   ],
   [
-   "Salah Eddine Hamli",
-   "MAR",
-   "11-1-0",
-   "mma"
-  ],
-  [
    "Mohammad Fahmi",
    "IRQ",
-   "7-1-0",
+   "7-2-0",
    "mma"
   ],
   [
    "Ylies Djiroun",
    "ALG",
-   "26-9-0",
+   "27-9-0",
    "mma"
   ],
   [
@@ -10097,12 +10043,6 @@
    "mma"
   ],
   [
-   "Hussein Fakher",
-   "IRQ",
-   "7-4-0",
-   "mma"
-  ],
-  [
    "Abdullah Al-Qahtani",
    "KSA",
    "10-2-0",
@@ -10129,7 +10069,13 @@
   [
    "Elias Boudegzdame",
    "ALG",
-   "21-9-0",
+   "21-10-0",
+   "mma"
+  ],
+  [
+   "Mehdi Saadi",
+   "TUN",
+   "9-2-0",
    "mma"
   ],
   [
@@ -10142,12 +10088,6 @@
    "Mohammad Yahya",
    "UAE",
    "12-7-0",
-   "mma"
-  ],
-  [
-   "Mehdi Saadi",
-   "TUN",
-   "8-2-0",
    "mma"
   ],
   [
@@ -10195,19 +10135,19 @@
   [
    "Malik Basahel",
    "KSA",
-   "4-0-0",
+   "5-0-0",
+   "mma"
+  ],
+  [
+   "Hamad Marhoon",
+   "BHR",
+   "2-1-0",
    "mma"
   ],
   [
    "Hadi Omar Al Hussaini",
    "UAE",
    "6-1-1",
-   "mma"
-  ],
-  [
-   "Hamad Marhoon",
-   "BHR",
-   "1-1-0",
    "mma"
   ],
   [

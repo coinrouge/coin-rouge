@@ -1,118 +1,8 @@
 {
- "updated": "2026-12-28T06:22:08.734Z",
+ "updated": "2026-12-28T22:24:37.699Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
-  {
-   "id": "bx-kabayel-hysa",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Bad Blood",
-   "a": "Kabayel",
-   "b": "Hysa",
-   "venue": "Merkur Spiel-Arena",
-   "city": "Düsseldorf",
-   "tz": "Europe/Berlin",
-   "tv": "DAZN",
-   "segs": [
-    {
-     "k": "main",
-     "t": "2026-11-28T18:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 12,
-     "title": "Titre WBC heavyweight",
-     "a": {
-      "n": "Agit Kabayel",
-      "nat": "GER",
-      "champ": 1,
-      "tp": "210664-agit-kabayel",
-      "rec": "27-0-0"
-     },
-     "b": {
-      "n": "Nelson Hysa",
-      "nat": "ALB",
-      "tp": "351425-nelson-hysa",
-      "rec": "25-0-0",
-      "nick": "The Albanian Eagle"
-     },
-     "t": "2026-11-28T22:00:00Z",
-     "res": {
-      "w": "a",
-      "method": "Arrêt (abandon sur blessure, TKO)",
-      "round": 2,
-      "time": "2:42"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds-légers",
-     "r": 10,
-     "a": {
-      "n": "Aloys Junior",
-      "rec": "12-1-0",
-      "tp": "315862-aloys-junior-the-animal"
-     },
-     "b": {
-      "n": "Artur Mann",
-      "rec": "23-6-0",
-      "tp": "201099-artur-mann-thunderman"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 10,
-     "a": {
-      "n": "Granit Shala",
-      "rec": "18-2-0",
-      "tp": "201614-granit-shala"
-     },
-     "b": {
-      "n": "Kolbeinn Kristinsson",
-      "nat": "ISL",
-      "rec": "20-0-0",
-      "tp": "249552-gunnar-kolbeinn-kristinsson-ice-bear"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "r": 10,
-     "a": {
-      "n": "Gleb Bakshi",
-      "rec": "7-0-0",
-      "tp": "343076-gleb-bakshi"
-     },
-     "b": {
-      "n": "Serhat Parlak",
-      "rec": "8-1-0",
-      "tp": "350756-serhat-parlak"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-moyens",
-     "r": 8,
-     "a": {
-      "n": "Simon Zachenhuber",
-      "nat": "GER",
-      "tp": "246912-simon-zachenhuber"
-     },
-     "b": {
-      "n": "Alexander Rigas"
-     }
-    }
-   ],
-   "partial": 1,
-   "tvx": [
-    "DAZN (monde entier)"
-   ]
-  },
   {
    "id": "bx-zuffa-14",
    "sport": "boxe",
@@ -3445,6 +3335,22 @@
     },
     {
      "s": "main",
+     "w": "HW",
+     "r": 3,
+     "a": {
+      "n": "Gable Steveson",
+      "rec": "4-1-0",
+      "nat": "USA",
+      "wk": "Gable Steveson"
+     },
+     "b": {
+      "n": "Terrance Chatman",
+      "rec": "5-2-0",
+      "nat": "USA"
+     }
+    },
+    {
+     "s": "main",
      "w": "LW",
      "r": 3,
      "a": {
@@ -3457,22 +3363,6 @@
       "rec": "24-20-0",
       "nat": "USA",
       "wk": "Michael Johnson (fighter)"
-     }
-    },
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 3,
-     "a": {
-      "n": "Tanner Boser",
-      "rec": "23-11-1",
-      "nat": "CAN",
-      "wk": "Tanner Boser"
-     },
-     "b": {
-      "n": "José Montanha",
-      "rec": "7-1-0",
-      "nat": "BRA"
      }
     },
     {
@@ -3493,22 +3383,6 @@
     },
     {
      "s": "main",
-     "w": "HW",
-     "r": 3,
-     "a": {
-      "n": "Gable Steveson",
-      "rec": "4-1-0",
-      "nat": "USA",
-      "wk": "Gable Steveson"
-     },
-     "b": {
-      "n": "Terrance Chatman",
-      "rec": "5-2-0",
-      "nat": "USA"
-     }
-    },
-    {
-     "s": "main",
      "w": "BW",
      "r": 3,
      "a": {
@@ -3518,6 +3392,22 @@
      },
      "b": {
       "n": "Louis Lee Scott"
+     }
+    },
+    {
+     "s": "main",
+     "w": "HW",
+     "r": 3,
+     "a": {
+      "n": "Tanner Boser",
+      "rec": "23-11-1",
+      "nat": "CAN",
+      "wk": "Tanner Boser"
+     },
+     "b": {
+      "n": "José Montanha",
+      "rec": "7-1-0",
+      "nat": "BRA"
      }
     },
     {
@@ -7094,12 +6984,6 @@
    "Brady Hiestand",
    "USA",
    "9-2-0",
-   "mma"
-  ],
-  [
-   "Saimon Oliveira",
-   "BRA",
-   "18-7-0",
    "mma"
   ],
   [

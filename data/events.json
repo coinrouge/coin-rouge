@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:24:37.699Z",
+ "updated": "2026-12-29T03:57:57.351Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -1025,6 +1025,12 @@
       "nat": "COD",
       "rec": "21-2-1",
       "tp": "215997-martin-bakole-ilunga"
+     },
+     "res": {
+      "w": "b",
+      "method": "KO",
+      "round": 3,
+      "time": "1:31"
      }
     },
     {
@@ -1040,6 +1046,11 @@
      "b": {
       "n": "Igor Adiel Macedo",
       "rec": "15-1-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -1058,6 +1069,11 @@
       "nat": "BEL",
       "rec": "11-2-0",
       "tp": "290772-michael-essomba"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision",
+      "round": 8
      }
     },
     {
@@ -1076,6 +1092,11 @@
       "nat": "MEX",
       "rec": "31-3-2",
       "wk": "Mauricio Lara"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -1093,6 +1114,11 @@
       "n": "Victor Pasillas",
       "nat": "USA",
       "rec": "19-1-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision partagée",
+      "round": 12
      }
     },
     {
@@ -1110,6 +1136,12 @@
       "n": "Muheeb Fazeldin",
       "rec": "14-1-1",
       "tp": "224525-muheeb-fazeldin-flashy"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 1,
+      "time": "2:31"
      }
     },
     {
@@ -1127,6 +1159,11 @@
       "nat": "GBR",
       "rec": "19-2-0",
       "tp": "219828-lerrone-richards-sniper-the-boss"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 8
      }
     },
     {
@@ -1143,6 +1180,11 @@
      "b": {
       "n": "Sean Bruce",
       "rec": "8-3-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 6
      }
     },
     {
@@ -1160,6 +1202,11 @@
       "n": "Rogger Rivera",
       "nat": "PER",
       "rec": "3-7-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 6
      }
     },
     {
@@ -1178,6 +1225,11 @@
       "nat": "CZE",
       "rec": "6-1-0",
       "tp": "468583-patrik-matejcek"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 4
      }
     },
     {
@@ -1196,6 +1248,11 @@
       "nat": "CZE",
       "rec": "10-12-0",
       "tp": "264270-adam-kolarik"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 4
      }
     }
    ],
@@ -2380,6 +2437,12 @@
       "n": "Errol Zimmerman",
       "nat": "NED",
       "tp": "errol-zimmerman-bonecrusher"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 5,
+      "time": "2:59"
      }
     },
     {
@@ -2397,6 +2460,12 @@
       "n": "Melinda Watpool",
       "nat": "CAN",
       "tp": "348394-melinda-watpool"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 2,
+      "time": "0:28"
      }
     },
     {
@@ -2408,6 +2477,12 @@
      },
      "b": {
       "n": "Craig Morgan"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 1,
+      "time": "2:41"
      }
     },
     {
@@ -2426,6 +2501,11 @@
       "tp": "338467-narymane-benloucif",
       "nat": "FRA",
       "fr": 1
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -2442,6 +2522,12 @@
      "b": {
       "n": "Stephanie Silva",
       "nat": "ITA"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 9,
+      "time": "1:21"
      }
     },
     {
@@ -2455,6 +2541,11 @@
      "b": {
       "n": "Jhan Carlos Ubarnez",
       "nat": "COL"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -2469,7 +2560,12 @@
      "b": {
       "n": "Brook Sibrian"
      },
-     "w": "Pailles"
+     "w": "Pailles",
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
+     }
     },
     {
      "s": "prelims",
@@ -2483,6 +2579,12 @@
      },
      "b": {
       "n": "Sergio Sarabia"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 1,
+      "time": "2:58"
      }
     },
     {
@@ -2496,6 +2598,11 @@
      "b": {
       "n": "Keshan Jacoby Koaly",
       "rec": "8-2-1"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 8
      }
     },
     {
@@ -2509,6 +2616,12 @@
      "b": {
       "n": "Hélène Connart",
       "rec": "5-1-1"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 4,
+      "time": "1:48"
      }
     },
     {
@@ -2522,6 +2635,11 @@
      "b": {
       "n": "Noah Villaverde",
       "rec": "3-0-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 6
      }
     },
     {
@@ -2537,6 +2655,11 @@
      "b": {
       "n": "Sharadene Fortuin",
       "rec": "16-2-2"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     }
    ]
@@ -2632,7 +2755,6 @@
      "s": "main",
      "w": "Pailles",
      "r": 12,
-     "ru": 1,
      "title": "Titre WBA minimumweight",
      "a": {
       "n": "Oscar Collazo",
@@ -2654,11 +2776,13 @@
      "ru": 1,
      "a": {
       "n": "Shurretta Metcalf",
-      "rec": "15-6-1"
+      "rec": "15-6-1",
+      "tp": "220073-shurretta-metcalf"
      },
      "b": {
       "n": "Krystal Rosado",
-      "rec": "10-1-0"
+      "rec": "10-1-0",
+      "tp": "399173-krystal-rosado-ortiz"
      }
     }
    ]
@@ -2723,7 +2847,8 @@
      "ru": 1,
      "a": {
       "n": "Melissa Nebbache",
-      "rec": "3-1-0"
+      "rec": "3-1-0",
+      "tp": "455343-melissa-nebbach"
      },
      "b": {
       "n": "Clara Ricignuolo"
@@ -2735,7 +2860,8 @@
      "r": 3,
      "ru": 1,
      "a": {
-      "n": "Vincent Del Guerra"
+      "n": "Vincent Del Guerra",
+      "tp": "15544-vincent-del-guerra-the-warrior"
      },
      "b": {
       "n": "Chequina Noso Pedro"
@@ -2748,11 +2874,13 @@
      "ru": 1,
      "a": {
       "n": "Abdoulaye Dione",
-      "rec": "2-2-0"
+      "rec": "2-2-0",
+      "tp": "373536-dione-abdoulaye"
      },
      "b": {
       "n": "Ulysse Obame Ndong",
-      "rec": "3-2-0"
+      "rec": "3-2-0",
+      "tp": "443896-obame-ndong"
      }
     },
     {
@@ -2762,7 +2890,8 @@
      "ru": 1,
      "a": {
       "n": "Corentin Roux",
-      "rec": "2-0-0"
+      "rec": "2-0-0",
+      "tp": "360929-corentin-roux"
      },
      "b": {
       "n": "Ibrahima N'Diaye",
@@ -12761,6 +12890,12 @@
   "Tanner Boser": "35149-tanner-boser",
   "Tresean Gore": "65776-tresean-gore",
   "Modestas Bukauskas": "85433-modestas-bukauskas",
-  "Jimmy Crute": "126283-jim-chute"
+  "Jimmy Crute": "126283-jim-chute",
+  "Ryan Spann": "20908-ryan-spann",
+  "Kennedy Nzechukwu": "119288-kennedy-nzechukwu",
+  "Karolina Kowalkiewicz": "35968-karolina-kowalkiewicz",
+  "John Garza": "295765-john-garza",
+  "Sam Hughes": "140901-sam-hughes",
+  "Toshiomi Kazama": "265124-toshiomi-kazama"
  }
 }

@@ -235,120 +235,6 @@
    "tv": "Canal+ Sport"
   },
   {
-   "id": "bx-kabayel-hysa",
-   "sport": "boxe",
-   "org": "Boxe",
-   "name": "Bad Blood",
-   "a": "Kabayel",
-   "b": "Hysa",
-   "venue": "Merkur Spiel-Arena",
-   "city": "Düsseldorf",
-   "tz": "Europe/Berlin",
-   "tv": "DAZN",
-   "segs": [
-    {
-     "k": "main",
-     "t": "2026-11-28T18:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 12,
-     "title": "Titre WBC heavyweight",
-     "a": {
-      "n": "Agit Kabayel",
-      "nat": "GER",
-      "champ": 1,
-      "tp": "210664-agit-kabayel",
-      "rec": "27-0-0"
-     },
-     "b": {
-      "n": "Nelson Hysa",
-      "nat": "ALB",
-      "tp": "351425-nelson-hysa",
-      "rec": "25-0-0",
-      "nick": "The Albanian Eagle"
-     },
-     "t": "2026-11-28T22:00:00Z",
-     "res": {
-      "w": "a",
-      "method": "Arrêt (abandon sur blessure, TKO)",
-      "round": 2,
-      "time": "2:42"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds-légers",
-     "r": 10,
-     "a": {
-      "n": "Aloys Junior",
-      "rec": "12-1-0",
-      "tp": "315862-aloys-junior-the-animal"
-     },
-     "b": {
-      "n": "Artur Mann",
-      "rec": "23-6-0",
-      "tp": "201099-artur-mann-thunderman"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Lourds",
-     "r": 10,
-     "a": {
-      "n": "Granit Shala",
-      "rec": "18-2-0",
-      "tp": "201614-granit-shala"
-     },
-     "b": {
-      "n": "Kolbeinn Kristinsson",
-      "nat": "ISL",
-      "rec": "20-0-0",
-      "tp": "249552-gunnar-kolbeinn-kristinsson-ice-bear"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Moyens",
-     "r": 10,
-     "a": {
-      "n": "Gleb Bakshi",
-      "rec": "7-0-0",
-      "tp": "343076-gleb-bakshi"
-     },
-     "b": {
-      "n": "Serhat Parlak",
-      "rec": "8-1-0",
-      "tp": "350756-serhat-parlak"
-     }
-    },
-    {
-     "s": "main",
-     "w": "Super-moyens",
-     "r": 8,
-     "a": {
-      "n": "Simon Zachenhuber",
-      "nat": "GER",
-      "tp": "246912-simon-zachenhuber"
-     },
-     "b": {
-      "n": "Alexander Rigas"
-     }
-    }
-   ],
-   "sources": [
-    "https://www.skysports.com/boxing/news/13617843/agit-kabayel-stops-nelson-hysa-in-two-rounds-to-retain-wbc-world-heavyweight-title-in-first-defence-in-dusseldorf",
-    "https://www.fightmag.com/boxing-agit-kabayel-vs-nelson-hysa-live-results/"
-   ],
-   "partial": 1,
-   "tvx": [
-    "DAZN (monde entier)"
-   ]
-  },
-  {
    "id": "bx-benavidez-cieslak",
    "sport": "boxe",
    "org": "Boxe",
@@ -661,6 +547,12 @@
       "nat": "COD",
       "rec": "21-2-1",
       "tp": "215997-martin-bakole-ilunga"
+     },
+     "res": {
+      "w": "b",
+      "method": "KO",
+      "round": 3,
+      "time": "1:31"
      }
     },
     {
@@ -676,6 +568,11 @@
      "b": {
       "n": "Igor Adiel Macedo",
       "rec": "15-1-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -694,6 +591,11 @@
       "nat": "BEL",
       "rec": "11-2-0",
       "tp": "290772-michael-essomba"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision",
+      "round": 8
      }
     },
     {
@@ -712,6 +614,11 @@
       "nat": "MEX",
       "rec": "31-3-2",
       "wk": "Mauricio Lara"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -729,6 +636,11 @@
       "n": "Victor Pasillas",
       "nat": "USA",
       "rec": "19-1-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision partagée",
+      "round": 12
      }
     },
     {
@@ -746,6 +658,12 @@
       "n": "Muheeb Fazeldin",
       "rec": "14-1-1",
       "tp": "224525-muheeb-fazeldin-flashy"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 1,
+      "time": "2:31"
      }
     },
     {
@@ -763,6 +681,11 @@
       "nat": "GBR",
       "rec": "19-2-0",
       "tp": "219828-lerrone-richards-sniper-the-boss"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 8
      }
     },
     {
@@ -779,6 +702,11 @@
      "b": {
       "n": "Sean Bruce",
       "rec": "8-3-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 6
      }
     },
     {
@@ -796,6 +724,11 @@
       "n": "Rogger Rivera",
       "nat": "PER",
       "rec": "3-7-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 6
      }
     },
     {
@@ -814,6 +747,11 @@
       "nat": "CZE",
       "rec": "6-1-0",
       "tp": "468583-patrik-matejcek"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 4
      }
     },
     {
@@ -832,6 +770,11 @@
       "nat": "CZE",
       "rec": "10-12-0",
       "tp": "264270-adam-kolarik"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision",
+      "round": 4
      }
     }
    ],
@@ -841,137 +784,6 @@
    ],
    "tvx": [
     "Netflix (monde entier)"
-   ]
-  },
-  {
-   "id": "hexagone-49",
-   "sport": "mma",
-   "org": "Hexagone MMA",
-   "name": "Hexagone MMA 49",
-   "a": "Ulrich",
-   "b": "Gallon",
-   "venue": "Glaz Arena",
-   "city": "Rennes",
-   "ctry": "FRA",
-   "tz": "Europe/Paris",
-   "tv": "RMC Sport",
-   "tbc": 1,
-   "partial": 1,
-   "segs": [
-    {
-     "k": "main",
-     "t": "2026-11-27T20:00:00Z"
-    }
-   ],
-   "fights": [
-    {
-     "s": "main",
-     "w": "LW",
-     "r": 5,
-     "ru": 1,
-     "sub": "Finale du tournoi 100K",
-     "a": {
-      "n": "Théo Ulrich",
-      "nat": "FRA",
-      "rec": "8-0-0",
-      "tp": "311067-theo-boudin"
-     },
-     "b": {
-      "n": "Davy Gallon",
-      "nat": "FRA",
-      "rec": "22-10-2",
-      "tp": "50962-davy-gallon"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime"
-     }
-    },
-    {
-     "s": "main",
-     "w": "HW",
-     "r": 5,
-     "ru": 1,
-     "title": "Titre heavyweight Hexagone MMA (vacant)",
-     "a": {
-      "n": "Anthony Morel",
-      "nat": "FRA",
-      "rec": "6-2-0",
-      "tp": "396904-anthony-morel"
-     },
-     "b": {
-      "n": "Tamerlan Albiekov",
-      "rec": "4-1-0",
-      "tp": "255799-tamerlan-albiekov"
-     },
-     "res": {
-      "w": "b",
-      "method": "Décision unanime"
-     }
-    },
-    {
-     "s": "main",
-     "w": "BW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Antero dos Santos",
-      "tp": "213648-antero-dos-santos"
-     },
-     "b": {
-      "n": "Georges N'Goma",
-      "tp": "394189-georges-n-goma"
-     },
-     "res": {
-      "w": "a",
-      "method": "KO/TKO",
-      "round": 1
-     }
-    },
-    {
-     "s": "main",
-     "w": "BW",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Allan Landouzy",
-      "nat": "FRA",
-      "tp": "337538-allan-landouzy"
-     },
-     "b": {
-      "n": "Benjamin Molnar"
-     },
-     "res": {
-      "w": "a",
-      "method": "Soumission",
-      "round": 3
-     }
-    },
-    {
-     "s": "main",
-     "r": 3,
-     "ru": 1,
-     "a": {
-      "n": "Louis Bokola",
-      "nat": "FRA",
-      "tp": "356096-louis-banhiet"
-     },
-     "b": {
-      "n": "Václav Žemla",
-      "nat": "CZE",
-      "rec": "4-0-0",
-      "tp": "202513-vaclav-zemla"
-     },
-     "res": {
-      "w": "b",
-      "method": "Soumission",
-      "round": 2
-     }
-    }
-   ],
-   "sources": [
-    "https://www.actumma.com/hexagone-mma-49-theo-ulrich-vs-davy-gallon-tournoi-100k-tous-les-resultats/195374/",
-    "https://boxemag.ouest-france.fr/interview/mma-interview/resultats-des-combats-de-lhexagone-mma-49-gallon-vs-ulrich/"
    ]
   },
   {
@@ -1399,6 +1211,12 @@
       "n": "Errol Zimmerman",
       "nat": "NED",
       "tp": "errol-zimmerman-bonecrusher"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 5,
+      "time": "2:59"
      }
     },
     {
@@ -1416,6 +1234,12 @@
       "n": "Melinda Watpool",
       "nat": "CAN",
       "tp": "348394-melinda-watpool"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 2,
+      "time": "0:28"
      }
     },
     {
@@ -1427,6 +1251,12 @@
      },
      "b": {
       "n": "Craig Morgan"
+     },
+     "res": {
+      "w": "a",
+      "method": "KO",
+      "round": 1,
+      "time": "2:41"
      }
     },
     {
@@ -1444,6 +1274,11 @@
       "n": "Narymane Benloucif",
       "tp": "338467-narymane-benloucif",
       "nat": "FRA"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -1460,6 +1295,12 @@
      "b": {
       "n": "Stephanie Silva",
       "nat": "ITA"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 9,
+      "time": "1:21"
      }
     },
     {
@@ -1473,6 +1314,11 @@
      "b": {
       "n": "Jhan Carlos Ubarnez",
       "nat": "COL"
+     },
+     "res": {
+      "w": "b",
+      "method": "Décision unanime",
+      "round": 10
      }
     },
     {
@@ -1487,7 +1333,12 @@
      "b": {
       "n": "Brook Sibrian"
      },
-     "w": "Pailles"
+     "w": "Pailles",
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
+     }
     },
     {
      "s": "prelims",
@@ -1501,6 +1352,12 @@
      },
      "b": {
       "n": "Sergio Sarabia"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 1,
+      "time": "2:58"
      }
     },
     {
@@ -1514,6 +1371,11 @@
      "b": {
       "n": "Keshan Jacoby Koaly",
       "rec": "8-2-1"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 8
      }
     },
     {
@@ -1527,6 +1389,12 @@
      "b": {
       "n": "Hélène Connart",
       "rec": "5-1-1"
+     },
+     "res": {
+      "w": "a",
+      "method": "TKO",
+      "round": 4,
+      "time": "1:48"
      }
     },
     {
@@ -1540,6 +1408,11 @@
      "b": {
       "n": "Noah Villaverde",
       "rec": "3-0-0"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 6
      }
     },
     {
@@ -1555,6 +1428,11 @@
      "b": {
       "n": "Sharadene Fortuin",
       "rec": "16-2-2"
+     },
+     "res": {
+      "w": "a",
+      "method": "Décision unanime",
+      "round": 10
      }
     }
    ]
@@ -1702,7 +1580,7 @@
    ],
    "sources": [
     "https://www.boxingscene.com/articles/oscar-collazo-amongst-host-of-puerto-ricans-added-to-amanda-serrano-swansong",
-    "https://boxingnews.com/live/amanda-serrano-vs-skye-falzon-2027-01-09"
+    "https://boxingnews.com/event/the-last-walk-2027-01-09"
    ],
    "fights": [
     {
@@ -1730,7 +1608,6 @@
      "s": "main",
      "w": "Pailles",
      "r": 12,
-     "ru": 1,
      "title": "Titre WBA minimumweight",
      "a": {
       "n": "Oscar Collazo",
@@ -1752,11 +1629,13 @@
      "ru": 1,
      "a": {
       "n": "Shurretta Metcalf",
-      "rec": "15-6-1"
+      "rec": "15-6-1",
+      "tp": "220073-shurretta-metcalf"
      },
      "b": {
       "n": "Krystal Rosado",
-      "rec": "10-1-0"
+      "rec": "10-1-0",
+      "tp": "399173-krystal-rosado-ortiz"
      }
     }
    ]
@@ -1821,7 +1700,8 @@
      "ru": 1,
      "a": {
       "n": "Melissa Nebbache",
-      "rec": "3-1-0"
+      "rec": "3-1-0",
+      "tp": "455343-melissa-nebbach"
      },
      "b": {
       "n": "Clara Ricignuolo"
@@ -1833,7 +1713,8 @@
      "r": 3,
      "ru": 1,
      "a": {
-      "n": "Vincent Del Guerra"
+      "n": "Vincent Del Guerra",
+      "tp": "15544-vincent-del-guerra-the-warrior"
      },
      "b": {
       "n": "Chequina Noso Pedro"
@@ -1846,11 +1727,13 @@
      "ru": 1,
      "a": {
       "n": "Abdoulaye Dione",
-      "rec": "2-2-0"
+      "rec": "2-2-0",
+      "tp": "373536-dione-abdoulaye"
      },
      "b": {
       "n": "Ulysse Obame Ndong",
-      "rec": "3-2-0"
+      "rec": "3-2-0",
+      "tp": "443896-obame-ndong"
      }
     },
     {
@@ -1860,7 +1743,8 @@
      "ru": 1,
      "a": {
       "n": "Corentin Roux",
-      "rec": "2-0-0"
+      "rec": "2-0-0",
+      "tp": "360929-corentin-roux"
      },
      "b": {
       "n": "Ibrahima N'Diaye",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:57:57.351Z",
+ "updated": "2026-12-30T06:17:59.752Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -4156,6 +4156,54 @@
     }
    ],
    "wiki": "UFC 337"
+  },
+  {
+   "tvx": [
+    "TNT Sports (Royaume-Uni)",
+    "VOOsport World (Belgique)",
+    "Paramount+ (États-Unis)"
+   ],
+   "id": "fn-fiziev-ribovics",
+   "org": "UFC",
+   "name": "UFC Fight Night",
+   "a": "Fiziev",
+   "b": "Ribovics",
+   "venue": "Meta Apex",
+   "city": "Las Vegas",
+   "ctry": "USA",
+   "tz": "America/Los_Angeles",
+   "segs": [
+    {
+     "k": "prelims",
+     "t": "2027-02-27T22:00:00Z"
+    },
+    {
+     "k": "main",
+     "t": "2027-02-28T01:00:00Z"
+    }
+   ],
+   "fights": [
+    {
+     "s": "main",
+     "w": "LW",
+     "r": 5,
+     "a": {
+      "n": "Rafael Fiziev",
+      "rec": "14-5-0",
+      "nat": "AZE",
+      "wk": "Rafael Fiziev",
+      "nick": "Ataman"
+     },
+     "b": {
+      "n": "Esteban Ribovics",
+      "rec": "17-3-0",
+      "nat": "ARG",
+      "wk": "Esteban Ribovics",
+      "nick": "El Gringo"
+     }
+    }
+   ],
+   "wiki": "UFC Fight Night 300"
   }
  ],
  "agenda": [
@@ -4164,12 +4212,6 @@
    "date": "2027-01-01",
    "name": "Affiche à annoncer",
    "org": "UFC Fight Night"
-  },
-  {
-   "sport": "mma",
-   "date": "2027-02-27",
-   "name": "Affiche à annoncer",
-   "org": "UFC Fight Night · Las Vegas"
   },
   {
    "sport": "mma",

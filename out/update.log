@@ -10,6 +10,7 @@ Soirées retenues : UFC Fight Night: Adesanya vs. Kopylov / UFC 335: Oliveira vs
   fn-salkilld-saintdenis : 8 combats, 0 résultats
   fn-pyfer-nickal : 8 combats, 0 résultats
   ufc337 : 11 combats, 0 résultats
+  fn-fiziev-ribovics : 1 combats, 0 résultats
   UFC 338 : HTTP 404
 Presse : 12 soirées, 13 à l'agenda
   bx-zuffa-14 : 9 combats
@@ -18,4 +19,4 @@ Presse : 12 soirées, 13 à l'agenda
 Annuaire : 1028 combattants (dont 71 champions de boxe)
 Annuaire francophone (fr.wikipedia) : 335 ajoutés
 Annuaire permanent : 60 francophones (29 hors autres listes)
-Aucun changement.
+data/events.json écrit (25 soirées détaillées, 18 à l'agenda).

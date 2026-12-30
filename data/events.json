@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:17:59.752Z",
+ "updated": "2026-12-30T19:28:52.619Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -3183,6 +3183,23 @@
       "rec": "24-4-0",
       "nat": "BRA",
       "wk": "Vinicius Oliveira"
+     }
+    },
+    {
+     "s": "main",
+     "w": "HW",
+     "r": 3,
+     "a": {
+      "n": "Curtis Blaydes",
+      "rec": "20-6-0",
+      "nat": "USA",
+      "wk": "Curtis Blaydes"
+     },
+     "b": {
+      "n": "Tyrell Fortune",
+      "rec": "18-4-0",
+      "nat": "USA",
+      "wk": "Tyrell Fortune"
      }
     },
     {

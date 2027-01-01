@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:34:21.555Z",
+ "updated": "2027-01-01T03:52:01.898Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -2679,8 +2679,12 @@
    "partial": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2027-01-08T18:00:00Z"
+    },
+    {
      "k": "main",
-     "t": "2027-01-08T19:00:00Z"
+     "t": "2027-01-08T20:00:00Z"
     }
    ],
    "fights": [
@@ -2693,7 +2697,8 @@
      "a": {
       "n": "Nika Kobakhidze",
       "rec": "8-3-0",
-      "tp": "297593-nika-kobaxidze"
+      "tp": "297593-nika-kobaxidze",
+      "nat": "GEO"
      },
      "b": {
       "n": "Damien Lapilus",
@@ -2703,8 +2708,112 @@
       "nick": "The Walking Dead",
       "fr": 1
      }
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Samba Sima",
+      "nat": "FRA",
+      "tp": "340415-samba-sima",
+      "fr": 1
+     },
+     "b": {
+      "n": "Uuganbayar Batsukh",
+      "nat": "MNG"
+     },
+     "w": "FLW"
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Romain Debienne",
+      "tp": "150798-romain-debienne"
+     },
+     "b": {
+      "n": "Christopher Drouillard-Odena",
+      "tp": "424578-christopher-odena"
+     },
+     "w": "WW"
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Thomas Dacher",
+      "tp": "411961-thomas-dacher"
+     },
+     "b": {
+      "n": "Seydou Keita"
+     }
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Mouhamed Gueye",
+      "tp": "526217-mouhamed-gueye"
+     },
+     "b": {
+      "n": "Danny Hartwell"
+     },
+     "w": "LHW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "William Sifran",
+      "tp": "391134-william-sifran"
+     },
+     "b": {
+      "n": "Oliver Buendia"
+     },
+     "w": "MW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Ugo Vidal"
+     },
+     "b": {
+      "n": "Paulo Santos"
+     },
+     "w": "BW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Ihsan Guerard"
+     },
+     "b": {
+      "n": "Hordy Tandala"
+     },
+     "w": "FW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Mani Grimaudo"
+     },
+     "b": {
+      "n": "Harouna Keita"
+     }
     }
-   ]
+   ],
+   "tv": "RMC Sport"
   },
   {
    "id": "bx-serrano-falzon",
@@ -2721,12 +2830,16 @@
    "partial": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2027-01-09T21:15:00Z"
+    },
+    {
      "k": "main",
-     "t": "2027-01-10T03:00:00Z"
+     "t": "2027-01-10T01:00:00Z"
     }
    ],
    "tvx": [
-    "DAZN (monde)",
+    "DAZN (États-Unis)",
     "TNT Sports (États-Unis)"
    ],
    "fights": [
@@ -2755,7 +2868,7 @@
      "s": "main",
      "w": "Pailles",
      "r": 12,
-     "title": "Titre WBA minimumweight",
+     "title": "Titres WBA et The Ring minimumweight",
      "a": {
       "n": "Oscar Collazo",
       "nat": "PUR",
@@ -2771,6 +2884,79 @@
     },
     {
      "s": "main",
+     "w": "Super-mouches",
+     "r": 10,
+     "title": "Titre WBC super flyweight",
+     "a": {
+      "n": "Adelaida Ruiz",
+      "rec": "19-1-1",
+      "champ": 1,
+      "tp": "226073-adelaida-ruiz-la-cobra"
+     },
+     "b": {
+      "n": "LeAnna Cruz",
+      "rec": "12-0-0",
+      "tp": "274421-leanna-cruz"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-plumes",
+     "r": 10,
+     "title": "Titre WBO super featherweight",
+     "a": {
+      "n": "Elise Soto",
+      "rec": "11-0-0",
+      "tp": "424569-elise-soto"
+     },
+     "b": {
+      "n": "Mia Ellis",
+      "rec": "10-3-0",
+      "tp": "244821-mia-ellis"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Moyens",
+     "r": 8,
+     "a": {
+      "n": "Alexis Chaparro",
+      "rec": "7-0-0",
+      "tp": "438006-alexis-chaparro"
+     },
+     "b": {
+      "n": "Daine Smikle",
+      "rec": "5-1-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-mouches",
+     "r": 8,
+     "a": {
+      "n": "Juanmita Lopez",
+      "rec": "8-0-0"
+     },
+     "b": {
+      "n": "Mario Hernandez",
+      "rec": "13-9-1"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Mi-mouches",
+     "r": 4,
+     "a": {
+      "n": "Jerryanis Morales",
+      "rec": "2-0-0"
+     },
+     "b": {
+      "n": "Yadira Mendoza",
+      "rec": "2-2-0"
+     }
+    },
+    {
+     "s": "prelims",
      "w": "Coqs",
      "r": 8,
      "ru": 1,
@@ -2851,7 +3037,8 @@
       "tp": "455343-melissa-nebbach"
      },
      "b": {
-      "n": "Clara Ricignuolo"
+      "n": "Clara Ricignuolo",
+      "tp": "162775-clara-ricignoulo"
      }
     },
     {
@@ -12695,6 +12882,12 @@
    "mma"
   ],
   [
+   "Samba Sima",
+   "FRA",
+   "",
+   "mma"
+  ],
+  [
    "Seydi Coupé",
    "FRA",
    "14-0-0",
@@ -12955,6 +13148,13 @@
   "Karolina Kowalkiewicz": "35968-karolina-kowalkiewicz",
   "John Garza": "295765-john-garza",
   "Sam Hughes": "140901-sam-hughes",
-  "Toshiomi Kazama": "265124-toshiomi-kazama"
+  "Toshiomi Kazama": "265124-toshiomi-kazama",
+  "Steve Garcia": "41407-steve-garcia-jr",
+  "Curtis Blaydes": "51080-curtis-blaydes",
+  "Tyrell Fortune": "141665-tyrell-fortune",
+  "Smilla Sundell": "325384-smilla-sundell-the-storm",
+  "Melissa Mullins": "188856-melissa-mullins",
+  "Gable Steveson": "510724-gable-steveson",
+  "Elisha Ellison": "364104-elisha-ellison"
  }
 }

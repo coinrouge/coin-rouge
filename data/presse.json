@@ -1525,8 +1525,12 @@
    "partial": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2027-01-08T18:00:00Z"
+    },
+    {
      "k": "main",
-     "t": "2027-01-08T19:00:00Z"
+     "t": "2027-01-08T20:00:00Z"
     }
    ],
    "fights": [
@@ -1539,7 +1543,8 @@
      "a": {
       "n": "Nika Kobakhidze",
       "rec": "8-3-0",
-      "tp": "297593-nika-kobaxidze"
+      "tp": "297593-nika-kobaxidze",
+      "nat": "GEO"
      },
      "b": {
       "n": "Damien Lapilus",
@@ -1548,12 +1553,115 @@
       "tp": "35664-damien-lapilus",
       "nick": "The Walking Dead"
      }
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Samba Sima",
+      "nat": "FRA",
+      "tp": "340415-samba-sima"
+     },
+     "b": {
+      "n": "Uuganbayar Batsukh",
+      "nat": "MNG"
+     },
+     "w": "FLW"
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Romain Debienne",
+      "tp": "150798-romain-debienne"
+     },
+     "b": {
+      "n": "Christopher Drouillard-Odena",
+      "tp": "424578-christopher-odena"
+     },
+     "w": "WW"
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Thomas Dacher",
+      "tp": "411961-thomas-dacher"
+     },
+     "b": {
+      "n": "Seydou Keita"
+     }
+    },
+    {
+     "s": "main",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Mouhamed Gueye",
+      "tp": "526217-mouhamed-gueye"
+     },
+     "b": {
+      "n": "Danny Hartwell"
+     },
+     "w": "LHW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "William Sifran",
+      "tp": "391134-william-sifran"
+     },
+     "b": {
+      "n": "Oliver Buendia"
+     },
+     "w": "MW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Ugo Vidal"
+     },
+     "b": {
+      "n": "Paulo Santos"
+     },
+     "w": "BW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Ihsan Guerard"
+     },
+     "b": {
+      "n": "Hordy Tandala"
+     },
+     "w": "FW"
+    },
+    {
+     "s": "prelims",
+     "r": 3,
+     "ru": 1,
+     "a": {
+      "n": "Mani Grimaudo"
+     },
+     "b": {
+      "n": "Harouna Keita"
+     }
     }
    ],
    "sources": [
-    "https://hexagonemma.fr/evenements/",
-    "https://festscanner.com/en/event/hexagone-mma-paris-2027-01-08"
-   ]
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/360899-hexagone-mma-50-at-the-zenith-damien-lapilus-and-samba-sima-target-two-belts",
+    "https://prochain-combat.fr/combattant/damien-lapilus/"
+   ],
+   "tv": "RMC Sport"
   },
   {
    "id": "bx-serrano-falzon",
@@ -1570,17 +1678,21 @@
    "partial": 1,
    "segs": [
     {
+     "k": "prelims",
+     "t": "2027-01-09T21:15:00Z"
+    },
+    {
      "k": "main",
-     "t": "2027-01-10T03:00:00Z"
+     "t": "2027-01-10T01:00:00Z"
     }
    ],
    "tvx": [
-    "DAZN (monde)",
+    "DAZN (États-Unis)",
     "TNT Sports (États-Unis)"
    ],
    "sources": [
-    "https://www.boxingscene.com/articles/oscar-collazo-amongst-host-of-puerto-ricans-added-to-amanda-serrano-swansong",
-    "https://boxingnews.com/event/the-last-walk-2027-01-09"
+    "https://www.mostvaluablepromotions.com/event/serrano-vs-falzon/",
+    "https://www.fightbookmma.com/serrano-falzon-fight-week-schedule-how-to-watch/"
    ],
    "fights": [
     {
@@ -1608,7 +1720,7 @@
      "s": "main",
      "w": "Pailles",
      "r": 12,
-     "title": "Titre WBA minimumweight",
+     "title": "Titres WBA et The Ring minimumweight",
      "a": {
       "n": "Oscar Collazo",
       "nat": "PUR",
@@ -1624,6 +1736,79 @@
     },
     {
      "s": "main",
+     "w": "Super-mouches",
+     "r": 10,
+     "title": "Titre WBC super flyweight",
+     "a": {
+      "n": "Adelaida Ruiz",
+      "rec": "19-1-1",
+      "champ": 1,
+      "tp": "226073-adelaida-ruiz-la-cobra"
+     },
+     "b": {
+      "n": "LeAnna Cruz",
+      "rec": "12-0-0",
+      "tp": "274421-leanna-cruz"
+     }
+    },
+    {
+     "s": "main",
+     "w": "Super-plumes",
+     "r": 10,
+     "title": "Titre WBO super featherweight",
+     "a": {
+      "n": "Elise Soto",
+      "rec": "11-0-0",
+      "tp": "424569-elise-soto"
+     },
+     "b": {
+      "n": "Mia Ellis",
+      "rec": "10-3-0",
+      "tp": "244821-mia-ellis"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Moyens",
+     "r": 8,
+     "a": {
+      "n": "Alexis Chaparro",
+      "rec": "7-0-0",
+      "tp": "438006-alexis-chaparro"
+     },
+     "b": {
+      "n": "Daine Smikle",
+      "rec": "5-1-0"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Super-mouches",
+     "r": 8,
+     "a": {
+      "n": "Juanmita Lopez",
+      "rec": "8-0-0"
+     },
+     "b": {
+      "n": "Mario Hernandez",
+      "rec": "13-9-1"
+     }
+    },
+    {
+     "s": "prelims",
+     "w": "Mi-mouches",
+     "r": 4,
+     "a": {
+      "n": "Jerryanis Morales",
+      "rec": "2-0-0"
+     },
+     "b": {
+      "n": "Yadira Mendoza",
+      "rec": "2-2-0"
+     }
+    },
+    {
+     "s": "prelims",
      "w": "Coqs",
      "r": 8,
      "ru": 1,
@@ -1704,7 +1889,8 @@
       "tp": "455343-melissa-nebbach"
      },
      "b": {
-      "n": "Clara Ricignuolo"
+      "n": "Clara Ricignuolo",
+      "tp": "162775-clara-ricignoulo"
      }
     },
     {

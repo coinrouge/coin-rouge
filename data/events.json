@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:49:15.554Z",
+ "updated": "2027-01-01T19:48:59.003Z",
  "source": "Wikipédia (en), licence CC BY-SA, et veille presse",
  "presse": true,
  "events": [
@@ -7968,12 +7968,6 @@
    "mma"
   ],
   [
-   "Macy Chiasson",
-   "USA",
-   "10-7-0",
-   "mma"
-  ],
-  [
    "Karol Rosa",
    "BRA",
    "19-8-0",
@@ -8340,7 +8334,7 @@
    "mma"
   ],
   [
-   "Loopy Godinez",
+   "Loopy Godínez",
    "MEX",
    "15-6-0",
    "mma"
@@ -8526,6 +8520,144 @@
    "mma"
   ],
   [
+   "Sergey Bilostenniy",
+   "RUS",
+   "16-4-0",
+   "mma"
+  ],
+  [
+   "Luke Trainer",
+   "GBR",
+   "11-1-0",
+   "mma"
+  ],
+  [
+   "Simeón Powell",
+   "GBR",
+   "13-2-0",
+   "mma"
+  ],
+  [
+   "Fabian Edwards",
+   "GBR",
+   "17-5-0",
+   "mma"
+  ],
+  [
+   "Dalton Rosta",
+   "USA",
+   "11-4-0",
+   "mma"
+  ],
+  [
+   "Impa Kasanganay",
+   "USA",
+   "20-7-0",
+   "mma"
+  ],
+  [
+   "Josh Fremd",
+   "USA",
+   "13-6-0",
+   "mma"
+  ],
+  [
+   "Aaron Jeffery",
+   "CAN",
+   "17-6-0",
+   "mma"
+  ],
+  [
+   "Magomed Umalatov",
+   "RUS",
+   "18-1-0",
+   "mma"
+  ],
+  [
+   "Chris Mixan",
+   "USA",
+   "7-3-0",
+   "mma"
+  ],
+  [
+   "Trukon Carson",
+   "USA",
+   "6-2-0",
+   "mma"
+  ],
+  [
+   "Gadzhi Rabadanov",
+   "RUS",
+   "28-5-2",
+   "mma"
+  ],
+  [
+   "Archie Colgan",
+   "USA",
+   "13-1-0",
+   "mma"
+  ],
+  [
+   "Kolton Englund",
+   "USA",
+   "15-5-0",
+   "mma"
+  ],
+  [
+   "Landry Ward",
+   "USA",
+   "11-3-0",
+   "mma"
+  ],
+  [
+   "Jackson Glass",
+   "USA",
+   "4-0-0",
+   "mma"
+  ],
+  [
+   "A. J. McKee",
+   "USA",
+   "25-3-0",
+   "mma"
+  ],
+  [
+   "Robbie Ring",
+   "USA",
+   "9-2-0",
+   "mma"
+  ],
+  [
+   "Sergio Pettis",
+   "USA",
+   "25-8-0",
+   "mma"
+  ],
+  [
+   "Lazaro Dayron",
+   "CUB",
+   "11-0-1",
+   "mma"
+  ],
+  [
+   "Dean Garnett",
+   "GBR",
+   "15-5-1",
+   "mma"
+  ],
+  [
+   "Allan Begosso",
+   "BRA",
+   "10-5-1",
+   "mma"
+  ],
+  [
+   "Daniel Marcos",
+   "PER",
+   "19-1-0",
+   "mma"
+  ],
+  [
    "Vadim Nemkov",
    "RUS",
    "20-3-0",
@@ -8547,12 +8679,6 @@
    "Oleg Popov",
    "RUS",
    "23-2-0",
-   "mma"
-  ],
-  [
-   "Sergey Bilostenniy",
-   "RUS",
-   "16-4-0",
    "mma"
   ],
   [
@@ -8616,12 +8742,6 @@
    "mma"
   ],
   [
-   "Luke Trainer",
-   "GBR",
-   "11-1-0",
-   "mma"
-  ],
-  [
    "Dovletdzhan Yagshimuradov",
    "Turkmenistan",
    "26-9-1",
@@ -8643,12 +8763,6 @@
    "Bruno Cappelozza",
    "BRA",
    "17-7-0",
-   "mma"
-  ],
-  [
-   "Simeón Powell",
-   "GBR",
-   "13-2-0",
    "mma"
   ],
   [
@@ -8730,39 +8844,15 @@
    "mma"
   ],
   [
-   "Fabian Edwards",
-   "GBR",
-   "17-5-0",
-   "mma"
-  ],
-  [
    "Johnny Eblen",
    "USA",
    "18-1-0",
    "mma"
   ],
   [
-   "Dalton Rosta",
-   "USA",
-   "11-4-0",
-   "mma"
-  ],
-  [
    "Josh Silveira",
    "USA",
    "15-6-0",
-   "mma"
-  ],
-  [
-   "Impa Kasanganay",
-   "USA",
-   "20-7-0",
-   "mma"
-  ],
-  [
-   "Aaron Jeffery",
-   "CAN",
-   "17-6-0",
    "mma"
   ],
   [
@@ -8784,12 +8874,6 @@
    "mma"
   ],
   [
-   "Josh Fremd",
-   "USA",
-   "13-6-0",
-   "mma"
-  ],
-  [
    "Bryan Battle",
    "USA",
    "14-3-0",
@@ -8802,12 +8886,6 @@
    "mma"
   ],
   [
-   "Magomed Umalatov",
-   "RUS",
-   "18-1-0",
-   "mma"
-  ],
-  [
    "Luca Poclit",
    "MDA",
    "10-3-0",
@@ -8817,12 +8895,6 @@
    "Thad Jean",
    "USA",
    "12-0-0",
-   "mma"
-  ],
-  [
-   "Chris Mixan",
-   "USA",
-   "7-3-0",
    "mma"
   ],
   [
@@ -8958,12 +9030,6 @@
    "mma"
   ],
   [
-   "Trukon Carson",
-   "USA",
-   "6-2-0",
-   "mma"
-  ],
-  [
    "Aaron McKenzie",
    "USA",
    "12-3-1",
@@ -9021,18 +9087,6 @@
    "Alexandr Shabliy",
    "RUS",
    "25-4-0",
-   "mma"
-  ],
-  [
-   "Gadzhi Rabadanov",
-   "RUS",
-   "28-5-2",
-   "mma"
-  ],
-  [
-   "Archie Colgan",
-   "USA",
-   "13-1-0",
    "mma"
   ],
   [
@@ -9096,12 +9150,6 @@
    "mma"
   ],
   [
-   "Claudio Pacella",
-   "ITA",
-   "7-3-0",
-   "mma"
-  ],
-  [
    "Paul Hughes",
    "IRL",
    "14-3-0",
@@ -9156,12 +9204,6 @@
    "mma"
   ],
   [
-   "Kolton Englund",
-   "USA",
-   "15-5-0",
-   "mma"
-  ],
-  [
    "Dakota Bush",
    "USA",
    "17-4-0",
@@ -9192,12 +9234,6 @@
    "mma"
   ],
   [
-   "Landry Ward",
-   "USA",
-   "11-3-0",
-   "mma"
-  ],
-  [
    "Tracy Reeder",
    "USA",
    "12-7-0",
@@ -9213,12 +9249,6 @@
    "Shaqueme Rock",
    "GBR",
    "12-4-1",
-   "mma"
-  ],
-  [
-   "A. J. McKee",
-   "USA",
-   "25-3-0",
    "mma"
   ],
   [
@@ -9288,12 +9318,6 @@
    "mma"
   ],
   [
-   "Ignacio Campos",
-   "ESP",
-   "8-2-0",
-   "mma"
-  ],
-  [
    "Frederik Dupras",
    "CAN",
    "10-2-0",
@@ -9354,12 +9378,6 @@
    "mma"
   ],
   [
-   "Robbie Ring",
-   "USA",
-   "9-2-0",
-   "mma"
-  ],
-  [
    "Razhabali Shaydullaev",
    "KGZ",
    "20-0-0",
@@ -9396,12 +9414,6 @@
    "mma"
   ],
   [
-   "Sergio Pettis",
-   "USA",
-   "25-8-0",
-   "mma"
-  ],
-  [
    "Magomed Magomedov",
    "RUS",
    "22-6-0",
@@ -9435,18 +9447,6 @@
    "Kasum Kasumov",
    "RUS",
    "16-2-0",
-   "mma"
-  ],
-  [
-   "Lazaro Dayron",
-   "CUB",
-   "11-0-1",
-   "mma"
-  ],
-  [
-   "Dean Garnett",
-   "GBR",
-   "15-5-1",
    "mma"
   ],
   [
@@ -9528,12 +9528,6 @@
    "mma"
   ],
   [
-   "Allan Begosso",
-   "BRA",
-   "10-5-1",
-   "mma"
-  ],
-  [
    "Jacob Thrall",
    "USA",
    "15-8-1",
@@ -9573,12 +9567,6 @@
    "Javid Basharat",
    "AFG",
    "16-2-0",
-   "mma"
-  ],
-  [
-   "Daniel Marcos",
-   "PER",
-   "19-1-0",
    "mma"
   ],
   [
